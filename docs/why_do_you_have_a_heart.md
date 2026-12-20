@@ -202,4 +202,4 @@ The numbers are rounded, and no two people are the same. Oxygen wanders faster i
 - **The distance to a capillary:** [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26848/).
 - **August Krogh:** [The Nobel Prize](https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/).
 
-**Next:** [How does a giraffe get blood to its head?](the_giraffe.md)
+**Next:** [When do you feel your toe?](the_stubbed_toe.md)
