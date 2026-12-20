@@ -8,6 +8,7 @@
 | [A billion bacteria](docs/a_billion_bacteria.md) | 1 | When does one bacterium become a billion, and what stops it? |
 | [Why do you have a heart?](docs/why_do_you_have_a_heart.md) | 1 | Oxygen can travel by itself. So what is a heart for? |
 | [The giraffe](docs/the_giraffe.md) | 2 | How does blood get to a head that is so high? |
+| [The hummingbird](docs/the_hummingbird.md) | 3 | How does it survive a cold night on a quarter of a gram of fat? |
 
 - **Start:** open `src/main/java/leeuwenhoek/exercises/BloodCells.java`. You need Java 25 or newer.
 - **Solutions:** on the branch `solutions`, with their tests.
