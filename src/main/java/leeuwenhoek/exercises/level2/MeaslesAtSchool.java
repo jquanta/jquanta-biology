@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
 /**
  * Exercise: how does measles go through a school?

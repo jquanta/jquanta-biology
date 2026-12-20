@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 /**
  * Exercise: how long does it take until you feel your toe?

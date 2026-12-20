@@ -14,7 +14,7 @@
 | [The hummingbird](docs/the_hummingbird.md) | 3 | How does it survive a cold night on a quarter of a gram of fat? |
 | [The peppered moth](docs/the_peppered_moth.md) | 3 | Can hungry birds change the color of a species in 50 years? |
 
-- **Start:** open `src/main/java/leeuwenhoek/exercises/BloodCells.java`. You need Java 25 or newer.
+- **Start:** open `src/main/java/leeuwenhoek/exercises/level1/BloodCells.java`. You need Java 25 or newer.
 - **Solutions:** on the branch `solutions`, with their tests.
 - **After changing the text:** `sh make-html.sh` makes the page again.
 

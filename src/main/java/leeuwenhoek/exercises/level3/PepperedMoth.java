@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level3;
 
 /**
  * Exercise: how fast can a kind of animal change?

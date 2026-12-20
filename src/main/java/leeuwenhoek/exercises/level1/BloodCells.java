@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 import org.djunits.quantity.*;
 

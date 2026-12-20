@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 /**
  * Exercise: why can't oxygen travel through your body by itself?

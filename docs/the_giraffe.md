@@ -27,7 +27,7 @@ Blood has a density of 1060 kg/m³, and gravity on Earth is 9.81 m/s².
 
 Your brain is about 30 centimeters above your heart. Your heart gives 93 mmHg. How much is left at your brain?
 
-Work in `src/main/java/leeuwenhoek/exercises/GiraffeHeart.java`. Make a method that calculates the pressure of a column of blood. You will need it in every step.
+Work in `src/main/java/leeuwenhoek/exercises/level2/GiraffeHeart.java`. Make a method that calculates the pressure of a column of blood. You will need it in every step.
 
 <details>
 <summary>Hint: Java says "SIQuantity cannot be converted to Pressure"</summary>

@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 /**
  * Exercise: how long does one bacterium need to become a billion?

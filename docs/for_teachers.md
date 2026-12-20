@@ -78,4 +78,4 @@
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises) and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).
+The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises), in a folder for each level, and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).

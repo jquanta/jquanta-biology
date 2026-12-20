@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
 /**
  * Exercise: what does a gene say?
