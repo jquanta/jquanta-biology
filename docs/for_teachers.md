@@ -10,11 +10,11 @@
 
 | Exercise | Level | Biology | Java | Maths | Stop after |
 |---|---|---|---|---|---|
-| [1. Blood cells](blood_cells.md) | 1 | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
-| [2. A billion bacteria](a_billion_bacteria.md) | 1 | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
-| [3. Why do you have a heart?](why_do_you_have_a_heart.md) | 1 | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
-| [1. The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
-| [1. The hummingbird](the_hummingbird.md) | 3 | Body heat, energy, torpor | Records, an enum, a simulation | Small steps in time | Step 3 |
+| [Blood cells](blood_cells.md) | 1 | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
+| [A billion bacteria](a_billion_bacteria.md) | 1 | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
+| [Why do you have a heart?](why_do_you_have_a_heart.md) | 1 | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
+| [The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
+| [The hummingbird](the_hummingbird.md) | 3 | Body heat, energy, torpor | Records, an enum, a simulation | Small steps in time | Step 3 |
 
 **They are new to Java:** begin with Blood cells. It is the only one with a program that is almost finished, and with tests that students switch on themselves. The others start with an empty file.
 

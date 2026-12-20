@@ -213,9 +213,9 @@ gram of fat?</p>
 </tbody>
 </table>
 <h2 id="the-biology-a-tiny-heater">The biology: a tiny heater</h2>
-<p>You are always warmer than the air around you, so heat leaks out of
-your body all the time. To stay warm, you make new heat by burning food
-or fat.</p>
+<p>You are almost always warmer than the air around you, so heat leaks
+out of your body. To stay warm, you make new heat by burning food or
+fat.</p>
 <p>The bigger the difference in temperature, the more heat leaks
 away:</p>
 <p><strong>heat lost per second = leak × (body temperature − air
@@ -314,8 +314,8 @@ returns the bird 10 seconds later.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>body <span class="op">=</span> body<span class="op">.</span><span class="fu">add</span><span class="op">(</span><span class="kw">new</span> <span class="fu">TemperatureDifference</span><span class="op">(</span>degrees<span class="op">,</span> Temperature<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">K</span><span class="op">));</span></span></code></pre></div>
 <p>A <em>difference</em> of 1 kelvin is the same as a difference of 1
 °C.</p>
-<p><code>SimpleChart</code> draws a difference as well, so give it the
-difference with 0 °C.</p>
+<p><code>SimpleChart</code> can&#39;t draw a <code>Temperature</code>, only
+a difference. So give it the difference with 0 °C.</p>
 </details>
 
 <details>
@@ -334,7 +334,7 @@ warm exactly at sunrise? Let your program search.</p>
 <details>
 <summary>The answer</summary>
 
-<p>15 minutes before sunrise.</p>
+<p>About a quarter of an hour before sunrise.</p>
 <p>Real birds often start 1 to 2 hours before sunrise. Can you think of
 a reason?</p>
 </details>
@@ -374,8 +374,8 @@ question about the fat with yes or no as the answer:</p>
 <details>
 <summary>The answer</summary>
 
-<p>39 mg. But then it wakes up with almost nothing left, and one minute
-of bad luck is the end.</p>
+<p>About 40 mg. But then almost nothing is left in the morning, and one
+minute of bad luck is the end.</p>
 </details>
 
 <p>Now look at real birds. In summer, the hummingbirds in Canada went
@@ -431,8 +431,10 @@ bird stay in torpor, before it saves anything?</li>
 temperature below 35 °C is already dangerous.</p>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
-<li><strong>The fat in a warm night, and the 5% limit:</strong> <a href="https://doi.org/10.7554/eLife.70062">Reversal of the adipostat
-control of torpor during migration in hummingbirds</a> (2021).</li>
+<li><strong>The fat in a warm night, the energy in fat, and the 5%
+limit:</strong> <a href="https://doi.org/10.7554/eLife.70062">Reversal
+of the adipostat control of torpor during migration in hummingbirds</a>
+(2021).</li>
 <li><strong>The body temperature and the energy in torpor:</strong> <a href="https://doi.org/10.1242/jeb.248027">The mitochondrial physiology
 of torpor in ruby-throated hummingbirds</a> (2024).</li>
 <li><strong>The fat at 10 °C, and the reserve for the morning:</strong>
