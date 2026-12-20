@@ -1,33 +1,46 @@
-# For teachers: the biology exercise
+# For teachers: choose a biology exercise
 
-**Van Leeuwenhoek Biology has just started. This page helps you prepare its first exercise, and discuss it.**
+**Van Leeuwenhoek Biology has just started, with four exercises. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
-## The exercise
+## Choose an exercise
 
-| Exercise | Biology | Java | Maths | Stop after |
-|---|---|---|---|---|
-| [Why do you have a heart?](why_do_you_have_a_heart.md) | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
+*Maths* is what students need besides adding, subtracting, multiplying and dividing. Short on time? After the step in the last column, they have a complete result.
 
-It is for students from about 13 years old who know some Java, because it starts with an empty file. It helps to do [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) first.
+| Exercise | Level | Biology | Java | Maths | Stop after |
+|---|---|---|---|---|---|
+| [1. Blood cells](blood_cells.md) | 1 | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
+| [2. A billion bacteria](a_billion_bacteria.md) | 1 | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
+| [3. Why do you have a heart?](why_do_you_have_a_heart.md) | 1 | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
+| [4. The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
+
+**They are new to Java:** begin with Blood cells. It is the only one with a program that is almost finished, and with tests that students switch on themselves. The others start with an empty file.
+
+**Do these first:** Why do you have a heart? before The giraffe. Do [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart?, if simulations are new.
 
 ## Do it for real
 
-| What you do | What you need |
-|---|---|
-| Watch a drop of ink spread in water that stands still, and in water that you stir | Two glasses, ink or food coloring |
-| Measure your pulse, sitting still and after the stairs | Stopwatch |
+| Exercise | What you do | What you need |
+|---|---|---|
+| Blood cells | Count out 2.4 million: how long would you need, at one per second? | Calculator |
+| A billion bacteria | Let dough rise, and measure its height every 10 minutes | Flour, yeast, water, a glass with a ruler |
+| Why do you have a heart? | Watch a drop of ink spread in water that stands still, and in water that you stir | Two glasses, ink or food coloring |
+| Why do you have a heart? | Measure your pulse, sitting still and after the stairs | Stopwatch |
+| The giraffe | Suck up water through a long tube, higher and higher | A clean transparent tube of 2 meters, a bucket |
 
-**Take care:** somebody who may not do sports should not run up the stairs either. A pulse is also something personal, so let students decide if they want to share theirs.
+**Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well.
 
 ## Questions to discuss
 
-- **Step 1:** every molecule moves by chance. How can the average still be so exact?
-- **Step 2:** why can a cell live without a heart, and you can't?
-- **Step 4:** insects have no lungs, but tiny tubes that bring air to their cells. What does that have to do with their size?
-- **How sure is this?:** the answer could also be 7 years instead of 10. Does that change the conclusion?
+- **Blood cells, step 4:** the calculation says 12 days, and real life says 36. What is missing in the model?
+- **A billion bacteria, step 2:** the program says that bacteria are heavier than the Earth after two days. The calculation is right. So what is wrong?
+- **A billion bacteria, step 3:** what other things grow like this, and what stops them?
+- **Why do you have a heart?, step 1:** every molecule moves by chance. How can the average still be so exact?
+- **Why do you have a heart?, step 4:** insects have no lungs, but tiny tubes that bring air to their cells. What does that have to do with their size?
+- **The giraffe, step 3:** a longer neck is useless without a stronger heart. How can both have changed at the same time?
+- **The giraffe, step 5:** scientists don't agree about the dinosaurs. What would you need to know to decide?
 
 ## Solutions and tests
 
-The complete program is on a separate branch on GitHub, with the name `solutions`: [see the solution](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises) and [its tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).
+The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises) and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).
