@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#f4f7fb" role="img" aria-label="A hummingbird sleeps on a branch. It has 250 milligrams of fat, and must wait 10 hours for breakfast">
+<rect width="800" height="450" rx="12" fill="#1f2b47"/>
+<text x="400" y="50" text-anchor="middle" font-size="24" font-weight="bold">How does a hummingbird survive the night?</text>
+<path d="M104 92a40 40 0 1 0 38 56a34 34 0 0 1 -38 -56z" fill="#f6e3a1"/>
+<g fill="#f6e3a1"><circle cx="210" cy="110" r="2.5"/><circle cx="60" cy="230" r="2.5"/><circle cx="470" cy="100" r="2.5"/><circle cx="560" cy="130" r="2"/><circle cx="740" cy="100" r="2.5"/><circle cx="170" cy="210" r="2"/><circle cx="690" cy="150" r="2"/><circle cx="120" cy="290" r="2"/></g>
+<path d="M0 372Q200 340 520 356" fill="none" stroke="#7a5233" stroke-width="16" stroke-linecap="round"/>
+<g fill="#4f8a4c"><path d="M70 356q-8 -40 30 -52q10 38 -30 52z"/><path d="M128 366q10 40 48 34q-6 -38 -48 -34z"/><path d="M470 348q12 -40 50 -34q-8 36 -50 34z"/></g>
+<path d="M262 318L206 420L236 412L250 424L302 336z" fill="#1d6b4a" stroke="#123f2c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M300 346v14M326 346v14" stroke="#d9a066" stroke-width="5" stroke-linecap="round"/>
+<path d="M372 178L486 136" stroke="#0f1728" stroke-width="7" stroke-linecap="round"/>
+<path d="M250 290C246 226 290 204 314 188C322 152 374 146 384 182C392 208 376 222 378 250C382 310 346 352 304 350C270 348 252 326 250 290z" fill="#2f9e6b" stroke="#123f2c" stroke-width="3"/>
+<path d="M378 250C382 310 346 352 304 350C330 330 336 262 352 226C366 232 376 240 378 250z" fill="#e8ece4"/>
+<path d="M384 188C386 212 374 226 354 228C342 214 352 196 384 188z" fill="#c8452f"/>
+<path d="M262 276C258 310 240 350 214 384C262 372 312 330 316 276C300 252 272 252 262 276z" fill="#237a53" stroke="#123f2c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M344 178q9 8 18 0" fill="none" stroke="#0f1728" stroke-width="4" stroke-linecap="round"/>
+<g font-weight="bold" fill="#b9c7e6"><text x="392" y="122" font-size="18">z</text><text x="408" y="104" font-size="24">z</text></g>
+<text x="560" y="212" font-size="30" font-weight="bold">250 mg of fat</text><text x="560" y="240" fill="#b9c7e6">is all it has</text>
+<text x="560" y="300" font-size="30" font-weight="bold">10 hours</text><text x="560" y="328" fill="#b9c7e6">until breakfast</text>
+</svg>

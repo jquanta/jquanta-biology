@@ -1,6 +1,6 @@
 # For teachers: choose a biology exercise
 
-**Van Leeuwenhoek Biology has just started, with four exercises. This page helps you choose one, prepare it and discuss it.**
+**Van Leeuwenhoek Biology has just started, with five exercises. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -13,11 +13,12 @@
 | [1. Blood cells](blood_cells.md) | 1 | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
 | [2. A billion bacteria](a_billion_bacteria.md) | 1 | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
 | [3. Why do you have a heart?](why_do_you_have_a_heart.md) | 1 | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
-| [4. The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
+| [1. The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
+| [1. The hummingbird](the_hummingbird.md) | 3 | Body heat, energy, torpor | Records, an enum, a simulation | Small steps in time | Step 3 |
 
 **They are new to Java:** begin with Blood cells. It is the only one with a program that is almost finished, and with tests that students switch on themselves. The others start with an empty file.
 
-**Do these first:** Why do you have a heart? before The giraffe. Do [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart?, if simulations are new.
+**Do these first:** Why do you have a heart? before The giraffe. Do [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart? and before The hummingbird, if simulations are new.
 
 ## Do it for real
 
@@ -28,6 +29,7 @@
 | Why do you have a heart? | Watch a drop of ink spread in water that stands still, and in water that you stir | Two glasses, ink or food coloring |
 | Why do you have a heart? | Measure your pulse, sitting still and after the stairs | Stopwatch |
 | The giraffe | Suck up water through a long tube, higher and higher | A clean transparent tube of 2 meters, a bucket |
+| The hummingbird | Fill a small and a large cup with warm water, and measure which one cools down faster | Two cups, a thermometer |
 
 **Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well.
 
@@ -40,6 +42,7 @@
 - **Why do you have a heart?, step 4:** insects have no lungs, but tiny tubes that bring air to their cells. What does that have to do with their size?
 - **The giraffe, step 3:** a longer neck is useless without a stronger heart. How can both have changed at the same time?
 - **The giraffe, step 5:** scientists don't agree about the dinosaurs. What would you need to know to decide?
+- **The hummingbird, step 5:** the program says that torpor at sunset is always best, and real birds don't do it. What does the program not know?
 
 ## Solutions and tests
 
