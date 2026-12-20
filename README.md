@@ -7,8 +7,12 @@
 | [Blood cells](docs/blood_cells.md) | 1 | How many new ones do you make every second? |
 | [A billion bacteria](docs/a_billion_bacteria.md) | 1 | When does one bacterium become a billion, and what stops it? |
 | [Why do you have a heart?](docs/why_do_you_have_a_heart.md) | 1 | Oxygen can travel by itself. So what is a heart for? |
+| [The stubbed toe](docs/the_stubbed_toe.md) | 1 | Why do you feel the bump first, and the pain later? |
 | [The giraffe](docs/the_giraffe.md) | 2 | How does blood get to a head that is so high? |
+| [Measles at school](docs/measles_at_school.md) | 2 | Can the vaccination of others protect you? |
+| [Read the DNA](docs/read_the_dna.md) | 2 | What happens if one letter of a gene changes? |
 | [The hummingbird](docs/the_hummingbird.md) | 3 | How does it survive a cold night on a quarter of a gram of fat? |
+| [The peppered moth](docs/the_peppered_moth.md) | 3 | Can hungry birds change the color of a species in 50 years? |
 
 - **Start:** open `src/main/java/leeuwenhoek/exercises/BloodCells.java`. You need Java 25 or newer.
 - **Solutions:** on the branch `solutions`, with their tests.
