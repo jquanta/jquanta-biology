@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Van Leeuwenhoek Biology</title>
+  <meta name="description" content="Your body and your cells in numbers, in Java. Just started, with one exercise.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markhm.github.io/van-leeuwenhoek-biology/">
+  <meta property="og:title" content="Van Leeuwenhoek Biology: your body and your cells in numbers">
+  <meta property="og:description" content="Discover biology and programming together, in Java. Free for everybody.">
+  <link rel="stylesheet" href="docs/exercise.css">
+  <style>
+    body { max-width: 62rem; padding-top: 4rem; position: relative; }
+    .theme { position: absolute; top: 1rem; right: 1.25rem; font: inherit; font-size: .88rem; font-weight: 600; color: var(--accent); background: var(--box); border: 1px solid var(--line); border-radius: 8px; padding: .3rem .8rem; cursor: pointer; }
+    .theme:hover { border-color: var(--accent); }
+    .theme:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .theme[hidden] { display: none; }
+    .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; }
+    .hero > *, .two > * { min-width: 0; }
+    .hero h1 { font-size: 2.9rem; letter-spacing: -.02em; margin-bottom: .75rem; }
+    .hero svg { display: block; width: 100%; max-width: 20rem; margin: 0 auto; }
+    .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
+    .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+    .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
+    h2 { font-size: 1.7rem; margin-top: 3.5rem; }
+    .text { max-width: 42rem; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
+    footer { margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+    .chain { fill: none; stroke: var(--soft); stroke-width: 3; }
+    .off { fill: var(--box); stroke: var(--soft); stroke-width: 2; }
+    .lens { fill: var(--bg); stroke: var(--text); stroke-width: 5; }
+    .germ { fill: none; stroke: var(--soft); stroke-width: 15; stroke-linecap: round; }
+    .hotgerm { stroke: var(--accent); }
+    @media (max-width: 48rem) { .hero h1 { font-size: 2.3rem; } .hero, .two { grid-template-columns: 1fr; } .hero svg { max-width: 14rem; } }
+  </style>
+  <script>
+    // Light or dark, if you have chosen one here or on one of the other websites
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<button class="theme" type="button" hidden></button>
+<main>
+  <div class="hero">
+    <div>
+      <h1>Van Leeuwenhoek Biology</h1>
+      <p class="lead"><strong>Your body and your cells in numbers, in Java.</strong> You start with something that you want to know about living things, and find the answer with a small program.</p>
+      <p class="go"><a class="main" href="docs/why_do_you_have_a_heart.html">Start with the first exercise</a> <a href="https://github.com/markhm/van-leeuwenhoek-biology">See the code on GitHub</a></p>
+    </div>
+    <svg viewBox="6 6 274 274" aria-hidden="true"><circle class="lens" cx="143" cy="143" r="128"/><path class="germ" transform="translate(95 85) rotate(30)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(170 70) rotate(-25)" d="M-14 0H14"/><path class="germ" transform="translate(210 130) rotate(60)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(75 150) rotate(-50)" d="M-14 0H14"/><path class="germ" transform="translate(140 150) rotate(10)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(185 200) rotate(-15)" d="M-14 0H14"/><path class="germ" transform="translate(110 215) rotate(40)" d="M-14 0H14"/><circle class="off" cx="130" cy="105" r="6"/><circle class="off" cx="141" cy="112" r="6"/><circle class="off" cx="152" cy="106" r="6"/><circle class="off" cx="163" cy="113" r="6"/><circle class="off" cx="150" cy="240" r="6"/><circle class="off" cx="160" cy="247" r="6"/><circle class="off" cx="60" cy="190" r="6"/><path class="chain" d="M205 165q6 -10 12 0t12 0t12 0"/></svg>
+  </div>
+
+  <h2 id="exercises">The first exercise</h2>
+  <div class="text">
+    <p><strong><a href="docs/why_do_you_have_a_heart.html">Why do you have a heart?</a></strong> Oxygen can travel through your body by itself. So why does your heart work day and night? You let molecules wander, measure your own pulse, and find out why a flatworm is flat. From about 13 years old.</p>
+    <p>This project has just started, and this is the only exercise so far. Did you try it? <a href="https://github.com/markhm/van-leeuwenhoek-biology/issues">Tell us</a> what you liked, and where you got stuck.</p>
+    <p>Is Java new for you? Begin with <a href="https://markhm.github.io/stevin-physics/docs/getting_started.html">Getting started</a> at Stevin Physics.</p>
+  </div>
+
+  <h2 id="types">Numbers that know what they are</h2>
+  <div class="two">
+    <div>
+      <p>Here, <strong>every quantity has its own type</strong>, such as <code>Volume</code>, <code>Duration</code> and <code>Length</code>. The blood of one heartbeat, divided by the time it takes, is a flow. If you think it’s something else, your program doesn’t start.</p>
+      <p>This is the work of <a href="https://djunits.org/manual/">DJUnits</a>, by Alexander Verbraeck and colleagues.</p>
+    </div>
+    <pre><code>Volume blood = new Volume(0.07, Volume.Unit.L);
+Duration beat = new Duration(0.9, Duration.Unit.s);
+
+FlowVolume right = blood.divide(beat);
+Speed wrong = blood.divide(beat);
+
+error: incompatible types</code></pre>
+  </div>
+
+  <h2 id="van-leeuwenhoek">Who was Van Leeuwenhoek?</h2>
+  <div class="text">
+    <p>Antonie van Leeuwenhoek (1632-1723) sold cloth in Delft. He made his own small microscopes, and looked at everything: water, blood, and even what was between his teeth. He was the first person who saw bacteria.</p>
+    <p>He looked at the plaque from his own teeth, and wrote in 1683 to the Royal Society in London about the little living animals that he saw moving in it. He didn’t study at a university. He was just very curious, and looked better than anybody else.</p>
+  </div>
+</main>
+<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a> and <a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>. Free to use, change and share under the <a href="https://github.com/markhm/van-leeuwenhoek-biology/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<script>
+  // The button for light or dark. If you choose what your computer uses already, the page follows the computer again
+  const themeButton = document.querySelector('.theme');
+  const computerIsDark = matchMedia('(prefers-color-scheme: dark)');
+
+  function isDark() {
+    const chosen = document.documentElement.dataset.theme;
+    return chosen ? chosen === 'dark' : computerIsDark.matches;
+  }
+
+  function showThemeButton() {
+    themeButton.textContent = isDark() ? '☀ Light' : '☾ Dark';
+    themeButton.setAttribute('aria-label', 'Switch to ' + (isDark() ? 'light' : 'dark') + ' colors');
+  }
+
+  themeButton.addEventListener('click', () => {
+    const dark = !isDark();
+    const theme = dark === computerIsDark.matches ? '' : dark ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('theme', theme); } catch { /* then only this page changes */ }
+    showThemeButton();
+  });
+  computerIsDark.addEventListener('change', showThemeButton);
+  themeButton.hidden = false;
+  showThemeButton();
+</script>
+</body>
+</html>
