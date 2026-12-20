@@ -3,11 +3,11 @@ package leeuwenhoek.exercises;
 import org.djunits.quantity.*;
 
 /**
- * Exercise: how many red blood cells does your body make every second?
- *
- * The assignment is in docs/blood_cells. Every method below that says TODO is yours to finish.
+ * Solution of the exercise in docs/blood_cells.
  */
 public class BloodCells {
+
+    private static final Density BLOOD = new Density(1060, Density.Unit.kg_m3);
 
     public static void main(String[] args) {
         // 5 million cells in every cubic millimeter of blood
@@ -40,34 +40,35 @@ public class BloodCells {
      * Step 1: calculates how many cells there are in this much blood.
      */
     public static Dimensionless numberOfCells(VolumetricObjectDensity cellsInBlood, Volume blood) {
-        return null; // TODO
+        return cellsInBlood.multiply(blood);
     }
 
     /**
      * Step 2: calculates how many new cells you need per second, if every cell lives this long.
      */
     public static Frequency newCells(Dimensionless cells, Duration lifeOfACell) {
-        return null; // TODO
+        return cells.divide(lifeOfACell);
     }
 
     /**
      * Step 3: calculates how long the line is if you put all cells next to each other.
      */
     public static Length lengthOfTheLine(Dimensionless cells, Length widthOfACell) {
-        return null; // TODO
+        return widthOfACell.scaleBy(cells.si);
     }
 
     /**
      * Step 4: calculates how long it takes to make this many cells at this speed.
      */
     public static Duration timeToMake(Dimensionless cells, Frequency speed) {
-        return null; // TODO
+        return cells.divide(speed);
     }
 
     /**
      * Step 5: calculates how much blood somebody with this mass has.
      */
     public static Volume bloodOf(Mass person) {
-        return null; // TODO
+        Mass blood = person.scaleBy(0.07);
+        return blood.divide(BLOOD);
     }
 }
