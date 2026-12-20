@@ -26,7 +26,7 @@ You can see it at home. Let a glass of water stand until it doesn't move anymore
 Make it a game of heads or tails. The molecule starts at 0. Every turn, you toss a coin: heads is one step to the right, tails is one step to the left. For oxygen in water, these numbers fit well:
 
 - one step is 1 micrometer (`Length.Unit.mum`), which is a thousandth of a millimeter
-- one step takes 0.25 milliseconds (`Duration.Unit.ms`)
+- one step takes 0.2 milliseconds (`Duration.Unit.ms`)
 
 Let a molecule take 100 steps. How far is it from the start? Run your program a few times. Every time, the answer is different!
 
@@ -68,9 +68,9 @@ Now the important question. What do you think happens with 400 steps, four times
 
 | Steps | Time | Distance |
 |---|---|---|
-| 100 | 25 ms | 8 micrometers |
-| 400 | 100 ms | 16 micrometers |
-| 1600 | 400 ms | 32 micrometers |
+| 100 | 20 ms | 8 micrometers |
+| 400 | 80 ms | 16 micrometers |
+| 1600 | 320 ms | 32 micrometers |
 
 Four times as many steps bring you only **twice** as far. You have just discovered the law of diffusion, with nothing but a coin.
 
@@ -80,7 +80,7 @@ Four times as many steps bring you only **twice** as far. You have just discover
 
 Turn it around: to get twice as far, a molecule needs four times as long. Three times as far takes nine times as long. Do you see the rule?
 
-Write a method that tells you how long oxygen wanders to get somewhere. You know one answer already: 8 micrometers takes 25 milliseconds. How long does it take to cross:
+Write a method that tells you how long oxygen wanders to get somewhere. You know one answer already: 8 micrometers takes 20 milliseconds. How long does it take to cross:
 
 1. a cell of 10 micrometers
 2. a layer of 1 millimeter, about as thick as a coin
@@ -92,7 +92,7 @@ Don't simulate the last one. Your computer would be busy for a very long time!
 <details>
 <summary>Hint: how do you use the rule?</summary>
 
-How many times as far is it as 8 micrometers? Call that number `times`. Then it takes `times × times` as long as 25 milliseconds. `distance.divide(otherDistance).si()` gives you that number.
+How many times as far is it as 8 micrometers? Call that number `times`. Then it takes `times × times` as long as 20 milliseconds. `distance.divide(otherDistance).si()` gives you that number.
 
 </details>
 
@@ -101,12 +101,12 @@ How many times as far is it as 8 micrometers? Call that number `times`. Then it 
 
 | Distance | Time |
 |---|---|
-| 10 micrometers | 0.04 seconds |
-| 1 millimeter | 6.5 minutes |
-| 1 centimeter | 11 hours |
-| 1 meter | **12 years** |
+| 10 micrometers | 0.03 seconds |
+| 1 millimeter | 5 minutes |
+| 1 centimeter | 9 hours |
+| 1 meter | **10 years** |
 
-If you are 13 now, the oxygen that set off when you were a baby would be arriving in your toes just about now. How close was your guess?
+If you are 13 now, the oxygen that set off when you were 3 would be arriving in your toes just about now. How close was your guess?
 
 </details>
 
@@ -144,7 +144,7 @@ Your own heart is smaller, but you also have less blood. So for you it's about a
 
 </details>
 
-From 12 years to 1 minute: that is why you have a heart.
+From 10 years to 1 minute: that is why you have a heart.
 
 Now run up and down the stairs, and measure again. What does your heart do, and why?
 
@@ -158,8 +158,8 @@ A flatworm has no heart and no blood. Oxygen just wanders in through its skin, f
 <details>
 <summary>The answer</summary>
 
-1. 24 seconds. It's only a quarter of a millimeter to the middle.
-2. 11 days. Its cells would have died long before that.
+1. 20 seconds. It's only a quarter of a millimeter to the middle.
+2. 9 days. Its cells would have died long before that.
 
 So a flatworm isn't flat by accident. **Without a heart, you have to be very small or very flat.** And every big animal needs something that pumps.
 
@@ -176,7 +176,7 @@ How long does the oxygen need for that last bit? And what if your capillaries we
 <details>
 <summary>The answer</summary>
 
-1 to 4 seconds. From 1 millimeter away, it would be 6.5 minutes. A cell that works hard can't wait that long.
+1 to 3 seconds. From 1 millimeter away, it would be 5 minutes. A cell that works hard can't wait that long.
 
 So your body uses both: **your heart for the long way, and wandering for the last little bit.** That is why you have so many capillaries.
 
@@ -186,7 +186,7 @@ August Krogh, a scientist in Copenhagen, wanted to know how your muscles get mor
 
 ## How sure is this?
 
-The numbers are rounded, and no two people are the same. Oxygen wanders a bit faster or slower in muscle than in water, so it could also be 7 years, or 14. But whether it's 7 or 14 doesn't matter here: you can't wait for it. In biology, an answer that is roughly right often tells you enough.
+The numbers are rounded, and no two people are the same. Oxygen wanders faster in one part of your body than in another, so it could also be 7 years. But whether it's 7 or 10 doesn't matter here: you can't wait for it. In biology, an answer that is roughly right often tells you enough.
 
 ## Extra challenges
 
@@ -196,7 +196,7 @@ The numbers are rounded, and no two people are the same. Oxygen wanders a bit fa
 
 ## Where the numbers come from
 
-- **How fast oxygen wanders:** scientists measured 1.75 to 3.6 billionths of a square meter per second at 37 °C, depending on the tissue ([BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125)). The steps in this exercise fit 2 billionths.
+- **How fast oxygen wanders:** 2.6 billionths of a square meter per second in [water of 37 °C](https://pmc.ncbi.nlm.nih.gov/articles/PMC6187926/), and 3.6 in the [liver of a rat](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125). The steps in this exercise fit 2.5.
 - **The heart:** [Human Physiology](https://iu.pressbooks.pub/humanphys/chapter/cardiac-output/), Indiana University.
 - **The flatworm:** it has [no heart and no blood](https://en.wikipedia.org/wiki/Flatworm), and its thickness comes from a [lecture](https://www.math.fsu.edu/~mesterto/Courses/MAC2311/Notes/Lecture15.pdf) at Florida State University.
 - **The distance to a capillary:** [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26848/).

@@ -191,8 +191,7 @@ to the left. For oxygen in water, these numbers fit well:</p>
 <ul>
 <li>one step is 1 micrometer (<code>Length.Unit.mum</code>), which is a
 thousandth of a millimeter</li>
-<li>one step takes 0.25 milliseconds
-(<code>Duration.Unit.ms</code>)</li>
+<li>one step takes 0.2 milliseconds (<code>Duration.Unit.ms</code>)</li>
 </ul>
 <p>Let a molecule take 100 steps. How far is it from the start? Run your
 program a few times. Every time, the answer is different!</p>
@@ -242,17 +241,17 @@ four times as many? And with 1600?</p>
 <tbody>
 <tr>
 <td>100</td>
-<td>25 ms</td>
+<td>20 ms</td>
 <td>8 micrometers</td>
 </tr>
 <tr>
 <td>400</td>
-<td>100 ms</td>
+<td>80 ms</td>
 <td>16 micrometers</td>
 </tr>
 <tr>
 <td>1600</td>
-<td>400 ms</td>
+<td>320 ms</td>
 <td>32 micrometers</td>
 </tr>
 </tbody>
@@ -267,7 +266,7 @@ coin.</p>
 long. Three times as far takes nine times as long. Do you see the
 rule?</p>
 <p>Write a method that tells you how long oxygen wanders to get
-somewhere. You know one answer already: 8 micrometers takes 25
+somewhere. You know one answer already: 8 micrometers takes 20
 milliseconds. How long does it take to cross:</p>
 <ol type="1">
 <li>a cell of 10 micrometers</li>
@@ -282,7 +281,7 @@ long time!</p>
 
 <p>How many times as far is it as 8 micrometers? Call that number
 <code>times</code>. Then it takes <code>times × times</code> as long as
-25 milliseconds. <code>distance.divide(otherDistance).si()</code> gives
+20 milliseconds. <code>distance.divide(otherDistance).si()</code> gives
 you that number.</p>
 </details>
 
@@ -299,24 +298,24 @@ you that number.</p>
 <tbody>
 <tr>
 <td>10 micrometers</td>
-<td>0.04 seconds</td>
+<td>0.03 seconds</td>
 </tr>
 <tr>
 <td>1 millimeter</td>
-<td>6.5 minutes</td>
+<td>5 minutes</td>
 </tr>
 <tr>
 <td>1 centimeter</td>
-<td>11 hours</td>
+<td>9 hours</td>
 </tr>
 <tr>
 <td>1 meter</td>
-<td><strong>12 years</strong></td>
+<td><strong>10 years</strong></td>
 </tr>
 </tbody>
 </table>
-<p>If you are 13 now, the oxygen that set off when you were a baby would
-be arriving in your toes just about now. How close was your guess?</p>
+<p>If you are 13 now, the oxygen that set off when you were 3 would be
+arriving in your toes just about now. How close was your guess?</p>
 </details>
 
 <p>So wandering is perfect inside a cell, and hopeless for a whole
@@ -357,7 +356,7 @@ that make no sense.</p>
 it&#39;s about a minute as well.</p>
 </details>
 
-<p>From 12 years to 1 minute: that is why you have a heart.</p>
+<p>From 10 years to 1 minute: that is why you have a heart.</p>
 <p>Now run up and down the stairs, and measure again. What does your
 heart do, and why?</p>
 <h2 id="step-4-animals-without-a-heart">Step 4: animals without a
@@ -376,8 +375,8 @@ middle?</li>
 <summary>The answer</summary>
 
 <ol type="1">
-<li>24 seconds. It&#39;s only a quarter of a millimeter to the middle.</li>
-<li>11 days. Its cells would have died long before that.</li>
+<li>20 seconds. It&#39;s only a quarter of a millimeter to the middle.</li>
+<li>9 days. Its cells would have died long before that.</li>
 </ol>
 <p>So a flatworm isn&#39;t flat by accident. <strong>Without a heart, you
 have to be very small or very flat.</strong> And every big animal needs
@@ -396,8 +395,8 @@ capillaries were 1 millimeter away?</p>
 <details>
 <summary>The answer</summary>
 
-<p>1 to 4 seconds. From 1 millimeter away, it would be 6.5 minutes. A
-cell that works hard can&#39;t wait that long.</p>
+<p>1 to 3 seconds. From 1 millimeter away, it would be 5 minutes. A cell
+that works hard can&#39;t wait that long.</p>
 <p>So your body uses both: <strong>your heart for the long way, and
 wandering for the last little bit.</strong> That is why you have so many
 capillaries.</p>
@@ -410,10 +409,10 @@ start to work. Then there is always one close by. In 1920, he received
 the Nobel Prize for it.</p>
 <h2 id="how-sure-is-this">How sure is this?</h2>
 <p>The numbers are rounded, and no two people are the same. Oxygen
-wanders a bit faster or slower in muscle than in water, so it could also
-be 7 years, or 14. But whether it&#39;s 7 or 14 doesn&#39;t matter here: you
-can&#39;t wait for it. In biology, an answer that is roughly right often
-tells you enough.</p>
+wanders faster in one part of your body than in another, so it could
+also be 7 years. But whether it&#39;s 7 or 10 doesn&#39;t matter here: you can&#39;t
+wait for it. In biology, an answer that is roughly right often tells you
+enough.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
 <ul>
 <li><strong>The elephant and the mouse.</strong> The heart of an
@@ -429,10 +428,10 @@ capillary at about 1 millimeter per second.</li>
 </ul>
 <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
 <ul>
-<li><strong>How fast oxygen wanders:</strong> scientists measured 1.75
-to 3.6 billionths of a square meter per second at 37 °C, depending on
-the tissue (<a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125">BioNumbers</a>).
-The steps in this exercise fit 2 billionths.</li>
+<li><strong>How fast oxygen wanders:</strong> 2.6 billionths of a square
+meter per second in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6187926/">water of 37
+°C</a>, and 3.6 in the <a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125">liver
+of a rat</a>. The steps in this exercise fit 2.5.</li>
 <li><strong>The heart:</strong> <a href="https://iu.pressbooks.pub/humanphys/chapter/cardiac-output/">Human
 Physiology</a>, Indiana University.</li>
 <li><strong>The flatworm:</strong> it has <a href="https://en.wikipedia.org/wiki/Flatworm">no heart and no blood</a>,
