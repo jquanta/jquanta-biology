@@ -193,6 +193,6 @@ The 24% is only for this gene, and for mutations that are all equally likely. In
 - **The code, and who discovered it:** [Genetic code](https://en.wikipedia.org/wiki/Genetic_code) on Wikipedia.
 - **Sickle cell disease and malaria:** [Sickle cell disease](https://en.wikipedia.org/wiki/Sickle_cell_disease) on Wikipedia, and [the protection against malaria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4512610/) (2015).
 - **The number of letters in a cell:** [Human genome](https://en.wikipedia.org/wiki/Human_genome) on Wikipedia.
-- **The distance between two letters:** [DNA](https://en.wikipedia.org/wiki/DNA) on Wikipedia.
+- **The distance between two letters:** [Base pair](https://en.wikipedia.org/wiki/Base_pair) on Wikipedia.
 
 **Next:** [How does a hummingbird survive the night?](the_hummingbird.md)

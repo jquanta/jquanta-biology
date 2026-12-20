@@ -180,7 +180,7 @@ Always ask: how many of *how many*?
 ## Extra challenges
 
 - **Stay at home.** Let sick students stay at home after they have met 5 others. How many must be immune now?
-- **Two schools.** Put all students who are not immune in the same class, and let students meet mostly their own class. Is 95% in the whole school still enough?
+- **One class.** Put all students who are not immune in the same class, and let students meet mostly their own class. Is 95% in the whole school still enough?
 - **Your own virus.** Give it another number of contacts, and find the limit, first with a calculation and then with your program.
 
 ## Where the numbers come from
