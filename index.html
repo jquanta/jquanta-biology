@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Van Leeuwenhoek Biology</title>
-  <meta name="description" content="Your body and your cells in numbers, in Java. Just started, with one exercise.">
+  <meta name="description" content="Your body and your cells in numbers, in Java. Exercises to discover biology and programming.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://markhm.github.io/van-leeuwenhoek-biology/">
   <meta property="og:title" content="Van Leeuwenhoek Biology: your body and your cells in numbers">
@@ -23,6 +23,14 @@
     .lead { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.5rem; }
     .go { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
     .go .main { background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; padding: .6rem 1.1rem; border-radius: 8px; }
+    .cards { list-style: none; padding: 0; margin: 1.5rem 0 2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 2rem 1.5rem; }
+    .cards li { margin: 0; }
+    .cards a { text-decoration: none; display: block; }
+    .cards a:hover h3 { text-decoration: underline; }
+    .cards img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f7fb; border: 1px solid var(--line); margin: 0 0 .75rem; }
+    .cards h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
+    .cards p { margin: 0 0 .25rem; line-height: 1.45; }
+    .about { color: var(--soft); font-size: .88rem; }
     h2 { font-size: 1.7rem; margin-top: 3.5rem; }
     .text { max-width: 42rem; }
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; }
@@ -46,16 +54,21 @@
     <div>
       <h1>Van Leeuwenhoek Biology</h1>
       <p class="lead"><strong>Your body and your cells in numbers, in Java.</strong> You start with something that you want to know about living things, and find the answer with a small program.</p>
-      <p class="go"><a class="main" href="docs/why_do_you_have_a_heart.html">Start with the first exercise</a> <a href="https://github.com/markhm/van-leeuwenhoek-biology">See the code on GitHub</a></p>
+      <p class="go"><a class="main" href="docs/blood_cells.html">Start with exercise 1</a> <a href="https://github.com/markhm/van-leeuwenhoek-biology">See the code on GitHub</a></p>
     </div>
     <svg viewBox="6 6 274 274" aria-hidden="true"><circle class="lens" cx="143" cy="143" r="128"/><path class="germ" transform="translate(95 85) rotate(30)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(170 70) rotate(-25)" d="M-14 0H14"/><path class="germ" transform="translate(210 130) rotate(60)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(75 150) rotate(-50)" d="M-14 0H14"/><path class="germ" transform="translate(140 150) rotate(10)" d="M-14 0H14"/><path class="germ hotgerm" transform="translate(185 200) rotate(-15)" d="M-14 0H14"/><path class="germ" transform="translate(110 215) rotate(40)" d="M-14 0H14"/><circle class="off" cx="130" cy="105" r="6"/><circle class="off" cx="141" cy="112" r="6"/><circle class="off" cx="152" cy="106" r="6"/><circle class="off" cx="163" cy="113" r="6"/><circle class="off" cx="150" cy="240" r="6"/><circle class="off" cx="160" cy="247" r="6"/><circle class="off" cx="60" cy="190" r="6"/><path class="chain" d="M205 165q6 -10 12 0t12 0t12 0"/></svg>
   </div>
 
-  <h2 id="exercises">The first exercise</h2>
+  <h2 id="exercises">The exercises</h2>
+  <ol class="cards">
+    <li><a href="docs/blood_cells.html"><img src="docs/blood_cells.svg" alt=""><h3>1. Blood cells</h3></a><p>How many new ones do you make every second?</p><p class="about">Level 1. You only fill in the calculations</p></li>
+    <li><a href="docs/a_billion_bacteria.html"><img src="docs/bacteria.svg" alt=""><h3>2. A billion bacteria</h3></a><p>When does one bacterium become a billion, and what stops it?</p><p class="about">Level 1. About growth, food and fridges</p></li>
+    <li><a href="docs/why_do_you_have_a_heart.html"><img src="docs/heart.svg" alt=""><h3>3. Why do you have a heart?</h3></a><p>Oxygen can travel by itself. So what is a heart for?</p><p class="about">Level 1. About cells, oxygen and flatworms</p></li>
+    <li><a href="docs/the_giraffe.html"><img src="docs/giraffe.svg" alt=""><h3>4. The giraffe</h3></a><p>How does blood get to a head that is so high?</p><p class="about">Level 2. About blood pressure, and dinosaurs</p></li>
+  </ol>
   <div class="text">
-    <p><strong><a href="docs/why_do_you_have_a_heart.html">Why do you have a heart?</a></strong> Oxygen can travel through your body by itself. So why does your heart work day and night? You let molecules wander, measure your own pulse, and find out why a flatworm is flat. From about 13 years old.</p>
-    <p>This project has just started, and this is the only exercise so far. Did you try it? <a href="https://github.com/markhm/van-leeuwenhoek-biology/issues">Tell us</a> what you liked, and where you got stuck.</p>
-    <p>Is Java new for you? Begin with <a href="https://markhm.github.io/docs/getting_started.html">Getting started</a>. Are you a teacher, or do you help somebody? Then read <a href="docs/for_teachers.html">For teachers</a>.</p>
+    <p>Level 1 is from about 13 years old, and level 2 from about 15. Is Java new for you? Begin with <a href="https://markhm.github.io/docs/getting_started.html">Getting started</a>. Are you a teacher, or do you help somebody? Then read <a href="docs/for_teachers.html">For teachers</a>.</p>
+    <p>This project has just started. Did you try an exercise? <a href="https://github.com/markhm/van-leeuwenhoek-biology/issues">Tell us</a> what you liked, and where you got stuck.</p>
   </div>
 
   <h2 id="types">Numbers that know what they are</h2>
@@ -79,7 +92,7 @@ error: incompatible types</code></pre>
     <p>He looked at the plaque from his own teeth, and wrote in 1683 to the Royal Society in London about the little living animals that he saw moving in it. He didn’t study at a university. He was just very curious, and looked better than anybody else.</p>
   </div>
 </main>
-<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a> and <a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>. Free to use, change and share under the <a href="https://github.com/markhm/van-leeuwenhoek-biology/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Part of <a href="https://markhm.github.io/">Learn and play with science, in Java</a>, together with <a href="https://markhm.github.io/stevin-physics/">Stevin Physics</a> and <a href="https://markhm.github.io/vant-hoff-chemistry/">Van ’t Hoff Chemistry</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors.<br> Free to use, change and share under the <a href="https://github.com/markhm/van-leeuwenhoek-biology/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 <script>
   // The button for light or dark. If you choose what your computer uses already, the page follows the computer again
   const themeButton = document.querySelector('.theme');

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="A giraffe. Its brain is 1.5 to 3 meters above its heart">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">How does blood get to the head of a giraffe?</text>
+<rect y="376" width="800" height="32" fill="#cfe3b8"/><path d="M0 376H800" stroke="#8fb070" stroke-width="3"/>
+<g transform="translate(28 26.5) scale(.93)"><g stroke="#7a4a1d" stroke-width="3" stroke-linejoin="round" fill="#e9b44c">
+<path d="M302 262v114h15V268zM336 262v114h15V262zM430 262v114h15V258zM462 252v124h15V244z"/>
+<path d="M296 226Q286 208 318 203Q380 206 428 190L476 100Q484 84 506 90L500 120L474 214Q484 252 470 266Q380 280 306 270Q292 250 296 226Z"/>
+<path d="M476 102Q478 74 506 72L548 92Q558 100 548 108L512 112Q494 116 488 108Z"/>
+<path d="M484 78l-14 -10l18 2z"/><path d="M494 74v-18M504 73v-18" fill="none" stroke-width="4"/><path d="M297 222q-18 18 -14 52" fill="none" stroke-width="4"/></g>
+<circle cx="494" cy="54" r="4" fill="#7a4a1d"/><circle cx="504" cy="53" r="4" fill="#7a4a1d"/><circle cx="515" cy="87" r="3.5" fill="#222"/>
+<g fill="#b4702a"><ellipse cx="330" cy="228" rx="13" ry="10" transform="rotate(10 330 228)"/><ellipse cx="362" cy="236" rx="14" ry="11" transform="rotate(-12 362 236)"/><ellipse cx="396" cy="224" rx="13" ry="10" transform="rotate(14 396 224)"/><ellipse cx="345" cy="254" rx="12" ry="8" transform="rotate(0 345 254)"/><ellipse cx="384" cy="256" rx="13" ry="8" transform="rotate(8 384 256)"/><ellipse cx="318" cy="250" rx="7" ry="8" transform="rotate(0 318 250)"/><ellipse cx="452" cy="176" rx="8" ry="12" transform="rotate(25 452 176)"/><ellipse cx="470" cy="146" rx="7" ry="11" transform="rotate(25 470 146)"/><ellipse cx="486" cy="120" rx="6" ry="8" transform="rotate(20 486 120)"/><ellipse cx="450" cy="206" rx="9" ry="9" transform="rotate(0 450 206)"/></g>
+<path d="M434 258c-17 -12 -22 -21 -18 -30c4 -8 15 -8 18 1c3 -9 14 -9 18 -1c4 9 -1 18 -18 30z" fill="#c8452f" stroke="#8f2a18" stroke-width="2.5"/>
+<g stroke="#1f5fa8" stroke-width="3" fill="none"><path d="M600 90V240M590 90h20M590 240h20"/><path d="M470 240H586M552 90H586" stroke-dasharray="5 6" stroke-width="2"/></g>
+</g><text x="622" y="160" font-weight="bold" fill="#1f5fa8">1.5 to 3 m</text><text x="622" y="184" fill="#1f5fa8">from heart to brain</text>
+<text x="60" y="150" font-size="20" font-weight="bold">Blood is heavy.</text><text x="60" y="178" font-size="20">How hard must this</text><text x="60" y="204" font-size="20">heart pump?</text>
+</svg>

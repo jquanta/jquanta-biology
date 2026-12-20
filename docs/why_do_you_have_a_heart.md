@@ -201,3 +201,5 @@ The numbers are rounded, and no two people are the same. Oxygen wanders faster i
 - **The flatworm:** it has [no heart and no blood](https://en.wikipedia.org/wiki/Flatworm), and its thickness comes from a [lecture](https://www.math.fsu.edu/~mesterto/Courses/MAC2311/Notes/Lecture15.pdf) at Florida State University.
 - **The distance to a capillary:** [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26848/).
 - **August Krogh:** [The Nobel Prize](https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/).
+
+**Next:** [How does a giraffe get blood to its head?](the_giraffe.md)
