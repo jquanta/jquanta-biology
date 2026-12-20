@@ -19,7 +19,9 @@ cat > "$theme" <<'END'
 END
 
 for md in *.md; do
-    pandoc --from gfm --to html5 --standalone --embed-resources --css exercise.css --variable lang=en \
+    # Links between the pages should lead to the .html version
+    sed 's/\(([^):#]*\)\.md\([)#]\)/\1.html\2/g' "$md" |
+        pandoc --from gfm --to html5 --standalone --embed-resources --css exercise.css --variable lang=en \
            --include-in-header "$theme" --include-before-body "$button" --include-after-body "$button" \
-           --metadata pagetitle="$(sed -n '1s/^# //p' "$md")" --output "${md%.md}.html" "$md"
+           --metadata pagetitle="$(sed -n '1s/^# //p' "$md")" --output "${md%.md}.html"
 done
