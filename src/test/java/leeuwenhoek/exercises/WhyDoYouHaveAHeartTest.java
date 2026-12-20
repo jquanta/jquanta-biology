@@ -21,14 +21,14 @@ public class WhyDoYouHaveAHeartTest {
 
     @Test
     public void testWanderingTakesLongerAndLonger() {
-        Assertions.assertEquals(0.025, wanderingTime(micrometers(8)).si(), 1e-9);
-        Assertions.assertEquals(0.1, wanderingTime(micrometers(16)).si(), 1e-9);
+        Assertions.assertEquals(0.02, wanderingTime(micrometers(8)).si(), 1e-9);
+        Assertions.assertEquals(0.08, wanderingTime(micrometers(16)).si(), 1e-9);
     }
 
     /** The same answer, with the formula of diffusion: time = distance² / (2 × diffusion), and the average of a bell curve. */
     @Test
     public void testAgreesWithTheFormula() {
-        double diffusion = 2e-9; // m²/s, oxygen in water
+        double diffusion = 2.5e-9; // m²/s, oxygen in water
         double expected = 1 / (2 * diffusion) * Math.PI / 2;
         Assertions.assertEquals(expected, wanderingTime(millimeters(1000)).si(), 0.01 * expected);
     }

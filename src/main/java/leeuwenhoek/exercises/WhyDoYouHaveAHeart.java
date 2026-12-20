@@ -11,7 +11,7 @@ public class WhyDoYouHaveAHeart {
 
     // Oxygen in water, as a game of heads or tails
     static final Length STEP = new Length(1, Length.Unit.mum);
-    static final Duration STEP_TIME = new Duration(0.25, Duration.Unit.ms);
+    static final Duration STEP_TIME = new Duration(0.2, Duration.Unit.ms);
 
     static final Volume PER_BEAT = new Volume(0.07, Volume.Unit.L);
     static final Volume BLOOD = new Volume(5, Volume.Unit.L);
