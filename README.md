@@ -5,3 +5,5 @@ A trial with one exercise, [Why do you have a heart?](docs/why_do_you_have_a_hea
 - **Start:** open `src/main/java/leeuwenhoek/exercises/WhyDoYouHaveAHeart.java`. You need Java 25 or newer.
 - **Solution:** on the branch `solutions`, with a few tests.
 - **After changing the text:** `sh make-html.sh` makes the page again.
+
+Free to use, change and share under the [BSD 3-Clause license](LICENSE).
