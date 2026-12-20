@@ -1,0 +1,203 @@
+# Why do you have a heart?
+
+**Oxygen can travel through your body by itself. So why does your heart work day and night, even when you sleep?**
+
+![On the left, an oxygen molecule wanders around on its way to your toes. On the right, your heart pumps blood straight to them](heart.svg)
+
+- **Level:** 1, from about 13 years old
+- **Biology:** cells, oxygen, and why animals have the shape they have
+- **Java:** a loop in a loop, chance, and your own methods
+- **You get:** an empty file
+
+It helps if you have made a simulation before, such as [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics.
+
+Guess first, and write it down: how long would oxygen need from your lungs to your toes if your blood stood still? A minute? An hour? A day?
+
+## The biology: a molecule without a plan
+
+Every cell in your body needs oxygen. You breathe it in, and it has to get from your lungs to your toes, about 1 meter away.
+
+In water, every molecule is bumped by its neighbors, all the time and from all sides. So an oxygen molecule moves, but without a plan: a bit to the left, a bit to the right, a bit back again. This wandering is called *diffusion*. You are mostly water, so it happens in you as well.
+
+You can see it at home. Let a glass of water stand until it doesn't move anymore, and carefully put in one drop of ink or food coloring. Leave it alone, and look again after an hour. Then do the same with a second glass, and stir.
+
+## Step 1: let it wander
+
+Make it a game of heads or tails. The molecule starts at 0. Every turn, you toss a coin: heads is one step to the right, tails is one step to the left. For oxygen in water, these numbers fit well:
+
+- one step is 1 micrometer (`Length.Unit.mum`), which is a thousandth of a millimeter
+- one step takes 0.25 milliseconds (`Duration.Unit.ms`)
+
+Let a molecule take 100 steps. How far is it from the start? Run your program a few times. Every time, the answer is different!
+
+So one molecule tells you nothing. Let 10,000 molecules wander, and calculate how far they are from the start *on average*. Left or right doesn't matter, only how far.
+
+<details>
+<summary>Hint: how do you toss a coin in Java?</summary>
+
+```java
+Random random = new Random();
+
+if (random.nextBoolean()) {
+    place = place.add(STEP);
+} else {
+    place = place.subtract(STEP);
+}
+```
+
+</details>
+
+<details>
+<summary>Is your average almost 0?</summary>
+
+Half of the molecules are on the left, at a place below 0. They cancel the ones on the right. `place.abs()` gives you the distance without the minus.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+About 8 micrometers. 100 steps, and it only gets as far as 8 steps in a straight line! Most steps undo each other.
+
+</details>
+
+Now the important question. What do you think happens with 400 steps, four times as many? And with 1600?
+
+<details>
+<summary>The answer</summary>
+
+| Steps | Time | Distance |
+|---|---|---|
+| 100 | 25 ms | 8 micrometers |
+| 400 | 100 ms | 16 micrometers |
+| 1600 | 400 ms | 32 micrometers |
+
+Four times as many steps bring you only **twice** as far. You have just discovered the law of diffusion, with nothing but a coin.
+
+</details>
+
+## Step 2: to your toes
+
+Turn it around: to get twice as far, a molecule needs four times as long. Three times as far takes nine times as long. Do you see the rule?
+
+Write a method that tells you how long oxygen wanders to get somewhere. You know one answer already: 8 micrometers takes 25 milliseconds. How long does it take to cross:
+
+1. a cell of 10 micrometers
+2. a layer of 1 millimeter, about as thick as a coin
+3. 1 centimeter
+4. the whole way to your toes, 1 meter
+
+Don't simulate the last one. Your computer would be busy for a very long time!
+
+<details>
+<summary>Hint: how do you use the rule?</summary>
+
+How many times as far is it as 8 micrometers? Call that number `times`. Then it takes `times × times` as long as 25 milliseconds. `distance.divide(otherDistance).si()` gives you that number.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+| Distance | Time |
+|---|---|
+| 10 micrometers | 0.04 seconds |
+| 1 millimeter | 6.5 minutes |
+| 1 centimeter | 11 hours |
+| 1 meter | **12 years** |
+
+If you are 13 now, the oxygen that set off when you were a baby would be arriving in your toes just about now. How close was your guess?
+
+</details>
+
+So wandering is perfect inside a cell, and hopeless for a whole body.
+
+## Step 3: your heart
+
+Put two fingers on your wrist or your neck, and find your pulse. How many seconds do 30 beats take? Sit still for a few minutes first.
+
+The heart of an adult pumps about 70 milliliters with every beat, and an adult has about 5 liters of blood.
+
+1. How many liters does that heart pump in a minute, if it beats as fast as yours?
+2. How long does the blood need, on average, to go around once?
+3. How many liters is that in a day?
+
+You don't need a formula for this. Look at what you have, a volume and a time, and at what you want to know. Java refuses the combinations that make no sense.
+
+<details>
+<summary>Hint: from beats to liters per minute</summary>
+
+How long does *one* beat take? In that time, the heart pumps 70 milliliters. A volume divided by a duration is a `FlowVolume`, and you can print it with `FlowVolume.Unit.L_min`.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+For 30 beats in 26 seconds:
+
+1. 4.8 liters per minute.
+2. About 1 minute. A volume divided by a flow is a duration.
+3. About 7000 liters, or 45 full bathtubs.
+
+Your own heart is smaller, but you also have less blood. So for you it's about a minute as well.
+
+</details>
+
+From 12 years to 1 minute: that is why you have a heart.
+
+Now run up and down the stairs, and measure again. What does your heart do, and why?
+
+## Step 4: animals without a heart
+
+A flatworm has no heart and no blood. Oxygen just wanders in through its skin, from all sides. Some flatworms are as long as your finger, but they are very thin: usually not more than about half a millimeter.
+
+1. How long does oxygen need to reach the middle of a flatworm that is 0.5 millimeters thick?
+2. Suppose there was a round animal without a heart, as big as a grapefruit: 10 centimeters thick. How long does oxygen need to reach its middle?
+
+<details>
+<summary>The answer</summary>
+
+1. 24 seconds. It's only a quarter of a millimeter to the middle.
+2. 11 days. Its cells would have died long before that.
+
+So a flatworm isn't flat by accident. **Without a heart, you have to be very small or very flat.** And every big animal needs something that pumps.
+
+In real life it's even harder than in your program, because the cells along the way use up the oxygen before it reaches the middle.
+
+</details>
+
+## Step 5: the last little bit
+
+Your blood doesn't touch your cells. It stays in its vessels, and the oxygen has to wander the last bit by itself. The thinnest vessels are called *capillaries*, and almost every cell in your body is within 0.05 to 0.1 millimeters of one.
+
+How long does the oxygen need for that last bit? And what if your capillaries were 1 millimeter away?
+
+<details>
+<summary>The answer</summary>
+
+1 to 4 seconds. From 1 millimeter away, it would be 6.5 minutes. A cell that works hard can't wait that long.
+
+So your body uses both: **your heart for the long way, and wandering for the last little bit.** That is why you have so many capillaries.
+
+</details>
+
+August Krogh, a scientist in Copenhagen, wanted to know how your muscles get more oxygen when you move. He discovered that most capillaries in a muscle are closed while you rest, and open when you start to work. Then there is always one close by. In 1920, he received the Nobel Prize for it.
+
+## How sure is this?
+
+The numbers are rounded, and no two people are the same. Oxygen wanders a bit faster or slower in muscle than in water, so it could also be 7 years, or 14. But whether it's 7 or 14 doesn't matter here: you can't wait for it. In biology, an answer that is roughly right often tells you enough.
+
+## Extra challenges
+
+- **The elephant and the mouse.** The heart of an elephant beats about 30 times a minute, and that of a mouse about 600 times. Look up how old they get. How many times does each heart beat in a whole life? And yours?
+- **Three directions.** Your molecule only goes left and right. Let it go up, down, forward and backward as well. Does "four times as long is twice as far" still hold?
+- **A race.** How far must two places be apart before it's faster to go with the blood than to wander? Blood flows through a capillary at about 1 millimeter per second.
+
+## Where the numbers come from
+
+- **How fast oxygen wanders:** scientists measured 1.75 to 3.6 billionths of a square meter per second at 37 °C, depending on the tissue ([BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125)). The steps in this exercise fit 2 billionths.
+- **The heart:** [Human Physiology](https://iu.pressbooks.pub/humanphys/chapter/cardiac-output/), Indiana University.
+- **The flatworm:** it has [no heart and no blood](https://en.wikipedia.org/wiki/Flatworm), and its thickness comes from a [lecture](https://www.math.fsu.edu/~mesterto/Courses/MAC2311/Notes/Lecture15.pdf) at Florida State University.
+- **The distance to a capillary:** [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26848/).
+- **August Krogh:** [The Nobel Prize](https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/).

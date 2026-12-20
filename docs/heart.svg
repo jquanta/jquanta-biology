@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="On the left, oxygen wanders around by itself on its way to your toes. On the right, your heart pumps blood straight to them">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">How long does oxygen need to reach your toes?</text>
+<line x1="400" y1="76" x2="400" y2="390" stroke="#c9d3df" stroke-width="2"/>
+<text x="200" y="98" text-anchor="middle" font-weight="bold">By itself</text>
+<text x="600" y="98" text-anchor="middle" font-weight="bold">With your heart</text>
+<path d="M110 160 110 147 123 147 110 147 110 160 110 147 123 147 123 160 136 160 136 173 136 160 149 160 162 160 149 160 149 173 136 173 136 186 136 173 149 173 162 173 162 186 162 173 162 186 149 186 136 186 136 173 149 173 162 173 162 160 175 160 162 160 175 160 162 160 175 160 162 160 162 147 162 134 162 121 149 121 149 134 149 121 136 121 149 121 136 121 123 121 136 121 149 121 136 121 123 121 123 134 123 121 136 121 123 121 136 121 123 121 123 134 123 147 136 147 123 147 136 147 149 147 136 147 123 147 110 147 97 147 84 147 84 160 71 160 58 160 58 147 58 160 58 173 58 186 58 173 58 160 58 147 58 134 58 121 45 121 45 134 45 147 45 134 58 134 58 147 58 134 58 147 71 147 58 147 71 147 58 147 58 160 71 160 71 173 84 173 97 173 84 173 97 173 97 186 84 186 84 199 97 199 110 199 110 186 97 186 97 199 84 199 84 212 97 212 110 212 97 212 84 212 97 212 110 212 123 212 123 225 110 225 97 225 97 238 110 238 123 238 136 238 136 251 149 251 149 238 149 251 149 264 149 277 149 290 149 303 162 303 149 303 149 316 149 303 162 303 162 316 175 316 175 329 188 329 175 329 175 342 175 329 188 329 175 329 175 316 175 303 175 316 188 316 188 329 188 316 188 329 188 342 175 342 175 355 162 355 175 355 188 355 201 355 201 342 214 342 201 342 201 329 214 329 201 329 188 329 201 329 201 342 201 355 201 342 214 342 227 342 227 355 240 355 253 355 253 342 266 342 279 342 279 329 292 329 279 329 292 329 279 329 292 329 292 342 279 342 279 329 279 342 266 342 266 329 266 342 279 342 292 342" fill="none" stroke="#3b7dc4" stroke-width="2" stroke-linejoin="round" opacity=".75"/>
+<circle cx="110" cy="160" r="6" fill="#fff" stroke="#3b7dc4" stroke-width="3"/>
+<circle cx="292" cy="342" r="10" fill="#3b7dc4"/>
+<g transform="translate(322 318)"><path d="M0 0h26v34q22 4 36 16q6 10-4 12H0Z" fill="#f2c9a5" stroke="#8a5a36" stroke-width="3" stroke-linejoin="round"/></g>
+<path d="M520 222V330Q520 352 542 352H690" fill="none" stroke="#c8452f" stroke-width="14" stroke-linecap="round"/>
+<path d="M672 334l26 18l-26 18" fill="none" stroke="#c8452f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 240C470 206 452 180 462 154C472 130 506 130 520 158C534 130 568 130 578 154C588 180 570 206 520 240Z" fill="#c8452f" stroke="#8f2a18" stroke-width="3"/>
+<g transform="translate(716 318)"><path d="M0 0h26v34q22 4 36 16q6 10-4 12H0Z" fill="#f2c9a5" stroke="#8a5a36" stroke-width="3" stroke-linejoin="round"/></g>
+</svg>

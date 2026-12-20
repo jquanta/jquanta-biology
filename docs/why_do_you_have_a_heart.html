@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Why do you have a heart?</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+</head>
+<body>
+<h1 id="why-do-you-have-a-heart">Why do you have a heart?</h1>
+<p><strong>Oxygen can travel through your body by itself. So why does
+your heart work day and night, even when you sleep?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJPbiB0aGUgbGVmdCwgb3h5Z2VuIHdhbmRlcnMgYXJvdW5kIGJ5IGl0c2VsZiBvbiBpdHMgd2F5IHRvIHlvdXIgdG9lcy4gT24gdGhlIHJpZ2h0LCB5b3VyIGhlYXJ0IHB1bXBzIGJsb29kIHN0cmFpZ2h0IHRvIHRoZW0iPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+Cjx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbG9uZyBkb2VzIG94eWdlbiBuZWVkIHRvIHJlYWNoIHlvdXIgdG9lcz88L3RleHQ+CjxsaW5lIHgxPSI0MDAiIHkxPSI3NiIgeDI9IjQwMCIgeTI9IjM5MCIgc3Ryb2tlPSIjYzlkM2RmIiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMjAwIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkJ5IGl0c2VsZjwvdGV4dD4KPHRleHQgeD0iNjAwIiB5PSI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPldpdGggeW91ciBoZWFydDwvdGV4dD4KPHBhdGggZD0iTTExMCAxNjAgMTEwIDE0NyAxMjMgMTQ3IDExMCAxNDcgMTEwIDE2MCAxMTAgMTQ3IDEyMyAxNDcgMTIzIDE2MCAxMzYgMTYwIDEzNiAxNzMgMTM2IDE2MCAxNDkgMTYwIDE2MiAxNjAgMTQ5IDE2MCAxNDkgMTczIDEzNiAxNzMgMTM2IDE4NiAxMzYgMTczIDE0OSAxNzMgMTYyIDE3MyAxNjIgMTg2IDE2MiAxNzMgMTYyIDE4NiAxNDkgMTg2IDEzNiAxODYgMTM2IDE3MyAxNDkgMTczIDE2MiAxNzMgMTYyIDE2MCAxNzUgMTYwIDE2MiAxNjAgMTc1IDE2MCAxNjIgMTYwIDE3NSAxNjAgMTYyIDE2MCAxNjIgMTQ3IDE2MiAxMzQgMTYyIDEyMSAxNDkgMTIxIDE0OSAxMzQgMTQ5IDEyMSAxMzYgMTIxIDE0OSAxMjEgMTM2IDEyMSAxMjMgMTIxIDEzNiAxMjEgMTQ5IDEyMSAxMzYgMTIxIDEyMyAxMjEgMTIzIDEzNCAxMjMgMTIxIDEzNiAxMjEgMTIzIDEyMSAxMzYgMTIxIDEyMyAxMjEgMTIzIDEzNCAxMjMgMTQ3IDEzNiAxNDcgMTIzIDE0NyAxMzYgMTQ3IDE0OSAxNDcgMTM2IDE0NyAxMjMgMTQ3IDExMCAxNDcgOTcgMTQ3IDg0IDE0NyA4NCAxNjAgNzEgMTYwIDU4IDE2MCA1OCAxNDcgNTggMTYwIDU4IDE3MyA1OCAxODYgNTggMTczIDU4IDE2MCA1OCAxNDcgNTggMTM0IDU4IDEyMSA0NSAxMjEgNDUgMTM0IDQ1IDE0NyA0NSAxMzQgNTggMTM0IDU4IDE0NyA1OCAxMzQgNTggMTQ3IDcxIDE0NyA1OCAxNDcgNzEgMTQ3IDU4IDE0NyA1OCAxNjAgNzEgMTYwIDcxIDE3MyA4NCAxNzMgOTcgMTczIDg0IDE3MyA5NyAxNzMgOTcgMTg2IDg0IDE4NiA4NCAxOTkgOTcgMTk5IDExMCAxOTkgMTEwIDE4NiA5NyAxODYgOTcgMTk5IDg0IDE5OSA4NCAyMTIgOTcgMjEyIDExMCAyMTIgOTcgMjEyIDg0IDIxMiA5NyAyMTIgMTEwIDIxMiAxMjMgMjEyIDEyMyAyMjUgMTEwIDIyNSA5NyAyMjUgOTcgMjM4IDExMCAyMzggMTIzIDIzOCAxMzYgMjM4IDEzNiAyNTEgMTQ5IDI1MSAxNDkgMjM4IDE0OSAyNTEgMTQ5IDI2NCAxNDkgMjc3IDE0OSAyOTAgMTQ5IDMwMyAxNjIgMzAzIDE0OSAzMDMgMTQ5IDMxNiAxNDkgMzAzIDE2MiAzMDMgMTYyIDMxNiAxNzUgMzE2IDE3NSAzMjkgMTg4IDMyOSAxNzUgMzI5IDE3NSAzNDIgMTc1IDMyOSAxODggMzI5IDE3NSAzMjkgMTc1IDMxNiAxNzUgMzAzIDE3NSAzMTYgMTg4IDMxNiAxODggMzI5IDE4OCAzMTYgMTg4IDMyOSAxODggMzQyIDE3NSAzNDIgMTc1IDM1NSAxNjIgMzU1IDE3NSAzNTUgMTg4IDM1NSAyMDEgMzU1IDIwMSAzNDIgMjE0IDM0MiAyMDEgMzQyIDIwMSAzMjkgMjE0IDMyOSAyMDEgMzI5IDE4OCAzMjkgMjAxIDMyOSAyMDEgMzQyIDIwMSAzNTUgMjAxIDM0MiAyMTQgMzQyIDIyNyAzNDIgMjI3IDM1NSAyNDAgMzU1IDI1MyAzNTUgMjUzIDM0MiAyNjYgMzQyIDI3OSAzNDIgMjc5IDMyOSAyOTIgMzI5IDI3OSAzMjkgMjkyIDMyOSAyNzkgMzI5IDI5MiAzMjkgMjkyIDM0MiAyNzkgMzQyIDI3OSAzMjkgMjc5IDM0MiAyNjYgMzQyIDI2NiAzMjkgMjY2IDM0MiAyNzkgMzQyIDI5MiAzNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiN2RjNCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMTEwIiBjeT0iMTYwIiByPSI2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMzYjdkYzQiIHN0cm9rZS13aWR0aD0iMyIvPgo8Y2lyY2xlIGN4PSIyOTIiIGN5PSIzNDIiIHI9IjEwIiBmaWxsPSIjM2I3ZGM0Ii8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMiAzMTgpIj48cGF0aCBkPSJNMCAwaDI2djM0cTIyIDQgMzYgMTZxNiAxMC00IDEySDBaIiBmaWxsPSIjZjJjOWE1IiBzdHJva2U9IiM4YTVhMzYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz4KPHBhdGggZD0iTTUyMCAyMjJWMzMwUTUyMCAzNTIgNTQyIDM1Mkg2OTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M4NDUyZiIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik02NzIgMzM0bDI2IDE4bC0yNiAxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNNTIwIDI0MEM0NzAgMjA2IDQ1MiAxODAgNDYyIDE1NEM0NzIgMTMwIDUwNiAxMzAgNTIwIDE1OEM1MzQgMTMwIDU2OCAxMzAgNTc4IDE1NEM1ODggMTgwIDU3MCAyMDYgNTIwIDI0MFoiIGZpbGw9IiNjODQ1MmYiIHN0cm9rZT0iIzhmMmExOCIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcxNiAzMTgpIj48cGF0aCBkPSJNMCAwaDI2djM0cTIyIDQgMzYgMTZxNiAxMC00IDEySDBaIiBmaWxsPSIjZjJjOWE1IiBzdHJva2U9IiM4YTVhMzYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz4KPC9zdmc+Cg==" alt="On the left, an oxygen molecule wanders around on its way to your toes. On the right, your heart pumps blood straight to them" /></p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Biology:</strong> cells, oxygen, and why animals have the
+shape they have</li>
+<li><strong>Java:</strong> a loop in a loop, chance, and your own
+methods</li>
+<li><strong>You get:</strong> an empty file</li>
+</ul>
+<p>It helps if you have made a simulation before, such as <a href="https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
+big drop</a> in Stevin Physics.</p>
+<p>Guess first, and write it down: how long would oxygen need from your
+lungs to your toes if your blood stood still? A minute? An hour? A
+day?</p>
+<h2 id="the-biology-a-molecule-without-a-plan">The biology: a molecule
+without a plan</h2>
+<p>Every cell in your body needs oxygen. You breathe it in, and it has
+to get from your lungs to your toes, about 1 meter away.</p>
+<p>In water, every molecule is bumped by its neighbors, all the time and
+from all sides. So an oxygen molecule moves, but without a plan: a bit
+to the left, a bit to the right, a bit back again. This wandering is
+called <em>diffusion</em>. You are mostly water, so it happens in you as
+well.</p>
+<p>You can see it at home. Let a glass of water stand until it doesn&#39;t
+move anymore, and carefully put in one drop of ink or food coloring.
+Leave it alone, and look again after an hour. Then do the same with a
+second glass, and stir.</p>
+<h2 id="step-1-let-it-wander">Step 1: let it wander</h2>
+<p>Make it a game of heads or tails. The molecule starts at 0. Every
+turn, you toss a coin: heads is one step to the right, tails is one step
+to the left. For oxygen in water, these numbers fit well:</p>
+<ul>
+<li>one step is 1 micrometer (<code>Length.Unit.mum</code>), which is a
+thousandth of a millimeter</li>
+<li>one step takes 0.25 milliseconds
+(<code>Duration.Unit.ms</code>)</li>
+</ul>
+<p>Let a molecule take 100 steps. How far is it from the start? Run your
+program a few times. Every time, the answer is different!</p>
+<p>So one molecule tells you nothing. Let 10,000 molecules wander, and
+calculate how far they are from the start <em>on average</em>. Left or
+right doesn&#39;t matter, only how far.</p>
+<details>
+<summary>Hint: how do you toss a coin in Java?</summary>
+
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">Random</span> random <span class="op">=</span> <span class="kw">new</span> <span class="bu">Random</span><span class="op">();</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="op">(</span>random<span class="op">.</span><span class="fu">nextBoolean</span><span class="op">())</span> <span class="op">{</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    place <span class="op">=</span> place<span class="op">.</span><span class="fu">add</span><span class="op">(</span>STEP<span class="op">);</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="op">}</span> <span class="cf">else</span> <span class="op">{</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    place <span class="op">=</span> place<span class="op">.</span><span class="fu">subtract</span><span class="op">(</span>STEP<span class="op">);</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+</details>
+
+<details>
+<summary>Is your average almost 0?</summary>
+
+<p>Half of the molecules are on the left, at a place below 0. They
+cancel the ones on the right. <code>place.abs()</code> gives you the
+distance without the minus.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>About 8 micrometers. 100 steps, and it only gets as far as 8 steps in
+a straight line! Most steps undo each other.</p>
+</details>
+
+<p>Now the important question. What do you think happens with 400 steps,
+four times as many? And with 1600?</p>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Steps</th>
+<th>Time</th>
+<th>Distance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>25 ms</td>
+<td>8 micrometers</td>
+</tr>
+<tr>
+<td>400</td>
+<td>100 ms</td>
+<td>16 micrometers</td>
+</tr>
+<tr>
+<td>1600</td>
+<td>400 ms</td>
+<td>32 micrometers</td>
+</tr>
+</tbody>
+</table>
+<p>Four times as many steps bring you only <strong>twice</strong> as
+far. You have just discovered the law of diffusion, with nothing but a
+coin.</p>
+</details>
+
+<h2 id="step-2-to-your-toes">Step 2: to your toes</h2>
+<p>Turn it around: to get twice as far, a molecule needs four times as
+long. Three times as far takes nine times as long. Do you see the
+rule?</p>
+<p>Write a method that tells you how long oxygen wanders to get
+somewhere. You know one answer already: 8 micrometers takes 25
+milliseconds. How long does it take to cross:</p>
+<ol type="1">
+<li>a cell of 10 micrometers</li>
+<li>a layer of 1 millimeter, about as thick as a coin</li>
+<li>1 centimeter</li>
+<li>the whole way to your toes, 1 meter</li>
+</ol>
+<p>Don&#39;t simulate the last one. Your computer would be busy for a very
+long time!</p>
+<details>
+<summary>Hint: how do you use the rule?</summary>
+
+<p>How many times as far is it as 8 micrometers? Call that number
+<code>times</code>. Then it takes <code>times × times</code> as long as
+25 milliseconds. <code>distance.divide(otherDistance).si()</code> gives
+you that number.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th>Distance</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 micrometers</td>
+<td>0.04 seconds</td>
+</tr>
+<tr>
+<td>1 millimeter</td>
+<td>6.5 minutes</td>
+</tr>
+<tr>
+<td>1 centimeter</td>
+<td>11 hours</td>
+</tr>
+<tr>
+<td>1 meter</td>
+<td><strong>12 years</strong></td>
+</tr>
+</tbody>
+</table>
+<p>If you are 13 now, the oxygen that set off when you were a baby would
+be arriving in your toes just about now. How close was your guess?</p>
+</details>
+
+<p>So wandering is perfect inside a cell, and hopeless for a whole
+body.</p>
+<h2 id="step-3-your-heart">Step 3: your heart</h2>
+<p>Put two fingers on your wrist or your neck, and find your pulse. How
+many seconds do 30 beats take? Sit still for a few minutes first.</p>
+<p>The heart of an adult pumps about 70 milliliters with every beat, and
+an adult has about 5 liters of blood.</p>
+<ol type="1">
+<li>How many liters does that heart pump in a minute, if it beats as
+fast as yours?</li>
+<li>How long does the blood need, on average, to go around once?</li>
+<li>How many liters is that in a day?</li>
+</ol>
+<p>You don&#39;t need a formula for this. Look at what you have, a volume
+and a time, and at what you want to know. Java refuses the combinations
+that make no sense.</p>
+<details>
+<summary>Hint: from beats to liters per minute</summary>
+
+<p>How long does <em>one</em> beat take? In that time, the heart pumps
+70 milliliters. A volume divided by a duration is a
+<code>FlowVolume</code>, and you can print it with
+<code>FlowVolume.Unit.L_min</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p>For 30 beats in 26 seconds:</p>
+<ol type="1">
+<li>4.8 liters per minute.</li>
+<li>About 1 minute. A volume divided by a flow is a duration.</li>
+<li>About 7000 liters, or 45 full bathtubs.</li>
+</ol>
+<p>Your own heart is smaller, but you also have less blood. So for you
+it&#39;s about a minute as well.</p>
+</details>
+
+<p>From 12 years to 1 minute: that is why you have a heart.</p>
+<p>Now run up and down the stairs, and measure again. What does your
+heart do, and why?</p>
+<h2 id="step-4-animals-without-a-heart">Step 4: animals without a
+heart</h2>
+<p>A flatworm has no heart and no blood. Oxygen just wanders in through
+its skin, from all sides. Some flatworms are as long as your finger, but
+they are very thin: usually not more than about half a millimeter.</p>
+<ol type="1">
+<li>How long does oxygen need to reach the middle of a flatworm that is
+0.5 millimeters thick?</li>
+<li>Suppose there was a round animal without a heart, as big as a
+grapefruit: 10 centimeters thick. How long does oxygen need to reach its
+middle?</li>
+</ol>
+<details>
+<summary>The answer</summary>
+
+<ol type="1">
+<li>24 seconds. It&#39;s only a quarter of a millimeter to the middle.</li>
+<li>11 days. Its cells would have died long before that.</li>
+</ol>
+<p>So a flatworm isn&#39;t flat by accident. <strong>Without a heart, you
+have to be very small or very flat.</strong> And every big animal needs
+something that pumps.</p>
+<p>In real life it&#39;s even harder than in your program, because the cells
+along the way use up the oxygen before it reaches the middle.</p>
+</details>
+
+<h2 id="step-5-the-last-little-bit">Step 5: the last little bit</h2>
+<p>Your blood doesn&#39;t touch your cells. It stays in its vessels, and the
+oxygen has to wander the last bit by itself. The thinnest vessels are
+called <em>capillaries</em>, and almost every cell in your body is
+within 0.05 to 0.1 millimeters of one.</p>
+<p>How long does the oxygen need for that last bit? And what if your
+capillaries were 1 millimeter away?</p>
+<details>
+<summary>The answer</summary>
+
+<p>1 to 4 seconds. From 1 millimeter away, it would be 6.5 minutes. A
+cell that works hard can&#39;t wait that long.</p>
+<p>So your body uses both: <strong>your heart for the long way, and
+wandering for the last little bit.</strong> That is why you have so many
+capillaries.</p>
+</details>
+
+<p>August Krogh, a scientist in Copenhagen, wanted to know how your
+muscles get more oxygen when you move. He discovered that most
+capillaries in a muscle are closed while you rest, and open when you
+start to work. Then there is always one close by. In 1920, he received
+the Nobel Prize for it.</p>
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<p>The numbers are rounded, and no two people are the same. Oxygen
+wanders a bit faster or slower in muscle than in water, so it could also
+be 7 years, or 14. But whether it&#39;s 7 or 14 doesn&#39;t matter here: you
+can&#39;t wait for it. In biology, an answer that is roughly right often
+tells you enough.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li><strong>The elephant and the mouse.</strong> The heart of an
+elephant beats about 30 times a minute, and that of a mouse about 600
+times. Look up how old they get. How many times does each heart beat in
+a whole life? And yours?</li>
+<li><strong>Three directions.</strong> Your molecule only goes left and
+right. Let it go up, down, forward and backward as well. Does &quot;four
+times as long is twice as far&quot; still hold?</li>
+<li><strong>A race.</strong> How far must two places be apart before
+it&#39;s faster to go with the blood than to wander? Blood flows through a
+capillary at about 1 millimeter per second.</li>
+</ul>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>How fast oxygen wanders:</strong> scientists measured 1.75
+to 3.6 billionths of a square meter per second at 37 °C, depending on
+the tissue (<a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125">BioNumbers</a>).
+The steps in this exercise fit 2 billionths.</li>
+<li><strong>The heart:</strong> <a href="https://iu.pressbooks.pub/humanphys/chapter/cardiac-output/">Human
+Physiology</a>, Indiana University.</li>
+<li><strong>The flatworm:</strong> it has <a href="https://en.wikipedia.org/wiki/Flatworm">no heart and no blood</a>,
+and its thickness comes from a <a href="https://www.math.fsu.edu/~mesterto/Courses/MAC2311/Notes/Lecture15.pdf">lecture</a>
+at Florida State University.</li>
+<li><strong>The distance to a capillary:</strong> <a href="https://www.ncbi.nlm.nih.gov/books/NBK26848/">Molecular Biology of
+the Cell</a>.</li>
+<li><strong>August Krogh:</strong> <a href="https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/">The
+Nobel Prize</a>.</li>
+</ul>
+</body>
+</html>
