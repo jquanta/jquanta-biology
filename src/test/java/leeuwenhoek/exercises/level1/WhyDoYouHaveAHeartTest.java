@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;
@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Test;
 
 import java.util.Random;
 
-import static leeuwenhoek.exercises.WhyDoYouHaveAHeart.*;
+import static leeuwenhoek.exercises.level1.WhyDoYouHaveAHeart.*;
 
 public class WhyDoYouHaveAHeartTest {
 

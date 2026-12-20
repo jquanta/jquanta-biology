@@ -1,9 +1,9 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
-import static leeuwenhoek.exercises.StubbedToe.*;
+import static leeuwenhoek.exercises.level1.StubbedToe.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-import leeuwenhoek.exercises.StubbedToe.Nerve;
+import leeuwenhoek.exercises.level1.StubbedToe.Nerve;
 import org.junit.jupiter.api.Test;
 
 class StubbedToeTest {

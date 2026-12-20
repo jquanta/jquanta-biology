@@ -1,11 +1,11 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level3;
 
-import static leeuwenhoek.exercises.PepperedMoth.*;
+import static leeuwenhoek.exercises.level3.PepperedMoth.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.List;
 import java.util.Random;
-import leeuwenhoek.exercises.PepperedMoth.*;
+import leeuwenhoek.exercises.level3.PepperedMoth.*;
 import org.junit.jupiter.api.Test;
 
 class PepperedMothTest {

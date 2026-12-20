@@ -1,10 +1,10 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import static leeuwenhoek.exercises.GiraffeHeart.*;
+import static leeuwenhoek.exercises.level2.GiraffeHeart.*;
 
 public class GiraffeHeartTest {
 

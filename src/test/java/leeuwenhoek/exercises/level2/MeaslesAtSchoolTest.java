@@ -1,11 +1,11 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
-import static leeuwenhoek.exercises.MeaslesAtSchool.*;
+import static leeuwenhoek.exercises.level2.MeaslesAtSchool.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.List;
 import java.util.Random;
-import leeuwenhoek.exercises.MeaslesAtSchool.State;
+import leeuwenhoek.exercises.level2.MeaslesAtSchool.State;
 import org.junit.jupiter.api.Test;
 
 class MeaslesAtSchoolTest {

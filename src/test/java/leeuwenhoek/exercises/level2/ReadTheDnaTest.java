@@ -1,10 +1,10 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
-import static leeuwenhoek.exercises.ReadTheDna.*;
+import static leeuwenhoek.exercises.level2.ReadTheDna.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.List;
-import leeuwenhoek.exercises.ReadTheDna.*;
+import leeuwenhoek.exercises.level2.ReadTheDna.*;
 import org.junit.jupiter.api.Test;
 
 class ReadTheDnaTest {

@@ -1,10 +1,10 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level1;
 
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import static leeuwenhoek.exercises.BillionBacteria.*;
+import static leeuwenhoek.exercises.level1.BillionBacteria.*;
 
 public class BillionBacteriaTest {
 

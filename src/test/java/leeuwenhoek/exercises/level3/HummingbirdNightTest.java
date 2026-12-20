@@ -1,9 +1,9 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level3;
 
-import static leeuwenhoek.exercises.HummingbirdNight.*;
+import static leeuwenhoek.exercises.level3.HummingbirdNight.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-import leeuwenhoek.exercises.HummingbirdNight.*;
+import leeuwenhoek.exercises.level3.HummingbirdNight.*;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Test;
 
