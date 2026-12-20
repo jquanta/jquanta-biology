@@ -105,7 +105,8 @@ Finish `lengthOfTheLine`, and switch on its test. You need a plain number to mak
 The program says `1.75E+14 μm`. Micrometers are not very handy here! In `main`, write `.format(Length.Unit.km)` behind the calculation, and you get kilometers:
 
 ```java
-System.out.println("All cells next to each other: " + lengthOfTheLine(cells, widthOfACell).format(Length.Unit.km));
+System.out.println("All cells next to each other: "
+        + lengthOfTheLine(cells, widthOfACell).format(Length.Unit.km));
 ```
 
 That is 175,000 kilometers: more than **four times around the Earth**, out of one body.

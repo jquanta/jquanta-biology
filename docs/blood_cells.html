@@ -307,7 +307,8 @@ that.</p>
 handy here! In <code>main</code>, write
 <code>.format(Length.Unit.km)</code> behind the calculation, and you get
 kilometers:</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;All cells next to each other: &quot;</span> <span class="op">+</span> <span class="fu">lengthOfTheLine</span><span class="op">(</span>cells<span class="op">,</span> widthOfACell<span class="op">).</span><span class="fu">format</span><span class="op">(</span>Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km</span><span class="op">));</span></span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;All cells next to each other: &quot;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        <span class="op">+</span> <span class="fu">lengthOfTheLine</span><span class="op">(</span>cells<span class="op">,</span> widthOfACell<span class="op">).</span><span class="fu">format</span><span class="op">(</span>Length<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">km</span><span class="op">));</span></span></code></pre></div>
 <p>That is 175,000 kilometers: more than <strong>four times around the
 Earth</strong>, out of one body.</p>
 </details>
