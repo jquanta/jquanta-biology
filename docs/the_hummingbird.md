@@ -27,7 +27,7 @@ Guess first: how many hours can your bird stay warm on a quarter of a gram of fa
 
 ## The biology: a tiny heater
 
-You are always warmer than the air around you, so heat leaks out of your body all the time. To stay warm, you make new heat by burning food or fat.
+You are almost always warmer than the air around you, so heat leaks out of your body. To stay warm, you make new heat by burning food or fat.
 
 The bigger the difference in temperature, the more heat leaks away:
 
@@ -122,7 +122,7 @@ body = body.add(new TemperatureDifference(degrees, Temperature.Unit.K));
 
 A *difference* of 1 kelvin is the same as a difference of 1 °C.
 
-`SimpleChart` draws a difference as well, so give it the difference with 0 °C.
+`SimpleChart` can't draw a `Temperature`, only a difference. So give it the difference with 0 °C.
 
 </details>
 
@@ -144,7 +144,7 @@ Warming up takes time. When must the bird start, if it wants to be warm exactly 
 <details>
 <summary>The answer</summary>
 
-15 minutes before sunrise.
+About a quarter of an hour before sunrise.
 
 Real birds often start 1 to 2 hours before sunrise. Can you think of a reason?
 
@@ -183,7 +183,7 @@ You ask the question with `rule.test(fat)`. `Predicate` is in `java.util.functio
 <details>
 <summary>The answer</summary>
 
-39 mg. But then it wakes up with almost nothing left, and one minute of bad luck is the end.
+About 40 mg. But then almost nothing is left in the morning, and one minute of bad luck is the end.
 
 </details>
 
@@ -225,7 +225,7 @@ Never try to get cold yourself. Humans can't do this: a body temperature below 3
 
 ## Where the numbers come from
 
-- **The fat in a warm night, and the 5% limit:** [Reversal of the adipostat control of torpor during migration in hummingbirds](https://doi.org/10.7554/eLife.70062) (2021).
+- **The fat in a warm night, the energy in fat, and the 5% limit:** [Reversal of the adipostat control of torpor during migration in hummingbirds](https://doi.org/10.7554/eLife.70062) (2021).
 - **The body temperature and the energy in torpor:** [The mitochondrial physiology of torpor in ruby-throated hummingbirds](https://doi.org/10.1242/jeb.248027) (2024).
 - **The fat at 10 °C, and the reserve for the morning:** [The hummingbird's adipostat: can a simple rule explain torpor frequency and duration in hummingbirds?](https://doi.org/10.1098/rspb.2024.2489) (2025).
 - **How long warming up takes:** [Torpor duration, more than temperature, is key to hummingbird nighttime energy savings](https://www.biorxiv.org/content/10.1101/383679v2.full) (2018).
