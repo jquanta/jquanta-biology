@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
 import leeuwenhoek.charts.SimpleChart;
 import org.djunits.quantity.*;

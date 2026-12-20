@@ -35,12 +35,12 @@ In this program, a number is not just a number. `Volume` is an amount of blood, 
 
 Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
 
-1. Open `src/main/java/leeuwenhoek/exercises/BloodCells.java` in IntelliJ.
+1. Open `src/main/java/leeuwenhoek/exercises/level1/BloodCells.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.
 
 You see `null` five times. `null` means "nothing": the methods don't calculate anything yet. That is your job.
 
-There is also a file with tests: `src/test/java/leeuwenhoek/exercises/BloodCellsTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
+There is also a file with tests: `src/test/java/leeuwenhoek/exercises/level1/BloodCellsTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
 
 ## Step 1: count your cells
 

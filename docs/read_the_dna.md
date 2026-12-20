@@ -25,7 +25,7 @@ It took scientists until the 1960s to find out what all the codons mean. Almost 
 
 ## Step 1: letters that can't be wrong
 
-Open `src/main/java/leeuwenhoek/exercises/ReadTheDna.java`. In `GENE`, you find the human gene for a part of *hemoglobin*, the protein that makes your blood red and carries oxygen.
+Open `src/main/java/leeuwenhoek/exercises/level2/ReadTheDna.java`. In `GENE`, you find the human gene for a part of *hemoglobin*, the protein that makes your blood red and carries oxygen.
 
 It's a `String`, so it could also contain an X, or a smiley. Make a type with only the four letters, and turn the text into a `List<Base>`:
 

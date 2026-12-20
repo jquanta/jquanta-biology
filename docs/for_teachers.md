@@ -1,28 +1,49 @@
 # For teachers: choose a biology exercise
 
-**Van Leeuwenhoek Biology has just started, with nine exercises. This page helps you choose one, prepare it and discuss it.**
+**Nine exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+
+**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+
+## Where to start
+
+- **They are new to Java:** begin with [Blood cells](blood_cells.md). It is the only one with a program that is almost finished, and with tests that students switch on themselves.
+- **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids. The others start with an empty file.
 
 ## Choose an exercise
 
 *Maths* is what students need besides adding, subtracting, multiplying and dividing. Short on time? After the step in the last column, they have a complete result.
 
-| Exercise | Level | Biology | Java | Maths | Stop after |
-|---|---|---|---|---|---|
-| [Blood cells](blood_cells.md) | 1 | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
-| [A billion bacteria](a_billion_bacteria.md) | 1 | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
-| [Why do you have a heart?](why_do_you_have_a_heart.md) | 1 | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
-| [The stubbed toe](the_stubbed_toe.md) | 1 | Nerves, touch and pain | An `enum` with a value, a loop | Nothing else | Step 2 |
-| [The giraffe](the_giraffe.md) | 2 | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
-| [Measles at school](measles_at_school.md) | 2 | Contagion, vaccination, herd immunity | An `enum`, an array, a simulation with chance | Percentages, averages | Step 3 |
-| [Read the DNA](read_the_dna.md) | 2 | Genes, proteins, mutations | An `enum`, a `record`, lists | Counting in groups of 4 and 16 | Step 3 |
-| [The hummingbird](the_hummingbird.md) | 3 | Body heat, energy, torpor | Records, an enum, a simulation | Small steps in time | Step 3 |
-| [The peppered moth](the_peppered_moth.md) | 3 | Natural selection, dominant genes | Records, enums, searching with a simulation | Chance, a square root, powers | Step 3 |
+### Level 1: from about 13 years old
 
-**They are new to Java:** begin with Blood cells. It is the only one with a program that is almost finished, and with tests that students switch on themselves. Read the DNA begins with the gene and the list of amino acids. The others start with an empty file.
+| Exercise | Biology | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. Blood cells](blood_cells.md) | Red blood cells, how the body replaces them | Methods, `return`, tests | Percentages, in step 5 | Step 3 |
+| [2. A billion bacteria](a_billion_bacteria.md) | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
+| [3. Why do you have a heart?](why_do_you_have_a_heart.md) | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
+| [4. The stubbed toe](the_stubbed_toe.md) | Nerves, touch and pain | An `enum` with a value, a loop | Nothing else | Step 2 |
 
-**Do these first:** Why do you have a heart? before The giraffe. Do [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart? and before The hummingbird, if simulations are new. Do Measles at school before The peppered moth.
+**Do this first:** [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart?, if simulations are new.
+
+### Level 2: from about 15 years old
+
+| Exercise | Biology | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. The giraffe](the_giraffe.md) | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
+| [2. Measles at school](measles_at_school.md) | Contagion, vaccination, herd immunity | An `enum`, an array, a simulation with chance | Percentages, averages | Step 3 |
+| [3. Read the DNA](read_the_dna.md) | Genes, proteins, mutations | An `enum`, a `record`, lists | Counting in groups of 4 and 16 | Step 3 |
+
+**Do this first:** Why do you have a heart? before The giraffe.
+
+### Level 3: from about 17 years old
+
+| Exercise | Biology | Java | Maths | Stop after |
+|---|---|---|---|---|
+| [1. The hummingbird](the_hummingbird.md) | Body heat, energy, torpor | Records, an enum, a simulation | Small steps in time | Step 3 |
+| [2. The peppered moth](the_peppered_moth.md) | Natural selection, dominant genes | Records, enums, searching with a simulation | Chance, a square root, powers | Step 3 |
+
+**Do these first:** Measles at school before The peppered moth. And The big drop before The hummingbird, if simulations are new.
 
 ## Do it for real
 
@@ -57,4 +78,4 @@
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises) and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).
+The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/leeuwenhoek/exercises), in a folder for each level, and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/leeuwenhoek/exercises).

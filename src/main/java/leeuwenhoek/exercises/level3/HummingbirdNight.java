@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level3;
 
 import java.util.function.Predicate;
 import leeuwenhoek.charts.SimpleChart;

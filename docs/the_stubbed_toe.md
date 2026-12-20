@@ -31,7 +31,7 @@ The fast ones are thicker, and have a layer around them, like the plastic around
 
 It's about 1.5 meters from your toe to your brain. How long is the message for *touch* on its way?
 
-Work in `src/main/java/leeuwenhoek/exercises/StubbedToe.java`. Make a method that calculates the time, because you will need it again and again.
+Work in `src/main/java/leeuwenhoek/exercises/level1/StubbedToe.java`. Make a method that calculates the time, because you will need it again and again.
 
 <details>
 <summary>Hint</summary>

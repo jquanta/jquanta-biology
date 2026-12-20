@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises;
+package leeuwenhoek.exercises.level2;
 
 import java.util.ArrayList;
 import java.util.List;
