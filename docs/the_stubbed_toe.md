@@ -104,7 +104,7 @@ How long are these messages on their way in a mouse (0.1 meters), a giraffe (5 m
 | Giraffe | 0.1 s | 0.3 s | 5 s |
 | Blue whale | 0.6 s | 2 s | **30 s** |
 
-Something can bite the tail of a whale, and swim away before the whale knows about it.
+If something bites a whale in its tail, the whale knows it after 0.6 seconds. But the dull pain only comes half a minute later!
 
 </details>
 
