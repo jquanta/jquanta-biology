@@ -43,7 +43,7 @@ Scientists in Canada measured hummingbirds that slept in air of 20 °C. Birds th
 2. How much power leaks away for each degree of difference?
 3. How much power does the bird need in a night of 10 °C? And how much fat is that per hour?
 
-Work in `src/main/java/leeuwenhoek/exercises/level3/HummingbirdNight.java`.
+Work in `src/main/java/jquanta/biology/exercises/level3/HummingbirdNight.java`.
 
 <details>
 <summary>Hint: calculating with temperatures</summary>

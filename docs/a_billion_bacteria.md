@@ -23,7 +23,7 @@ Antonie van Leeuwenhoek was the first person who saw bacteria. In 1683, he wrote
 
 Write a program that starts with 1 bacterium, and doubles it every 20 minutes. How long does it take until there are a billion (1,000,000,000)?
 
-Work in `src/main/java/leeuwenhoek/exercises/level1/BillionBacteria.java`.
+Work in `src/main/java/jquanta/biology/exercises/level1/BillionBacteria.java`.
 
 <details>
 <summary>Hint: which loop?</summary>
@@ -107,7 +107,7 @@ chart.addPoint("With a tube of food", time, mass);
 chart.show();
 ```
 
-It needs `import leeuwenhoek.charts.SimpleChart;` at the top of your file.
+It needs `import jquanta.common.charts.SimpleChart;` at the top of your file.
 
 </details>
 
