@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises.level2;
+package jquanta.biology.exercises.level2;
 
 /**
  * Exercise: what does a gene say?

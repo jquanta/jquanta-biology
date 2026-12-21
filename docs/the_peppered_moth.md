@@ -49,7 +49,7 @@ Make a population of 20,000 moths, of which 1% is dark. Then make the next gener
 
 What happens in 50 years if no bird eats anything?
 
-Work in `src/main/java/leeuwenhoek/exercises/level3/PepperedMoth.java`.
+Work in `src/main/java/jquanta/biology/exercises/level3/PepperedMoth.java`.
 
 <details>
 <summary>Hint: a good design</summary>

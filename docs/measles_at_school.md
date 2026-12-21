@@ -33,7 +33,7 @@ Make a school of 663 students. One of them is sick. Then play in rounds of about
 
 Stop when nobody is sick anymore. How many are sick in each round? Draw it with `SimpleChart`.
 
-Work in `src/main/java/leeuwenhoek/exercises/level2/MeaslesAtSchool.java`.
+Work in `src/main/java/jquanta/biology/exercises/level2/MeaslesAtSchool.java`.
 
 <details>
 <summary>Hint: how do you store a school?</summary>

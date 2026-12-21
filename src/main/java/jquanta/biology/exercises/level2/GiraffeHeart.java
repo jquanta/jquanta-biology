@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises.level2;
+package jquanta.biology.exercises.level2;
 
 /**
  * Exercise: how hard must the heart of a giraffe pump?

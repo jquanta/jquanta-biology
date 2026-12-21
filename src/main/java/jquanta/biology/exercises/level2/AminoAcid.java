@@ -1,4 +1,4 @@
-package leeuwenhoek.exercises.level2;
+package jquanta.biology.exercises.level2;
 
 /**
  * The 20 building blocks of proteins, and the sign that a protein is finished.
