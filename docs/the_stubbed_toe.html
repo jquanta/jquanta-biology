@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="when-do-you-feel-your-toe">When do you feel your toe?</h1>
 <p><strong>You hit your toe against the table. First you feel the bump,
 and only then the pain. Why doesn&#39;t it all come at once?</strong></p>
@@ -399,6 +399,6 @@ Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="the_giraffe.html">How does a giraffe
 get blood to its head?</a></p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

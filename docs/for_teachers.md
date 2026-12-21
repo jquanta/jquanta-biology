@@ -2,7 +2,7 @@
 
 **Nine exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://markhm.github.io/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
 **On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
@@ -24,7 +24,7 @@
 | [3. Why do you have a heart?](why_do_you_have_a_heart.md) | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
 | [4. The stubbed toe](the_stubbed_toe.md) | Nerves, touch and pain | An `enum` with a value, a loop | Nothing else | Step 2 |
 
-**Do this first:** [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics before Why do you have a heart?, if simulations are new.
+**Do this first:** [The big drop](https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics before Why do you have a heart?, if simulations are new.
 
 ### Level 2: from about 15 years old
 
@@ -78,4 +78,4 @@
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, and [their tests](https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/jquanta/biology/exercises). You can also [download everything with the solutions](https://github.com/markhm/van-leeuwenhoek-biology/archive/refs/heads/solutions.zip), to run them yourself.
+The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, and [their tests](https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises). You can also [download everything with the solutions](https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip), to run them yourself.

@@ -33,7 +33,7 @@ In this program, a number is not just a number. `Volume` is an amount of blood, 
 
 ## Before you start
 
-Is Java not on your computer yet? Then do [Getting started](https://markhm.github.io/docs/getting_started.html) first.
+Is Java not on your computer yet? Then do [Getting started](https://jquanta.dev/docs/getting_started.html) first.
 
 1. Open `src/main/java/jquanta/biology/exercises/level1/BloodCells.java` in IntelliJ.
 2. Click the green triangle next to `main` to run it.

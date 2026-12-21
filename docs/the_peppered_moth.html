@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="how-fast-can-evolution-go">How fast can evolution go?</h1>
 <p><strong>In 1848, almost all peppered moths in Manchester were light.
 Fifty years later, almost all were dark. Can hungry birds do
@@ -401,6 +401,6 @@ gene flow on a diminishing cline of melanic peppered moths</a>
 <li><strong>The history:</strong> <a href="https://en.wikipedia.org/wiki/Peppered_moth_evolution">Peppered
 moth evolution</a> on Wikipedia.</li>
 </ul>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

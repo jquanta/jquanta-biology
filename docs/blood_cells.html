@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="how-many-blood-cells-do-you-make-every-second">How many blood
 cells do you make every second?</h1>
 <p><strong>Your blood looks the same every day. But while you read this
@@ -223,8 +223,8 @@ cells</td>
 </tbody>
 </table>
 <h2 id="before-you-start">Before you start</h2>
-<p>Is Java not on your computer yet? Then do <a href="https://markhm.github.io/docs/getting_started.html">Getting
-started</a> first.</p>
+<p>Is Java not on your computer yet? Then do <a href="https://jquanta.dev/docs/getting_started.html">Getting started</a>
+first.</p>
 <ol type="1">
 <li>Open
 <code>src/main/java/jquanta/biology/exercises/level1/BloodCells.java</code>
@@ -406,6 +406,6 @@ on Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="a_billion_bacteria.html">A billion
 bacteria</a></p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

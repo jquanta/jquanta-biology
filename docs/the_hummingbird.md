@@ -9,7 +9,7 @@
 - **Java:** records, an enum, simulation, and rules that you can swap
 - **You get:** an empty file. You design the program yourself
 
-It helps if you have made a simulation with small steps before, such as [The big drop](https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in Stevin Physics.
+It helps if you have made a simulation with small steps before, such as [The big drop](https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics.
 
 Guess first: how many hours can your bird stay warm on a quarter of a gram of fat?
 

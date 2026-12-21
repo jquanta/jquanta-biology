@@ -89,19 +89,19 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="for-teachers-choose-a-biology-exercise">For teachers: choose a
 biology exercise</h1>
 <p><strong>Nine exercises in which students discover biology by
 programming it. This page helps you choose one, prepare it and discuss
 it.</strong></p>
-<p><strong>Read first:</strong> <a href="https://markhm.github.io/docs/for_teachers.html">For teachers</a>
-tells you what is the same for every subject: how an exercise works, why
-Java checks the units, and what your school computers need.</p>
+<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
+you what is the same for every subject: how an exercise works, why Java
+checks the units, and what your school computers need.</p>
 <p><strong>On this page:</strong> <a href="#where-to-start">Where to
 start</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
 <h2 id="where-to-start">Where to start</h2>
@@ -161,8 +161,8 @@ heart?</a></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Do this first:</strong> <a href="https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
-big drop</a> in Stevin Physics before Why do you have a heart?, if
+<p><strong>Do this first:</strong> <a href="https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
+big drop</a> in JQuanta Physics before Why do you have a heart?, if
 simulations are new.</p>
 <h3 id="level-2-from-about-15-years-old">Level 2: from about 15 years
 old</h3>
@@ -339,10 +339,10 @@ color. So what did change?</li>
 </ul>
 <h2 id="solutions-and-tests">Solutions and tests</h2>
 <p>The complete programs are on a separate branch on GitHub, with the
-name <code>solutions</code>: <a href="https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/main/java/jquanta/biology/exercises">see
-the solutions</a>, in a folder for each level, and <a href="https://github.com/markhm/van-leeuwenhoek-biology/tree/solutions/src/test/java/jquanta/biology/exercises">their
-tests</a>. You can also <a href="https://github.com/markhm/van-leeuwenhoek-biology/archive/refs/heads/solutions.zip">download
+name <code>solutions</code>: <a href="https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises">see
+the solutions</a>, in a folder for each level, and <a href="https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises">their
+tests</a>. You can also <a href="https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip">download
 everything with the solutions</a>, to run them yourself.</p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>
