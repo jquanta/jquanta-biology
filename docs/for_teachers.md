@@ -24,7 +24,7 @@
 | [3. Why do you have a heart?](why_do_you_have_a_heart.md) | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
 | [4. The stubbed toe](the_stubbed_toe.md) | Nerves, touch and pain | An `enum` with a value, a loop | Nothing else | Step 2 |
 
-**Do this first:** [The big drop](https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics before Why do you have a heart?, if simulations are new.
+**Do this first:** [The big drop](https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics before Why do you have a heart?, if simulations are new.
 
 ### Level 2: from about 15 years old
 
