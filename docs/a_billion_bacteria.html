@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="a-billion-bacteria">A billion bacteria</h1>
 <p><strong>One bacterium splits in two. Those two split again, and so
 on. When are there a billion? And why isn&#39;t the whole Earth covered with
@@ -366,6 +366,6 @@ Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="why_do_you_have_a_heart.html">Why do
 you have a heart?</a></p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

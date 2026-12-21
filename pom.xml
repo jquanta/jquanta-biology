@@ -6,7 +6,7 @@
     <groupId>dev.jquanta</groupId>
     <artifactId>jquanta-biology</artifactId>
     <version>0.1.0-SNAPSHOT</version>
-    <name>Van Leeuwenhoek Biology</name>
+    <name>JQuanta Biology</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="how-does-a-giraffe-get-blood-to-its-head">How does a giraffe get
 blood to its head?</h1>
 <p><strong>The brain of a giraffe is meters above its heart. How hard
@@ -355,6 +355,6 @@ posture</a> on Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="measles_at_school.html">How does
 measles go through a school?</a></p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

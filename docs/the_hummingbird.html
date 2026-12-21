@@ -154,11 +154,11 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 <h1 id="how-does-a-hummingbird-survive-the-night">How does a hummingbird
 survive the night?</h1>
 <p><strong>A hummingbird eats all day long. At night, it can&#39;t. If it&#39;s
@@ -175,8 +175,8 @@ you can swap</li>
 yourself</li>
 </ul>
 <p>It helps if you have made a simulation with small steps before, such
-as <a href="https://markhm.github.io/stevin-physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
-big drop</a> in Stevin Physics.</p>
+as <a href="https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
+big drop</a> in JQuanta Physics.</p>
 <p>Guess first: how many hours can your bird stay warm on a quarter of a
 gram of fat?</p>
 <h2 id="your-hummingbird">Your hummingbird</h2>
@@ -453,6 +453,6 @@ Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="the_peppered_moth.html">How fast can
 evolution go?</a></p>
-<nav><a class="home" href="../index.html">← Van Leeuwenhoek Biology</a></nav>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
 </body>
 </html>

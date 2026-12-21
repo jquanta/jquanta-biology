@@ -1,6 +1,6 @@
-# Van Leeuwenhoek Biology
+# JQuanta Biology
 
-**Your body and your cells in numbers, in Java.** This project has just started, next to [Stevin Physics](https://markhm.github.io/stevin-physics/), [Van 't Hoff Chemistry](https://markhm.github.io/vant-hoff-chemistry/) and [Huygens Maths](https://markhm.github.io/huygens-maths/). Part of [Learn and play with science, in Java](https://markhm.github.io/).
+**Your body and your cells in numbers, in Java.** This project has just started, next to [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Chemistry](https://chemistry.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). Part of [Learn and play with science, in Java](https://jquanta.dev/).
 
 | Exercise | Level | The question |
 |---|---|---|
