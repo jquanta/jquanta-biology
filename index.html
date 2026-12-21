@@ -6,7 +6,7 @@
   <title>JQuanta Biology</title>
   <meta name="description" content="Your body and your cells in numbers, in Java. Exercises to discover biology and programming.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://biology.jquanta.dev/">
+  <meta property="og:url" content="https://jquanta.dev/biology/">
   <meta property="og:title" content="JQuanta Biology: your body and your cells in numbers">
   <meta property="og:description" content="Discover biology and programming together, in Java. Free for everybody.">
   <link rel="stylesheet" href="docs/exercise.css">
@@ -22,7 +22,7 @@
   </style>
   <script>
     // Light or dark, if you have chosen one here or on one of the other websites
-    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
@@ -122,9 +122,9 @@ chart.addPoint("Sitting", time, heartbeats);
 
 // 3. Show the chart
 chart.show();</code></pre>
-      <p>Here, we chose 70 heartbeats per minute for sitting, and 150 for running. <a href="https://physics.jquanta.dev/exercises/docs/drawing_a_chart.html">Read how to draw a chart</a>. That page is from JQuanta Physics, but <code>SimpleChart</code> works the same here.</p>
+      <p>Here, we chose 70 heartbeats per minute for sitting, and 150 for running. <a href="https://jquanta.dev/physics/exercises/docs/drawing_a_chart.html">Read how to draw a chart</a>. That page is from JQuanta Physics, but <code>SimpleChart</code> works the same here.</p>
     </div>
-    <a href="https://physics.jquanta.dev/exercises/docs/drawing_a_chart.html"><img class="chart" src="docs/chart_example.png" alt="A chart with a line for sitting, up to 4200 heartbeats in an hour, and a steeper line for running, up to 9000"></a>
+    <a href="https://jquanta.dev/physics/exercises/docs/drawing_a_chart.html"><img class="chart" src="docs/chart_example.png" alt="A chart with a line for sitting, up to 4200 heartbeats in an hour, and a steeper line for running, up to 9000"></a>
   </div>
 
   <h2 id="start">Getting started</h2>
@@ -140,6 +140,6 @@ chart.show();</code></pre>
     <p>He looked at the plaque from his own teeth, and wrote in 1683 to the Royal Society in London about the little living animals that he saw moving in it. He didn’t study at a university. He was just very curious, and looked better than anybody else.</p>
   </div>
 </main>
-<footer>Part of <a href="https://jquanta.dev/">Learn and play with science, in Java</a>, together with <a href="https://physics.jquanta.dev/">JQuanta Physics</a>, <a href="https://chemistry.jquanta.dev/">JQuanta Chemistry</a> and <a href="https://maths.jquanta.dev/">JQuanta Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors.<br> Free to use, change and share under the <a href="https://github.com/jquanta/jquanta-biology/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+<footer>Part of <a href="https://jquanta.dev/">Learn and play with science, in Java</a>, together with <a href="https://jquanta.dev/physics/">JQuanta Physics</a>, <a href="https://jquanta.dev/chemistry/">JQuanta Chemistry</a> and <a href="https://jquanta.dev/maths/">JQuanta Maths</a>.<br> Made by <a href="https://github.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors.<br> Free to use, change and share under the <a href="https://github.com/jquanta/jquanta-biology/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
 </body>
 </html>

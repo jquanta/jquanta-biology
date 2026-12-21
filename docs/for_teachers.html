@@ -89,7 +89,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 </style>
   <script>
     // Light or dark, if you have chosen one on the homepage
-    try { document.documentElement.dataset.theme = document.cookie.match(/\btheme=(\w*)/)?.[1] ?? localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
   </script>
 </head>
 <body>
@@ -161,7 +161,7 @@ heart?</a></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Do this first:</strong> <a href="https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
+<p><strong>Do this first:</strong> <a href="https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
 big drop</a> in JQuanta Physics before Why do you have a heart?, if
 simulations are new.</p>
 <h3 id="level-2-from-about-15-years-old">Level 2: from about 15 years

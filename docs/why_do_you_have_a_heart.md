@@ -9,7 +9,7 @@
 - **Java:** a loop in a loop, chance, and your own methods
 - **You get:** an empty file
 
-It helps if you have made a simulation before, such as [The big drop](https://physics.jquanta.dev/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics.
+It helps if you have made a simulation before, such as [The big drop](https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics.
 
 Guess first, and write it down: how long would oxygen need from your lungs to your toes if your blood stood still? A minute? An hour? A day?
 

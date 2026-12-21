@@ -1,6 +1,6 @@
 # JQuanta Biology
 
-**Your body and your cells in numbers, in Java.** This project has just started, next to [JQuanta Physics](https://physics.jquanta.dev/), [JQuanta Chemistry](https://chemistry.jquanta.dev/) and [JQuanta Maths](https://maths.jquanta.dev/). Part of [Learn and play with science, in Java](https://jquanta.dev/).
+**Your body and your cells in numbers, in Java.** This project has just started, next to [JQuanta Physics](https://jquanta.dev/physics/), [JQuanta Chemistry](https://jquanta.dev/chemistry/) and [JQuanta Maths](https://jquanta.dev/maths/). Part of [Learn and play with science, in Java](https://jquanta.dev/).
 
 | Exercise | Level | The question |
 |---|---|---|
