@@ -15,4 +15,4 @@ The first version of JQuanta Biology.
 
 ### Uses
 
-- Java 25, DJUnits 6.1.0, and JQuanta Common 0.2.0 for the charts.
+- Java 25, DJUnits 6.1.0, and JQuanta Common 0.3.0 for the charts.
