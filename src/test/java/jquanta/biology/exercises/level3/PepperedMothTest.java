@@ -51,6 +51,12 @@ class PepperedMothTest {
         assertEquals(1.5, 1 / lightSurvivalInManchester(0.99, random), 0.15);
     }
 
+    @Test
+    void stopsIfNoMothSurvives() {
+        List<Moth> moths = population(0.5, 100, random);
+        assertThrows(IllegalStateException.class, () -> nextGeneration(moths, new Survival(0, 0), random));
+    }
+
     private static List<Moth> repeat(List<Moth> moths, int times) {
         return java.util.Collections.nCopies(times, moths).stream().flatMap(List::stream).toList();
     }

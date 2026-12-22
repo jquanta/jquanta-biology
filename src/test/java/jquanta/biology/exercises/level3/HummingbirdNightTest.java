@@ -58,4 +58,19 @@ class HummingbirdNightTest {
         Mass limit = lowestLimit(COLD);
         assertFalse(night(COLD, belowLimit(limit.subtract(new Mass(1, Mass.Unit.mg))), hours(1), null).survived());
     }
+
+    /** With an alarm to the step of 10 seconds, the bird is warm again exactly at sunrise. That counts as warm. */
+    @Test
+    void justWarmAtSunriseIsWarm() {
+        Duration tenSeconds = new Duration(10, Duration.Unit.s);
+        Duration alarm = latestAlarm(COLD).subtract(new Duration(1, Duration.Unit.min));
+        while (!night(COLD, fat -> true, alarm, null).survived()) {
+            alarm = alarm.add(tenSeconds);
+        }
+        Morning morning = night(COLD, fat -> true, alarm, null);
+        assertEquals(State.WARM, morning.bird().state());
+        assertTrue(morning.bird().body().ge(WARM));
+        assertTrue(alarm.le(latestAlarm(COLD)));
+        assertFalse(night(COLD, fat -> true, alarm.subtract(tenSeconds), null).survived());
+    }
 }
