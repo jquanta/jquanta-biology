@@ -213,6 +213,38 @@ So the wolves eat only a part of the new animals. The rest is still hunted, or t
 
 One more thing to think about. In 2023, people counted 2,853 red deer. In 2025, only 1,822. Do you think that is because of the wolves? In one part of the Veluwe, the south-west, the wolves seem to kill more red deer than are born. There are now fewer red deer than the target, so hunting them has stopped there. How does that fit with your step 4?
 
+## The real wolves, year by year
+
+Nobody knows exactly how many wolves live in the Netherlands. Wolves walk far, and cross the border. BIJ12, the office that counts wolves and pays farmers for damage for the provinces, counts in three ways:
+
+- **Wolves found by DNA:** every wolf that left hair, droppings or a bite with its DNA that year. Not every wolf leaves DNA, so there are more.
+- **Packs:** a pair of wolves with their own territory. The first pack formed on the Veluwe in 2019.
+- **Attacks on farm animals:** every report of dead or hurt farm animals where a wolf was the cause, or could not be ruled out. One attack can kill more than one animal. Nine out of ten attacks are on sheep.
+
+| Year | Wolves found by DNA | Packs | Attacks on farm animals |
+|---|---|---|---|
+| 2015 | 1 | 0 | 4 |
+| 2016 | 1 | 0 | 0 |
+| 2017 | 3 | 0 | 9 |
+| 2018 | 9 | 0 | 44 |
+| 2019 | 8 | 1 | 25 |
+| 2020 | 13 | 1 | 96 |
+| 2021 | 23 | 1 | 117 |
+| 2022 | 45 | 4 | 312 |
+| 2023 | 73 | 9 | 427 |
+| 2024 | 101 | 11 | 804 |
+| 2025 | 131 | 14 | 1,114 |
+
+Some things to know about these numbers:
+
+- **How many wolves really?** In 2024, BIJ12 estimated 104 to 124 wolves in the Netherlands: 24 adults with a territory, 17 to 26 young wolves of one year old, 55 to 62 pups, and 8 to 12 wolves that roam around.
+- **How many on the Veluwe?** BIJ12 says 7 of the 14 packs of 2025 live on the Veluwe. The province of Gelderland wrote in 2026 that "more than a hundred wolves" live on the Veluwe, in "at least nine packs". The two don't draw the border of the Veluwe in the same place. Our model has 7 packs of 5, so 35 wolves.
+- **Fences:** of the 1,114 attacks in 2025, 81 were on animals behind a fence as BIJ12 advises. In 988 attacks, there was no such fence.
+
+**Who says it?** Wolves are a subject that people feel strongly about. Some people who explain wolves in the news also want wolves in the Netherlands. Others, such as some farmers and hunters, want fewer of them, or none. That doesn't make their numbers wrong. But always ask where a number comes from, and who measured it. The numbers in this table come from BIJ12, which counts wolves and handles the damage for the provinces.
+
+**Is it a good idea to have wolves in the Netherlands?** This exercise can't decide that for you. But it can help you think about it with numbers instead of feelings. Use what you calculated: how many wolves the prey can feed (step 3), how much space a pack needs (step 5), and how fast the wolves and the attacks grow (this table). Which numbers would you still need to decide? Think of how many sheep die in one attack, what the damage costs, how many deer and boar are shot by hunters, and how often people meet a wolf.
+
 ## How sure is this?
 
 - **Measured:** the spring counts, the roe deer per hectare, how much wolves eat and kill in Poland, the sizes of territories, and the number of packs.
@@ -225,6 +257,8 @@ One more thing to think about. In 2023, people counted 2,853 red deer. In 2025, 
 - **A year with many acorns.** Use 200% for the wild boar. How many packs now?
 - **Big packs.** Use 13 wolves per pack, as on the Kroondomein Het Loo. How many packs can the food feed? And which part of the new animals do 7 of those packs eat?
 - **Three herds.** Make the model of step 4 with three separate herds, each with its own growth. Let the wolves take 60% of their prey from the wild boar, 18% from the red deer and 16% from the roe deer. Which herd is gone first with 25 packs?
+- **More than a hundred wolves.** The province counts more than 100 wolves on the Veluwe. Use 100 wolves instead of 7 packs of 5 in step 6. Which part of the new animals do they eat now? Why could the real part be lower? Think of the pups.
+- **The real wolves in a chart.** Put the table of the real wolves in a `SimpleChart`, with one line for the wolves found by DNA and one for the attacks. By how many percent did each grow every year from 2021 to 2025? Do they grow at the same speed?
 
 ## Where the numbers come from
 
@@ -238,6 +272,8 @@ One more thing to think about. In 2023, people counted 2,853 red deer. In 2025, 
 - **Few sheep in the droppings:** [Wolf eet vooral wilde zwijnen en herten, schapen beperkt op het menu](https://nos.nl/l/2567999), NOS (2025).
 - **Packs and territories:** [Habitatgeschiktheid voor de wolf in Nederland](https://edepot.wur.nl/654770), Wageningen Environmental Research (2024).
 - **Seven packs on the Veluwe:** [NOS](https://nos.nl/l/2520909) (2024).
+- **The real wolves, year by year:** [Jaarrapportage Wolven 2025](https://publicaties.bij12.nl/jaarrapportage-wolven-2025/samenvatting), BIJ12 (2026): the wolves found by DNA, the 14 packs, and the attacks and fences on the page [Afhandeling veeschade](https://publicaties.bij12.nl/jaarrapportage-wolven-2025/afhandeling-veeschade). The packs of 2019 to 2024 and the estimate of 104 to 124 wolves: [Voortgangsrapportage wolf](https://publicaties.bij12.nl/voortgangsrapportage-wolf-24-september-2024/samenvatting), BIJ12 (2024).
+- **More than a hundred wolves on the Veluwe:** [Beleidsregel Aversieve conditionering wolf Gelderland 2026](https://zoek.officielebekendmakingen.nl/prb-2026-12090.html), Provincie Gelderland (2026).
 - **The droppings, the 25 to 40%, and the big pack:** [Faunabeheerplan Kroondomein Het Loo 2025-2030](https://cms.kroondomeinhetloo.nl/documents/11/Faunabeheerplan_KDHL_2025-2030_website.pdf).
 
 **Next:** [How does a hummingbird survive the night?](the_hummingbird.md)

@@ -81,6 +81,7 @@
 - **The wolves, step 2:** near Ede, 41 sheep were killed in one night, but a wolf kills only 0.116 animals a day in the forest. Why can both be true? And what does that mean for a farmer, and for our model?
 - **The wolves, step 4:** with only one pack too many, the program eats all prey in 8 years. Why does that not happen on the real Veluwe?
 - **The wolves, step 6:** the food is enough for 21 packs, but there are only 7. What else decides how many wolves live in an area?
+- **The wolves, the real wolves:** who made each number on the page: scientists, the government, farmers or hunters? Does it matter who says it, if the number was measured? And which numbers would you need to decide if wolves belong in the Netherlands?
 - **The peppered moth, step 3:** why does the answer depend so much on the last few percent?
 - **The peppered moth, step 5:** no moth ever changed its color. So what did change?
 
