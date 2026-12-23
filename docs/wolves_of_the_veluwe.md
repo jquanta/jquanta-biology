@@ -72,6 +72,15 @@ Turn it around with `reciprocal()`, and you get an `Area`: there is one prey ani
 
 In the Białowieża forest in Poland, scientists studied what wolves eat and kill. A wolf there eats 5.58 kg of meat a day, and kills 0.116 animals a day. We use those numbers for the Veluwe.
 
+**Careful: a wolf does not always kill only what it eats.** These numbers are averages for wolves that hunt wild deer and boar in a big forest. Sometimes a wolf kills many animals at once, many more than it can eat. This is called *surplus killing*. It happens mostly with sheep, also on the Veluwe:
+
+- In July 2024, 41 sheep were bitten dead in one night on the heath of Noord-Ginkel, near Ede, probably by wolves. 15 more were hurt.
+- In the summer of 2025, one wolf jumped almost 20 times over a wolf fence in Barneveld, and killed about 60 sheep in a few months.
+
+Does a wolf kill for fun? Scientists think not. A wolf has to work hard for every meal, because wild deer run away, and a hunt often fails. So a wolf kills whenever it gets the chance. Sheep in a field can't get away, and often don't even try. With wild prey, surplus killing is rare. The wolf scientist David Mech saw it only twice in 30 years of studying wolves and deer, both times when the snow was unusually deep.
+
+In more than 700 droppings of wolves on the Veluwe and in Drenthe, scientists found few sheep, even though many sheep are attacked. One possible reason: the wolves kill more sheep than they eat. Another one: some attacks may be by young wolves that have left their pack and live alone. Their droppings are hard to find. So our model only counts the wild animals that packs eat. Sheep that are killed and left behind are not in it.
+
 1. How much meat does one wolf eat in a year? And a pack of 5?
 2. How many animals does a pack kill in a year?
 3. How much meat does a wolf get from one animal?
@@ -208,7 +217,7 @@ One more thing to think about. In 2023, people counted 2,853 red deer. In 2025, 
 
 - **Measured:** the spring counts, the roe deer per hectare, how much wolves eat and kill in Poland, the sizes of territories, and the number of packs.
 - **Our choice:** 1,100 km² for the Veluwe (Wikipedia also gives 912 km²), half of the roe deer are does, 130% for the wild boar, 5 wolves in every pack, and that wolves on the Veluwe eat as much as wolves in Poland. We also put all prey together in one group, even though wild boar grow much faster than red deer.
-- **Left out:** hunting, deer and boar killed by cars, and fallow deer (only 293 were counted in 2025). Wolves eat mostly young animals. Counts are never exact: since the wolves came, deer are seen less often, so some may be missed. And some packs are bigger than 5: the pack on the Kroondomein Het Loo had 10 to 13 wolves in spring.
+- **Left out:** hunting, deer and boar killed by cars, and fallow deer (only 293 were counted in 2025). Also sheep and other farm animals, young wolves that live alone, and animals that wolves kill but don't eat. Wolves eat mostly young animals. Counts are never exact: since the wolves came, deer are seen less often, so some may be missed. And some packs are bigger than 5: the pack on the Kroondomein Het Loo had 10 to 13 wolves in spring.
 
 ## Extra challenges
 
@@ -224,6 +233,9 @@ One more thing to think about. In 2023, people counted 2,853 red deer. In 2025, 
 - **The counts, the roe deer and the young:** [Faunabeheerplan Grote Hoefdieren Gelderland 2026-2032](https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2026-4780/currentItem), Faunabeheereenheid Gelderland.
 - **How fast red deer and wild boar grow:** [Nieuwsbrief 39](https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2015-2772/currentItem), Vereniging Wildbeheer Veluwe (2013).
 - **What a wolf eats and kills:** [Kill rates and predation by wolves on ungulate populations in Białowieża Primeval Forest (Poland)](https://doi.org/10.2307/3071948) (2002).
+- **The sheep:** [41 schapen dood op heide in Ede, vermoedelijk door wolvenaanval](https://nos.nl/l/2530250), NOS (2024), and [Wolf springt vele malen over wolfwerend hek en doodt tientallen schapen](https://nos.nl/l/2580209), NOS (2025).
+- **Surplus killing:** [What is surplus killing, and why do wolves do it?](https://wolf.org/wolf-info/factsvsfiction/what-is-surplus-killing/), International Wolf Center (2023), with a quote from the book *Wolves* by L. David Mech and Luigi Boitani (2003).
+- **Few sheep in the droppings:** [Wolf eet vooral wilde zwijnen en herten, schapen beperkt op het menu](https://nos.nl/l/2567999), NOS (2025).
 - **Packs and territories:** [Habitatgeschiktheid voor de wolf in Nederland](https://edepot.wur.nl/654770), Wageningen Environmental Research (2024).
 - **Seven packs on the Veluwe:** [NOS](https://nos.nl/l/2520909) (2024).
 - **The droppings, the 25 to 40%, and the big pack:** [Faunabeheerplan Kroondomein Het Loo 2025-2030](https://cms.kroondomeinhetloo.nl/documents/11/Faunabeheerplan_KDHL_2025-2030_website.pdf).
