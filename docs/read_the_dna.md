@@ -195,4 +195,4 @@ The 24% is only for this gene, and for mutations that are all equally likely. In
 - **The number of letters in a cell:** [Human genome](https://en.wikipedia.org/wiki/Human_genome) on Wikipedia.
 - **The distance between two letters:** [Base pair](https://en.wikipedia.org/wiki/Base_pair) on Wikipedia.
 
-**Next:** [How does a hummingbird survive the night?](the_hummingbird.md)
+**Next:** [How many wolves can the Veluwe feed?](wolves_of_the_veluwe.md)

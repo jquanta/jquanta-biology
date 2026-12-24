@@ -1,6 +1,6 @@
 # For teachers: choose a biology exercise
 
-**Nine exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
+**Eleven exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
 
@@ -9,7 +9,7 @@
 ## Where to start
 
 - **They are new to Java:** begin with [Blood cells](blood_cells.md). It is the only one with a program that is almost finished, and with tests that students switch on themselves.
-- **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids. The others start with an empty file.
+- **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids, and Your brain with the numbers and empty methods. The others start with an empty file.
 
 ## Choose an exercise
 
@@ -23,6 +23,7 @@
 | [2. A billion bacteria](a_billion_bacteria.md) | Growth of bacteria, food, hygiene | `while`, a chart | Powers, in step 4 | Step 3 |
 | [3. Why do you have a heart?](why_do_you_have_a_heart.md) | Diffusion, blood flow, body shape | A loop in a loop, chance, own methods | Averages, squares | Step 3 |
 | [4. The stubbed toe](the_stubbed_toe.md) | Nerves, touch and pain | An `enum` with a value, a loop | Nothing else | Step 2 |
+| [5. Your brain](the_brain.md) | Energy use of the brain, glucose, growing up | Methods with quantities, two methods with the same name, an array and a loop, a chart | Percentages, per kilogram | Step 2 |
 
 **Do this first:** [The big drop](https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics before Why do you have a heart?, if simulations are new.
 
@@ -33,6 +34,7 @@
 | [1. The giraffe](the_giraffe.md) | Blood pressure, adaptation | Small methods, a chart | Turning a formula around | Step 3 |
 | [2. Measles at school](measles_at_school.md) | Contagion, vaccination, herd immunity | An `enum`, an array, a simulation with chance | Percentages, averages | Step 3 |
 | [3. Read the DNA](read_the_dna.md) | Genes, proteins, mutations | An `enum`, a `record`, lists | Counting in groups of 4 and 16 | Step 3 |
+| [4. The wolves](wolves_of_the_veluwe.md) | Predators and prey, how a herd grows, territories | Small methods, a loop over the years, a chart, an own unit | Densities per km², percentages, growth per year | Step 4 |
 
 **Do this first:** Why do you have a heart? before The giraffe.
 
@@ -56,10 +58,12 @@
 | The giraffe | Suck up water through a long tube, higher and higher | A clean transparent tube of 2 meters, a bucket |
 | The hummingbird | Fill a small and a large cup with warm water, and measure which one cools down faster | Two cups, a thermometer |
 | The stubbed toe | Pass on a squeeze of the hand around a circle, and measure how long it takes | Stopwatch |
+| Your brain | Weigh 10 sugar cubes, and find the kcal of a serving on a food label: how long would it keep your brain going? | Kitchen scale, sugar cubes, a food package |
 | Measles at school | Play it with cards: everybody who is sick shows their card to three others. Who has a card that says immune? | A card for every student |
+| The wolves | Draw the Veluwe on graph paper as 1,100 squares of 1 km², and cut out territories of 200 squares. How many fit, with no overlap? | Graph paper, scissors |
 | The peppered moth | Hide light and dark pieces of paper on a newspaper. Who finds most in 10 seconds, and of which color? | Paper, newspaper |
 
-**Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well. The same goes for vaccinations and illnesses in the family: a student in your class may have sickle cell disease, or know somebody who has. Don't ask about it, and use the numbers of the exercise.
+**Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well. The same goes for vaccinations and illnesses in the family: a student in your class may have sickle cell disease, or know somebody who has. Don't ask about it, and use the numbers of the exercise. Food, eating and body mass are personal: let students use the numbers of the exercise, and don't let them compare their own meals or weight. Wolves are a heated subject, also for farmers who lost animals to wolves: let students give arguments, and keep to the numbers.
 
 ## Questions to discuss
 
@@ -68,11 +72,16 @@
 - **A billion bacteria, step 3:** what other things grow like this, and what stops them?
 - **Why do you have a heart?, step 1:** every molecule moves by chance. How can the average still be so exact?
 - **Why do you have a heart?, step 4:** insects have no lungs, but tiny tubes that bring air to their cells. What does that have to do with their size?
+- **Your brain, step 5:** the brain of a child of 4 is smaller than an adult's, but uses almost twice as many watts. What is it busy with?
 - **The giraffe, step 3:** a longer neck is useless without a stronger heart. How can both have changed at the same time?
 - **The giraffe, step 5:** scientists don't agree about the dinosaurs. What would you need to know to decide?
 - **The hummingbird, step 5:** the program says that torpor at sunset is always best, and real birds don't do it. What does the program not know?
 - **Measles at school, step 5:** most of the sick students had been vaccinated. Why does that not mean that the vaccine doesn't work?
 - **Read the DNA, step 3:** the same changed letter can make people ill, and protect them. How can that be?
+- **The wolves, step 2:** near Ede, 41 sheep were killed in one night, but a wolf kills only 0.116 animals a day in the forest. Why can both be true? And what does that mean for a farmer, and for our model?
+- **The wolves, step 4:** with only one pack too many, the program eats all prey in 8 years. Why does that not happen on the real Veluwe?
+- **The wolves, step 6:** the food is enough for 21 packs, but there are only 7. What else decides how many wolves live in an area?
+- **The wolves, the real wolves:** who made each number on the page: scientists, the government, farmers or hunters? Does it matter who says it, if the number was measured? And which numbers would you need to decide if wolves belong in the Netherlands?
 - **The peppered moth, step 3:** why does the answer depend so much on the last few percent?
 - **The peppered moth, step 5:** no moth ever changed its color. So what did change?
 

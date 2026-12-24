@@ -156,4 +156,4 @@ The animals are a guess as well: we used the speeds of a human for all of them.
 - **The frog:** [Hermann von Helmholtz](https://en.wikipedia.org/wiki/Hermann_von_Helmholtz) on Wikipedia.
 - **The whale:** [Blue whale](https://en.wikipedia.org/wiki/Blue_whale) on Wikipedia.
 
-**Next:** [How does a giraffe get blood to its head?](the_giraffe.md)
+**Next:** [Does your brain run on 20 watts?](the_brain.md)
