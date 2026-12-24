@@ -6,13 +6,18 @@ Every version of JQuanta Biology, newest first. The version on top, with "Not re
 
 Not released yet.
 
+### The exercises
+
+- New in level 1: Your brain. How many watts does your brain use, and how much of your energy goes to it while you grow up?
+- New in level 2: The wolves. How many wolves can the Veluwe feed? The first exercise that uses `ArealObjectDensity`, for animals per square kilometer.
+
 ## 0.1.0 (23 December 2026)
 
-The first version: 10 exercises.
+The first version: 9 exercises.
 
 ### The exercises
 
-- 10 exercises: 4 in level 1 (from about 13 years old), 4 in level 2 (from about 15) and 2 in level 3 (from about 17).
+- 9 exercises: 4 in level 1 (from about 13 years old), 3 in level 2 (from about 15) and 2 in level 3 (from about 17).
 - The answers and their tests are on the branch `solutions`.
 
 ### Uses
