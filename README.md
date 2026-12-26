@@ -17,6 +17,7 @@
 | [The peppered moth](docs/the_peppered_moth.md) | 3 | Can hungry birds change the color of a species in 50 years? |
 
 - **Start:** open `src/main/java/jquanta/biology/exercises/level1/BloodCells.java`. You need Java 25 or newer.
+- **To check that everything works:** `./mvnw test` in a terminal, or `.\mvnw test` on Windows. You need only Java: it gets Maven for you.
 - **Solutions:** on the branch `solutions`, with their tests.
 - **After changing the text:** `sh make-html.sh` makes the page again.
 
