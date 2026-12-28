@@ -253,3 +253,5 @@ The scientist who wrote about this in 1997 also thought that the heart rate only
 - **Kleiber's law, and 3/4:** [Kleiber's law](https://en.wikipedia.org/wiki/Kleiber%27s_law) on Wikipedia.
 - **2/3:** [Mammalian basal metabolic rate is proportional to body mass^(2/3)](https://pmc.ncbi.nlm.nih.gov/articles/PMC153045) by Craig White and Roger Seymour (2003).
 - **About a billion heartbeats:** [Rest heart rate and life expectancy](https://pubmed.ncbi.nlm.nih.gov/9316546/) by Herbert Levine (1997).
+
+**Next:** [How do bacteria beat an antibiotic?](bacteria_that_beat_a_drug.md)
