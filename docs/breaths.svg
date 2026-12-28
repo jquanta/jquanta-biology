@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="You breathe in air with 21% oxygen and breathe out air with 16%. Trees make oxygen again. How many trees do you need?">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">How many trees do you need to breathe?</text>
+<g stroke="#8a5a2b" stroke-width="3" stroke-linejoin="round">
+<path d="M96 372Q98 312 150 300L150 262Q104 240 106 178Q110 112 178 108Q242 108 250 162Q250 176 246 184L266 214Q270 222 258 224L250 226Q252 236 246 242Q250 252 242 262Q236 272 206 268L206 300Q262 312 266 372Z" fill="#f3c9a0"/>
+<path d="M104 190Q88 100 176 92Q240 88 252 150Q220 130 176 140Q170 176 146 184Q136 160 124 176Q118 196 132 212L126 226Q108 214 104 190Z" fill="#6b3d14"/>
+</g>
+<circle cx="222" cy="182" r="5"/><path d="M228 250q12 2 18 -2" fill="none" stroke="#8a3a2b" stroke-width="3" stroke-linecap="round"/>
+<path d="M440 178H290" stroke="#1f5fa8" stroke-width="6" stroke-linecap="round"/><path d="M302 164l-18 14l18 14" fill="none" stroke="#1f5fa8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286 262H436" stroke="#c8452f" stroke-width="6" stroke-linecap="round"/><path d="M426 248l18 14l-18 14" fill="none" stroke="#c8452f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="366" y="134" text-anchor="middle" font-weight="bold" fill="#1f5fa8">In</text><text x="366" y="160" text-anchor="middle">21% oxygen</text>
+<text x="366" y="298" text-anchor="middle" font-weight="bold" fill="#c8452f">Out</text><text x="366" y="322" text-anchor="middle">16% oxygen</text>
+<path d="M470 372H770" stroke="#8fb070" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#5b3a1a" stroke-width="2.5" fill="#7a4a1d"><path d="M614 372L620 250H648L654 372Z"/><path d="M506 372V310H514V372Z"/><path d="M740 372V324H747V372Z"/></g>
+<g fill="#2f8f4e" stroke="#1f6b38" stroke-width="3"><path d="M560 250Q530 236 540 204Q530 168 568 154Q578 112 622 112Q660 96 686 126Q728 130 726 170Q746 200 722 228Q712 262 672 256Q646 276 616 262Q584 276 560 250Z"/><circle cx="510" cy="296" r="26"/><circle cx="743" cy="312" r="21"/></g>
+<text x="634" y="200" text-anchor="middle" font-size="40" font-weight="bold" fill="#fff">?</text>
+<text x="620" y="400" text-anchor="middle">Trees make oxygen, but how much?</text>
+</svg>

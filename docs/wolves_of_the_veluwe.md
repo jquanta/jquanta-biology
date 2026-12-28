@@ -276,4 +276,4 @@ Some things to know about these numbers:
 - **More than a hundred wolves on the Veluwe:** [Beleidsregel Aversieve conditionering wolf Gelderland 2026](https://zoek.officielebekendmakingen.nl/prb-2026-12090.html), Provincie Gelderland (2026).
 - **The droppings, the 25 to 40%, and the big pack:** [Faunabeheerplan Kroondomein Het Loo 2025-2030](https://cms.kroondomeinhetloo.nl/documents/11/Faunabeheerplan_KDHL_2025-2030_website.pdf).
 
-**Next:** [How does a hummingbird survive the night?](the_hummingbird.md)
+**Next:** [Is your coffee still awake when you go to bed?](caffeine_at_night.md)
