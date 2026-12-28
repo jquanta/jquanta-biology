@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>How much air do you breathe in a lifetime?</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
+<h1 id="how-much-air-do-you-breathe-in-a-lifetime">How much air do you
+breathe in a lifetime?</h1>
+<p><strong>You breathe all day and all night, and you hardly ever think
+about it. How much air is that in your whole life? And how many trees do
+you need for the oxygen?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJZb3UgYnJlYXRoZSBpbiBhaXIgd2l0aCAyMSUgb3h5Z2VuIGFuZCBicmVhdGhlIG91dCBhaXIgd2l0aCAxNiUuIFRyZWVzIG1ha2Ugb3h5Z2VuIGFnYWluLiBIb3cgbWFueSB0cmVlcyBkbyB5b3UgbmVlZD8iPgo8cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQyMCIgcng9IjEyIiBmaWxsPSIjZjRmN2ZiIi8+Cjx0ZXh0IHg9IjQwMCIgeT0iNDYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ib3cgbWFueSB0cmVlcyBkbyB5b3UgbmVlZCB0byBicmVhdGhlPzwvdGV4dD4KPGcgc3Ryb2tlPSIjOGE1YTJiIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8cGF0aCBkPSJNOTYgMzcyUTk4IDMxMiAxNTAgMzAwTDE1MCAyNjJRMTA0IDI0MCAxMDYgMTc4UTExMCAxMTIgMTc4IDEwOFEyNDIgMTA4IDI1MCAxNjJRMjUwIDE3NiAyNDYgMTg0TDI2NiAyMTRRMjcwIDIyMiAyNTggMjI0TDI1MCAyMjZRMjUyIDIzNiAyNDYgMjQyUTI1MCAyNTIgMjQyIDI2MlEyMzYgMjcyIDIwNiAyNjhMMjA2IDMwMFEyNjIgMzEyIDI2NiAzNzJaIiBmaWxsPSIjZjNjOWEwIi8+CjxwYXRoIGQ9Ik0xMDQgMTkwUTg4IDEwMCAxNzYgOTJRMjQwIDg4IDI1MiAxNTBRMjIwIDEzMCAxNzYgMTQwUTE3MCAxNzYgMTQ2IDE4NFExMzYgMTYwIDEyNCAxNzZRMTE4IDE5NiAxMzIgMjEyTDEyNiAyMjZRMTA4IDIxNCAxMDQgMTkwWiIgZmlsbD0iIzZiM2QxNCIvPgo8L2c+CjxjaXJjbGUgY3g9IjIyMiIgY3k9IjE4MiIgcj0iNSIvPjxwYXRoIGQ9Ik0yMjggMjUwcTEyIDIgMTggLTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhhM2EyYiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTQ0MCAxNzhIMjkwIiBzdHJva2U9IiMxZjVmYTgiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMwMiAxNjRsLTE4IDE0bDE4IDE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjVmYTgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik0yODYgMjYySDQzNiIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MjYgMjQ4bDE4IDE0bC0xOCAxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8dGV4dCB4PSIzNjYiIHk9IjEzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxZjVmYTgiPkluPC90ZXh0Pjx0ZXh0IHg9IjM2NiIgeT0iMTYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yMSUgb3h5Z2VuPC90ZXh0Pgo8dGV4dCB4PSIzNjYiIHk9IjI5OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNjODQ1MmYiPk91dDwvdGV4dD48dGV4dCB4PSIzNjYiIHk9IjMyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTYlIG94eWdlbjwvdGV4dD4KPHBhdGggZD0iTTQ3MCAzNzJINzcwIiBzdHJva2U9IiM4ZmIwNzAiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxnIHN0cm9rZT0iIzViM2ExYSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGZpbGw9IiM3YTRhMWQiPjxwYXRoIGQ9Ik02MTQgMzcyTDYyMCAyNTBINjQ4TDY1NCAzNzJaIi8+PHBhdGggZD0iTTUwNiAzNzJWMzEwSDUxNFYzNzJaIi8+PHBhdGggZD0iTTc0MCAzNzJWMzI0SDc0N1YzNzJaIi8+PC9nPgo8ZyBmaWxsPSIjMmY4ZjRlIiBzdHJva2U9IiMxZjZiMzgiIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTU2MCAyNTBRNTMwIDIzNiA1NDAgMjA0UTUzMCAxNjggNTY4IDE1NFE1NzggMTEyIDYyMiAxMTJRNjYwIDk2IDY4NiAxMjZRNzI4IDEzMCA3MjYgMTcwUTc0NiAyMDAgNzIyIDIyOFE3MTIgMjYyIDY3MiAyNTZRNjQ2IDI3NiA2MTYgMjYyUTU4NCAyNzYgNTYwIDI1MFoiLz48Y2lyY2xlIGN4PSI1MTAiIGN5PSIyOTYiIHI9IjI2Ii8+PGNpcmNsZSBjeD0iNzQzIiBjeT0iMzEyIiByPSIyMSIvPjwvZz4KPHRleHQgeD0iNjM0IiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iNDAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmIj4/PC90ZXh0Pgo8dGV4dCB4PSI2MjAiIHk9IjQwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VHJlZXMgbWFrZSBveHlnZW4sIGJ1dCBob3cgbXVjaD88L3RleHQ+Cjwvc3ZnPgo=" alt="You breathe in air with 21% oxygen, and breathe out air with 16%. How many trees make that oxygen again?" /></p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Biology:</strong> breathing, oxygen, sport, and what trees
+do</li>
+<li><strong>Java:</strong> methods with quantities, and tests that check
+them</li>
+<li><strong>You get:</strong> a program with all the numbers in it, and
+the first lines of <code>main</code>. You write the methods, and the
+rest of <code>main</code>.</li>
+</ul>
+<p>Do <a href="blood_cells.html">How many blood cells do you make every
+second?</a> first, if you have never used DJUnits.</p>
+<p>Guess first, and write it down: how many swimming pools can you fill
+with the air of your whole life? 1? 10? 100? Think of a big Olympic
+pool, of 2,500 cubic meters.</p>
+<h2 id="the-biology-in-and-out">The biology: in and out</h2>
+<p>Your body needs oxygen to get energy out of your food. That oxygen
+comes from the air. When you breathe in, about 21% of the air is oxygen.
+When you breathe out, about 16% is left. So your body takes only a small
+part of it.</p>
+<p>Trees do the opposite. In the light, their leaves make sugar out of
+carbon dioxide and water, and oxygen is left over.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>In the program</th>
+<th>How much</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one breath, when you sit still</td>
+<td><code>QUIET_BREATH</code></td>
+<td>0.5 liters</td>
+</tr>
+<tr>
+<td>breaths in a minute, when you sit still</td>
+<td><code>QUIET_BREATHS_PER_MINUTE</code></td>
+<td>14</td>
+</tr>
+<tr>
+<td>one breath, when you run very hard</td>
+<td><code>DEEP_BREATH</code></td>
+<td>1.7 liters</td>
+</tr>
+<tr>
+<td>breaths in a minute, when you run very hard</td>
+<td><code>FAST_BREATHS_PER_MINUTE</code></td>
+<td>50</td>
+</tr>
+<tr>
+<td>oxygen in the air that goes in</td>
+<td><code>OXYGEN_IN</code></td>
+<td>0.21, which is 21%</td>
+</tr>
+<tr>
+<td>oxygen in the air that comes out</td>
+<td><code>OXYGEN_OUT</code></td>
+<td>0.16, which is 16%</td>
+</tr>
+<tr>
+<td>the mass of 1 cubic meter of oxygen</td>
+<td><code>OXYGEN</code></td>
+<td>1.33 kg</td>
+</tr>
+</tbody>
+</table>
+<h2 id="numbers-that-know-what-they-are">Numbers that know what they
+are</h2>
+<table>
+<thead>
+<tr>
+<th>In Java</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>volume.scaleBy(3)</code></td>
+<td>a <code>Volume</code> that is 3 times as big</td>
+</tr>
+<tr>
+<td><code>volume.divide(duration)</code></td>
+<td>a <code>FlowVolume</code>: how much flows in every second</td>
+</tr>
+<tr>
+<td><code>flow.multiply(duration)</code></td>
+<td>a <code>Volume</code></td>
+</tr>
+<tr>
+<td><code>volume.multiply(density)</code></td>
+<td>a <code>Mass</code></td>
+</tr>
+<tr>
+<td><code>volume.divide(volume)</code> or
+<code>mass.divide(mass)</code></td>
+<td>a <code>Dimensionless</code>: a plain number. <code>.si</code> gives
+you the <code>double</code></td>
+</tr>
+<tr>
+<td><code>volume.format(Volume.Unit.L)</code></td>
+<td>a text with the volume in liters</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-1-one-minute">Step 1: one minute</h2>
+<p>Open
+<code>src/main/java/jquanta/biology/exercises/level1/LifetimeOfBreaths.java</code>,
+and run <code>main</code>. It says
+<code>Air when you sit still: null</code>, because <code>airFlow</code>
+is not finished.</p>
+<p>Finish <code>airFlow</code>. It gets the volume of one breath, and
+how many breaths you take in a minute. How much air flows in?</p>
+<p>Is it right? Open <code>LifetimeOfBreathsTest</code>, remove the line
+with <code>@Disabled</code> above the test of step 1, and run it.</p>
+<details>
+<summary>Hint</summary>
+
+<p>How much air is it in one minute, if you take 14 breaths of half a
+liter? Use <code>scaleBy</code>. Then divide by the time:
+<code>ONE_MINUTE</code> is already in the program.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> oneBreath<span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span>breathsPerMinute<span class="op">).</span><span class="fu">divide</span><span class="op">(</span>ONE_MINUTE<span class="op">);</span></span></code></pre></div>
+<p>It&#39;s 7 liters in a minute. Java prints it in cubic meters per second,
+and that is a very small number: about 0.000117.</p>
+</details>
+
+<h2 id="step-2-a-day-and-a-lifetime">Step 2: a day, and a lifetime</h2>
+<ol type="1">
+<li>Finish <code>airIn</code>: how much air you breathe in this
+time.</li>
+<li>In <code>main</code>, print the air of one day in liters, and of a
+lifetime of 80 years in cubic meters. <code>ONE_DAY</code> and
+<code>LIFETIME</code> are in the program.</li>
+<li>How many swimming pools is that? And how many breaths?</li>
+</ol>
+<details>
+<summary>Hint: how many pools?</summary>
+
+<p><code>LIFETIME</code> goes into <code>airIn</code>, just as
+<code>ONE_DAY</code>. Then divide a volume by a volume: how many times
+does <code>SWIMMING_POOL</code> fit in the air of your life? For the
+breaths, how many times does one breath fit?</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> flow<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>time<span class="op">);</span></span></code></pre></div>
+<ul>
+<li><strong>A day:</strong> 10,080 liters.</li>
+<li><strong>A lifetime:</strong> about 294,000 cubic meters.</li>
+<li><strong>Swimming pools:</strong> 118.</li>
+<li><strong>Breaths:</strong> 589 million.</li>
+</ul>
+<p>That is if you sit still for 80 years. You don&#39;t, so the real number
+is higher.</p>
+</details>
+
+<h2 id="step-3-how-much-oxygen">Step 3: how much oxygen?</h2>
+<p>You breathe a lot of air, but you use only a small part.</p>
+<p>Finish <code>oxygenFrom</code>: the mass of the oxygen that your body
+takes out of this much air. How many kilograms is that in a day? And in
+a lifetime? Use <code>Mass.Unit.kg</code> for the day, and
+<code>Mass.Unit.t</code> for metric tons.</p>
+<details>
+<summary>Hint</summary>
+
+<p>From every 100 liters of air, 21 liters of oxygen go in, and 16 come
+out again. Which part does your body keep? Scale the volume of the air
+by that part. Then multiply it by the density of oxygen.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> air<span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span>OXYGEN_IN <span class="op">-</span> OXYGEN_OUT<span class="op">).</span><span class="fu">multiply</span><span class="op">(</span>OXYGEN<span class="op">);</span></span></code></pre></div>
+<ul>
+<li><strong>A day:</strong> 0.67 kg.</li>
+<li><strong>A lifetime:</strong> 19.6 metric tons. That is as heavy as
+five Asian elephants, only in oxygen!</li>
+</ul>
+<p>Is 0.67 kg right? Scientists use 0.84 kg a day for an average adult.
+That is more, because an adult doesn&#39;t sit still all day.</p>
+</details>
+
+<h2 id="step-4-run">Step 4: run!</h2>
+<p>Now you run as hard as you can. Your breaths are deeper <em>and</em>
+faster. How much air is that in a minute? How many times as much as when
+you sit still?</p>
+<p>You don&#39;t need a new method. Use <code>airFlow</code> again, with
+<code>DEEP_BREATH</code> and <code>FAST_BREATHS_PER_MINUTE</code>.</p>
+<details>
+<summary>The answer</summary>
+
+<p>85 liters in a minute, which is <strong>12 times</strong> as
+much.</p>
+<p>Each breath is 3.4 times as big, and you take 3.6 times as many.
+Together that is 3.4 × 3.6, so 12 times. Your muscles need a lot of
+energy, so they need a lot of oxygen.</p>
+</details>
+
+<h2 id="step-5-how-many-trees">Step 5: how many trees?</h2>
+<p>Scientists calculated how much oxygen the trees in a city make in a
+year. A thick tree has many more leaves than a thin one:</p>
+<table>
+<thead>
+<tr>
+<th>Tree</th>
+<th>How thick is the trunk?</th>
+<th>In the program</th>
+<th>Oxygen in a year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thin</td>
+<td>3 to 8 cm</td>
+<td><code>THIN_TREE</code></td>
+<td>2.9 kg</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>23 to 30 cm</td>
+<td><code>MEDIUM_TREE</code></td>
+<td>22.6 kg</td>
+</tr>
+<tr>
+<td>Thick</td>
+<td>more than 76 cm</td>
+<td><code>THICK_TREE</code></td>
+<td>110.3 kg</td>
+</tr>
+</tbody>
+</table>
+<p>Finish <code>treesFor</code>. How many trees of each kind make the
+oxygen that you use in one year? Start with the air of
+<code>ONE_YEAR</code>.</p>
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> oxygenPerYear<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>perTree<span class="op">).</span><span class="fu">si</span><span class="op">;</span></span></code></pre></div>
+<p>You use 245 kg of oxygen in a year. For that, you need:</p>
+<ul>
+<li>84 thin trees,</li>
+<li>or 11 medium trees,</li>
+<li>or only 2.2 thick ones.</li>
+</ul>
+<p>So one old tree does the work of 38 young ones. For real people, who
+don&#39;t sit still all year, the scientists found about 30 trees for each
+person, thin and thick together.</p>
+</details>
+
+<p>So what if somebody cuts down your trees? Do you run out of air?</p>
+<details>
+<summary>No! Here is why</summary>
+
+<p>There is so much oxygen in the air that you can&#39;t notice it. It goes
+down by only about 2 molecules in every million each year, and 210,000
+of every million molecules are oxygen. The scientists who counted the
+trees say it themselves: the oxygen of city trees is worth almost
+nothing to us.</p>
+<p>And when a tree dies and rots, tiny living things use oxygen again to
+eat it. In the end, they use about as much as the tree made.</p>
+<p>So trees are important for other reasons. They store carbon, they
+give shade, they clean the air, and many animals live in them. A good
+number can still be a bad reason!</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<ul>
+<li><strong>Measured:</strong> the size of a quiet breath, and the
+oxygen in the air that goes in and out. The numbers for running come
+from a hard exercise test of 148 children and teenagers, who were 14
+years old on average. Doctors tested them because they were often short
+of breath, so a trained runner can breathe much more.</li>
+<li><strong>Our choice:</strong> 14 breaths in a minute (12 to 20 is
+normal), 80 years, and 16% oxygen in the air that comes out (it can be
+less, down to 13.6%).</li>
+<li><strong>Left out:</strong> a baby takes smaller and faster breaths,
+and you move, play sports and sleep. The trees are from cities in the
+United States. A tree in a dark forest grows more slowly.</li>
+</ul>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li><strong>Your own breath.</strong> Sit still, and count your breaths
+for a minute. Change <code>QUIET_BREATHS_PER_MINUTE</code>. How many
+swimming pools is it now? Counting changes how you breathe, so ask
+somebody else to count too.</li>
+<li><strong>A closed classroom.</strong> A classroom of 150 cubic meters
+has 30 students in it, and all windows are closed. How many liters of
+oxygen do they use in one hour? Which part of the air is that? Does the
+oxygen run out? So why should you open a window?</li>
+<li><strong>Two hours of sport.</strong> Suppose that you play sports
+for 2 hours a week, with 40 liters a minute. How many more swimming
+pools is that in your life?</li>
+</ul>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>One breath:</strong> <a href="https://en.wikipedia.org/wiki/Tidal_volume">Tidal volume</a> on
+Wikipedia.</li>
+<li><strong>Breaths in a minute:</strong> <a href="https://www.lung.org/blog/respiratory-rate-vital-signs">What your
+respiratory rate says about your health</a>, American Lung
+Association.</li>
+<li><strong>Running very hard:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6361738">Ventilatory
+limitation of exercise in pediatric subjects evaluated for exertional
+dyspnea</a> (2019), table 2.</li>
+<li><strong>The oxygen in the air, in and out:</strong> <a href="https://en.wikipedia.org/wiki/Breathing">Breathing</a> on
+Wikipedia.</li>
+<li><strong>The trees, the 0.84 kg a day, and why it doesn&#39;t
+matter:</strong> <a href="https://auf.isa-arbor.com/content/isa/33/3/220.full.pdf">Oxygen
+production by urban trees in the United States</a> by David Nowak,
+Robert Hoehn and Daniel Crane (2007). They give the trunks in
+inches.</li>
+</ul>
+<p><strong>Next:</strong> <a href="a_drop_of_canal_water.html">What
+lives in a drop of canal water?</a></p>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="A shrew of 8 grams with 684 heartbeats a minute, a human of 70 kilograms with 70, and a blue whale of 70 tons with about 15.">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">Does every animal get as many heartbeats?</text>
+<g stroke="#5b3a1a" stroke-width="2.5" stroke-linejoin="round" fill="#8a6a4a"><path d="M66 262Q70 226 112 226Q142 226 154 244L182 258Q186 262 180 264L152 268Q140 276 108 276Q70 276 66 262Z"/><circle cx="138" cy="234" r="7"/><path d="M66 262Q44 266 34 250" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M94 276v8M128 276v8" stroke-width="4" stroke-linecap="round"/></g><circle cx="156" cy="252" r="2.5"/>
+<text x="112" y="318" text-anchor="middle" font-weight="bold">Shrew</text><text x="112" y="342" text-anchor="middle">8 grams</text><text x="112" y="372" text-anchor="middle" fill="#c8452f">684 beats a minute</text>
+<g fill="#5b8fd0" stroke="#24344f" stroke-width="2.5" stroke-linejoin="round"><circle cx="292" cy="142" r="19" fill="#f3c9a0"/><path d="M270 168Q292 160 314 168L322 228H310L307 200V284H295V232H289V284H277V200L274 228H262Z"/></g>
+<text x="292" y="318" text-anchor="middle" font-weight="bold">Human</text><text x="292" y="342" text-anchor="middle">70 kilograms</text><text x="292" y="372" text-anchor="middle" fill="#c8452f">70 beats a minute</text>
+<g stroke="#24344f" stroke-width="3" stroke-linejoin="round"><path d="M766 196Q764 134 660 126Q560 120 488 168Q458 184 436 184Q414 160 392 162Q396 184 414 196Q398 212 398 234Q424 228 444 208Q500 226 560 262Q640 286 716 266Q764 246 766 196Z" fill="#5a7fa6"/><path d="M764 214Q720 226 660 222Q600 244 560 262Q640 286 716 266Q758 248 764 214Z" fill="#c9d8e6"/><path d="M640 236Q620 276 584 286Q596 256 612 232Z" fill="#4a6c92"/></g>
+<path d="M752 226Q720 248 676 252M742 238Q716 260 668 264" fill="none" stroke="#8aa4bd" stroke-width="2.5"/><circle cx="712" cy="204" r="4.5"/>
+<text x="590" y="318" text-anchor="middle" font-weight="bold">Blue whale</text><text x="590" y="342" text-anchor="middle">70 metric tons</text><text x="590" y="372" text-anchor="middle" fill="#c8452f">about 15 beats a minute</text>
+<text x="400" y="402" text-anchor="middle" font-size="15" fill="#57606a">Not to scale: next to this whale, the shrew would be one small dot</text>
+</svg>
