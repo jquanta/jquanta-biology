@@ -16,6 +16,10 @@ Not released yet.
 - New in level 2: Leaves or solar panels. Which part of the sunlight does a field of corn keep?
 - New in level 3: From shrew to blue whale. Fit a line through seven animals, and find out if they all get the same number of heartbeats.
 
+### The website
+
+- [For teachers](https://jquanta.dev/biology/docs/for_teachers.html) shows which topics the exercises cover, and which ones are not there yet. What is the same for every subject moved to [For teachers and parents](https://jquanta.dev/docs/for_teachers.html).
+
 ### Uses
 
 - You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
