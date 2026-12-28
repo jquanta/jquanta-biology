@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="A drop of canal water is 5 millimeters wide. Magnified 250 times, you see bacteria and a slipper animal in it.">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">What lives in a drop of canal water?</text>
+<path d="M120 128Q164 196 164 226A44 44 0 0 1 76 226Q76 196 120 128Z" fill="#a9d3f2" stroke="#1f5fa8" stroke-width="3"/>
+<path d="M96 228a24 24 0 0 0 20 24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<text x="120" y="308" text-anchor="middle" font-weight="bold">One drop</text><text x="120" y="332" text-anchor="middle">5 mm wide</text>
+<g stroke="#7a5a1a" stroke-width="3" stroke-linejoin="round"><rect x="262" y="120" width="76" height="150" rx="10" fill="#d9b15a"/><circle cx="300" cy="166" r="15" fill="#e9f5ff"/><path d="M296 270h8v44h-8z" fill="#b98d35"/><path d="M280 314h40v12h-40z" fill="#b98d35"/><path d="M300 238V198" stroke-width="5" stroke-linecap="round"/></g>
+<text x="300" y="364" text-anchor="middle" font-weight="bold">His microscope</text><text x="300" y="388" text-anchor="middle">250 times as large</text>
+<path d="M182 214H240M360 214H414" stroke="#c8452f" stroke-width="6" stroke-linecap="round"/><path d="M232 202l14 12l-14 12M406 202l14 12l-14 12" fill="none" stroke="#c8452f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="596" cy="222" r="150" fill="#e3f1fb" stroke="#24292f" stroke-width="5"/>
+<g transform="translate(596 214) rotate(-18)"><path d="M-104 4Q-96 -34 -40 -36Q20 -26 66 -34Q108 -28 108 2Q104 34 60 36Q0 34 -48 38Q-98 34 -104 4Z" fill="#c9e2a8" stroke="#4d7a2a" stroke-width="3" stroke-dasharray="5 3"/><ellipse cx="0" cy="0" rx="24" ry="15" fill="#8fb070" stroke="#4d7a2a" stroke-width="2"/><circle cx="-62" cy="2" r="10" fill="#fff" stroke="#4d7a2a" stroke-width="2"/><circle cx="66" cy="0" r="10" fill="#fff" stroke="#4d7a2a" stroke-width="2"/></g>
+<g stroke="#c8452f" stroke-width="4" stroke-linecap="round"><path d="M520 130l6 3M560 112l5 -4M640 110l6 2M716 214l3 6M500 290l6 -3M548 322l5 4M610 330l6 -2M668 300l4 5M706 240l5 -3M476 210l2 6M590 142l6 1M640 296l5 -4"/></g>
+<text x="596" y="402" text-anchor="middle">Bacteria (red) and a slipper animal</text>
+</svg>

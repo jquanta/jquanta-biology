@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>What lives in a drop of canal water?</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+em, em em em, em em em em em {
+font-style: italic;
+}
+em em, em em em em {
+font-style: normal;
+}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+@media print {
+html {
+color-scheme: light only;
+}
+html, body, pre, code {
+background-color: transparent;
+}
+body, a, a:visited, blockquote {
+color: black;
+}
+pre, code {
+padding: 0;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+} </style>
+  <style type="text/css">
+:root { color-scheme: light dark; --bg: light-dark(#fbfaf7, #1b1d21); --text: light-dark(#24292f, #e4e6ea); --soft: light-dark(#57606a, #a5adb8); --line: light-dark(#d9d6cf, #3b4048); --box: light-dark(#ffffff, #24272c); --accent: light-dark(#b8431f, #ff9a6b); --code: light-dark(#f3f1ea, #2b2f36); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { font-size: 18px; background: var(--bg); color: var(--text); }
+body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; font-family: system-ui, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; overflow-wrap: break-word; }
+header { display: none; }
+.home { display: inline-block; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--box); font-weight: 600; text-decoration: none; }
+.home:hover { border-color: var(--accent); }
+nav:first-of-type { margin-bottom: 1.75rem; }
+nav:last-of-type { margin-top: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 1rem; }
+h2 { font-size: 1.45rem; line-height: 1.25; margin: 2.75rem 0 .75rem; }
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem 0; border-radius: 10px; }
+table { border-collapse: collapse; margin: 1.25rem 0; width: 100%; display: table; }
+th, td { text-align: left; padding: .5rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 600; }
+code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; font-size: .88em; }
+:not(pre) > code { background: var(--code); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code); padding: 1rem; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { font-size: .95em; }
+li { margin: .3rem 0; }
+details { background: var(--box); border: 1px solid var(--line); border-radius: 8px; margin: 1rem 0; padding: 0 1rem; }
+details[open] { padding-bottom: .5rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 600; color: var(--accent); }
+summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+code span.fu, code span.va, code span.ot, code span.op, code span.cn, code span.pp, code span.ex { color: var(--text); }
+code span.kw, code span.cf { color: light-dark(#a3327c, #f08cc8); font-weight: 600; }
+code span.dt, code span.bu, code span.im { color: light-dark(#1f5fa8, #82b7f5); }
+code span.st, code span.ch { color: light-dark(#2f7a36, #8fd396); }
+code span.dv, code span.fl { color: light-dark(#a85a00, #f0b36b); }
+code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
+@media (max-width: 34rem) { h1 { font-size: 1.9rem; } th, td { padding: .45rem .4rem; } table { display: block; overflow-x: auto; } }
+</style>
+  <script>
+    // Light or dark, if you have chosen one on the homepage
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
+<h1 id="what-lives-in-a-drop-of-canal-water">What lives in a drop of
+canal water?</h1>
+<p><strong>Antonie van Leeuwenhoek lived in Delft, a city full of
+canals. He put a drop of water under his microscope, and saw that it was
+alive. How many bacteria are in one drop? And how large does the drop
+look under a microscope?</strong></p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDIwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBIGRyb3Agb2YgY2FuYWwgd2F0ZXIgaXMgNSBtaWxsaW1ldGVycyB3aWRlLiBNYWduaWZpZWQgMjUwIHRpbWVzLCB5b3Ugc2VlIGJhY3RlcmlhIGFuZCBhIHNsaXBwZXIgYW5pbWFsIGluIGl0LiI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDIwIiByeD0iMTIiIGZpbGw9IiNmNGY3ZmIiLz4KPHRleHQgeD0iNDAwIiB5PSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9ImJvbGQiPldoYXQgbGl2ZXMgaW4gYSBkcm9wIG9mIGNhbmFsIHdhdGVyPzwvdGV4dD4KPHBhdGggZD0iTTEyMCAxMjhRMTY0IDE5NiAxNjQgMjI2QTQ0IDQ0IDAgMCAxIDc2IDIyNlE3NiAxOTYgMTIwIDEyOFoiIGZpbGw9IiNhOWQzZjIiIHN0cm9rZT0iIzFmNWZhOCIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik05NiAyMjhhMjQgMjQgMCAwIDAgMjAgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHRleHQgeD0iMTIwIiB5PSIzMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIj5PbmUgZHJvcDwvdGV4dD48dGV4dCB4PSIxMjAiIHk9IjMzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NSBtbSB3aWRlPC90ZXh0Pgo8ZyBzdHJva2U9IiM3YTVhMWEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMjYyIiB5PSIxMjAiIHdpZHRoPSI3NiIgaGVpZ2h0PSIxNTAiIHJ4PSIxMCIgZmlsbD0iI2Q5YjE1YSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE2NiIgcj0iMTUiIGZpbGw9IiNlOWY1ZmYiLz48cGF0aCBkPSJNMjk2IDI3MGg4djQ0aC04eiIgZmlsbD0iI2I5OGQzNSIvPjxwYXRoIGQ9Ik0yODAgMzE0aDQwdjEyaC00MHoiIGZpbGw9IiNiOThkMzUiLz48cGF0aCBkPSJNMzAwIDIzOFYxOTgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPgo8dGV4dCB4PSIzMDAiIHk9IjM2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPkhpcyBtaWNyb3Njb3BlPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iMzg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNTAgdGltZXMgYXMgbGFyZ2U8L3RleHQ+CjxwYXRoIGQ9Ik0xODIgMjE0SDI0ME0zNjAgMjE0SDQxNCIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMzIgMjAybDE0IDEybC0xNCAxMk00MDYgMjAybDE0IDEybC0xNCAxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzg0NTJmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSI1OTYiIGN5PSIyMjIiIHI9IjE1MCIgZmlsbD0iI2UzZjFmYiIgc3Ryb2tlPSIjMjQyOTJmIiBzdHJva2Utd2lkdGg9IjUiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTk2IDIxNCkgcm90YXRlKC0xOCkiPjxwYXRoIGQ9Ik0tMTA0IDRRLTk2IC0zNCAtNDAgLTM2UTIwIC0yNiA2NiAtMzRRMTA4IC0yOCAxMDggMlExMDQgMzQgNjAgMzZRMCAzNCAtNDggMzhRLTk4IDM0IC0xMDQgNFoiIGZpbGw9IiNjOWUyYTgiIHN0cm9rZT0iIzRkN2EyYSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSI1IDMiLz48ZWxsaXBzZSBjeD0iMCIgY3k9IjAiIHJ4PSIyNCIgcnk9IjE1IiBmaWxsPSIjOGZiMDcwIiBzdHJva2U9IiM0ZDdhMmEiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9Ii02MiIgY3k9IjIiIHI9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM0ZDdhMmEiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjY2IiBjeT0iMCIgcj0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzRkN2EyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPgo8ZyBzdHJva2U9IiNjODQ1MmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNTIwIDEzMGw2IDNNNTYwIDExMmw1IC00TTY0MCAxMTBsNiAyTTcxNiAyMTRsMyA2TTUwMCAyOTBsNiAtM001NDggMzIybDUgNE02MTAgMzMwbDYgLTJNNjY4IDMwMGw0IDVNNzA2IDI0MGw1IC0zTTQ3NiAyMTBsMiA2TTU5MCAxNDJsNiAxTTY0MCAyOTZsNSAtNCIvPjwvZz4KPHRleHQgeD0iNTk2IiB5PSI0MDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhY3RlcmlhIChyZWQpIGFuZCBhIHNsaXBwZXIgYW5pbWFsPC90ZXh0Pgo8L3N2Zz4K" alt="A drop of water of 5 millimeters looks more than a meter wide when it is magnified 250 times" /></p>
+<ul>
+<li><strong>Level:</strong> 1, from about 13 years old</li>
+<li><strong>Biology:</strong> bacteria, single-celled animals and the
+first microscopes</li>
+<li><strong>Java:</strong> methods with quantities, very large and very
+small numbers, and tests that check them</li>
+<li><strong>You get:</strong> a program with all the numbers in it, and
+the first lines of <code>main</code>. You write the methods, and the
+rest of <code>main</code>.</li>
+</ul>
+<p>Do <a href="blood_cells.html">How many blood cells do you make every
+second?</a> first, if you have never used DJUnits.</p>
+<p>Guess first, and write it down: how many bacteria are in one drop of
+water from a canal? 5? 500? 50,000?</p>
+<h2 id="the-biology-little-animals">The biology: little animals</h2>
+<p>In the summer of 1674, Van Leeuwenhoek took some water from a lake,
+the Berkelse Meer, about two hours from Delft. In it, he saw very many
+little animals that moved fast in all directions. Nobody had ever seen
+them before.</p>
+<p>His microscope was tiny: one small glass lens between two metal
+plates. The best one that we still have makes everything 275 times as
+large. We use 250.</p>
+<p>Water from a canal or a lake is full of life. Here are two
+examples:</p>
+<ul>
+<li><strong>Bacteria</strong> are very small. We use one that is 2
+micrometers long and 1 micrometer wide. A <em>micrometer</em> (µm) is a
+thousandth of a millimeter. There are about a million of them in every
+milliliter of water from a lake.</li>
+<li><strong>Slipper animals</strong> (<em>Paramecium</em>) are single
+cells too, but giants next to bacteria. They have the shape of the sole
+of a shoe, and they eat bacteria. We use one of 0.2 mm long and 0.05 mm
+wide.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>In the program</th>
+<th>How much</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one drop</td>
+<td><code>DROP</code></td>
+<td>50 mm³, which is 0.05 milliliters</td>
+</tr>
+<tr>
+<td>the bacteria in water</td>
+<td><code>BACTERIA_IN_WATER</code></td>
+<td>a million in every milliliter</td>
+</tr>
+<tr>
+<td>a bacterium</td>
+<td><code>BACTERIUM_LONG</code>, <code>BACTERIUM_WIDE</code></td>
+<td>2 µm and 1 µm</td>
+</tr>
+<tr>
+<td>a slipper animal</td>
+<td><code>SLIPPER_LONG</code>, <code>SLIPPER_WIDE</code></td>
+<td>0.2 mm and 0.05 mm</td>
+</tr>
+<tr>
+<td>the microscope</td>
+<td><code>MICROSCOPE</code></td>
+<td>250 times as large</td>
+</tr>
+<tr>
+<td>the smallest thing that you can see without it</td>
+<td><code>SMALLEST_YOU_SEE</code></td>
+<td>0.07 mm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="numbers-that-know-what-they-are">Numbers that know what they
+are</h2>
+<table>
+<thead>
+<tr>
+<th>In Java</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>density.multiply(volume)</code></td>
+<td>a <code>Dimensionless</code>: how many there are in this volume.
+<code>.si</code> gives you the <code>double</code></td>
+</tr>
+<tr>
+<td><code>length.multiply(length)</code></td>
+<td>an <code>Area</code></td>
+</tr>
+<tr>
+<td><code>length.multiply(area)</code></td>
+<td>a <code>Volume</code></td>
+</tr>
+<tr>
+<td><code>volume.divide(volume)</code></td>
+<td>a <code>Dimensionless</code>: how many times it fits</td>
+</tr>
+<tr>
+<td><code>length.scaleBy(3)</code></td>
+<td>a <code>Length</code> that is 3 times as long</td>
+</tr>
+<tr>
+<td><code>length.format(Length.Unit.mm)</code></td>
+<td>a text with the length in millimeters. A micrometer is
+<code>Length.Unit.mum</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>BACTERIA_IN_WATER</code> is a
+<code>VolumetricObjectDensity</code>: things in a volume.</p>
+<h2 id="step-1-count-the-bacteria">Step 1: count the bacteria</h2>
+<p>Open
+<code>src/main/java/jquanta/biology/exercises/level1/CanalWater.java</code>,
+and run <code>main</code>. It says that there are 0.0 bacteria, because
+<code>numberIn</code> is not finished.</p>
+<p>Finish <code>numberIn</code>: how many there are in this much
+water.</p>
+<p>Is it right? Open <code>CanalWaterTest</code>, remove the line with
+<code>@Disabled</code> above the test of step 1, and run it.</p>
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> density<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>water<span class="op">).</span><span class="fu">si</span><span class="op">;</span></span></code></pre></div>
+<p><strong>50,000 bacteria</strong>, in a single drop. That is as many
+as the people in a small city.</p>
+</details>
+
+<h2 id="step-2-is-the-drop-full">Step 2: is the drop full?</h2>
+<p>50,000 sounds like a crowd. How many bacteria <em>could</em> fit in
+the drop?</p>
+<ol type="1">
+<li>Finish <code>boxAround</code>. Put the bacterium in a little box: as
+long as the bacterium, as wide as the bacterium, and just as high as it
+is wide. What is the volume of the box?</li>
+<li>Finish <code>howManyFit</code>: how many of these boxes fit in a
+volume.</li>
+<li>In <code>main</code>, print how many bacteria fit in the drop, and
+how many slipper animals.</li>
+<li>Which part of the drop do the 50,000 real bacteria take?</li>
+</ol>
+<details>
+<summary>Hint: the volume of a box</summary>
+
+<p>Length × width × height, and here the height is the width again. In
+Java, a <code>Length</code> times a <code>Length</code> is an
+<code>Area</code>. And a <code>Length</code> times an <code>Area</code>
+is a <code>Volume</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb2"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> length<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>width<span class="op">.</span><span class="fu">multiply</span><span class="op">(</span>width<span class="op">));</span></span></code></pre></div>
+<div class="sourceCode" id="cb3"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> whole<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>box<span class="op">).</span><span class="fu">si</span><span class="op">;</span></span></code></pre></div>
+<ul>
+<li><strong>Bacteria that fit:</strong> 25 billion.</li>
+<li><strong>Slipper animals that fit:</strong> 100,000.</li>
+<li><strong>The real bacteria:</strong> 50,000 of the 25 billion places
+are taken. That is only 1 in 500,000.</li>
+</ul>
+<p>So the drop is almost empty! For a bacterium, the drop is a sea with
+somebody else far away.</p>
+<p>And 250,000 bacteria fit in the box of one slipper animal. It is a
+giant.</p>
+</details>
+
+<h2 id="step-3-250-times-as-large">Step 3: 250 times as large</h2>
+<p>Now put the drop under the microscope. Finish <code>magnified</code>,
+and use it for:</p>
+<ol type="1">
+<li>the width of the whole drop. The method <code>widthOfDrop</code> is
+already finished.</li>
+<li>the length of a bacterium.</li>
+<li>the length of a slipper animal.</li>
+</ol>
+<p>You can see things of 0.07 mm without a microscope. What is the
+smallest thing that you can see <em>with</em> it?</p>
+<details>
+<summary>Hint: the smallest thing</summary>
+
+<p>It looks 250 times as large as it is. So it is 250 times as small as
+it looks: <code>scaleBy(1 / MICROSCOPE)</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb4"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> real<span class="op">.</span><span class="fu">scaleBy</span><span class="op">(</span>times<span class="op">);</span></span></code></pre></div>
+<ul>
+<li><strong>The drop</strong> is 4.6 mm wide, and looks <strong>1.14
+meters</strong> wide. You only see a small part of it at once.</li>
+<li><strong>A bacterium</strong> looks half a millimeter long. That is a
+tiny speck.</li>
+<li><strong>A slipper animal</strong> looks 5 cm long. Now you can see
+what it does.</li>
+<li><strong>The smallest thing</strong> is 0.28 µm. So a bacterium of 2
+µm is large enough to see.</li>
+</ul>
+<p>Without a microscope, a slipper animal of 0.2 mm is just a little
+dot. No wonder that nobody had seen the bacteria.</p>
+</details>
+
+<h2 id="step-4-his-own-calculation">Step 4: his own calculation</h2>
+<p>Van Leeuwenhoek wanted to know <em>how small</em> his animals were.
+He had no ruler for that, so he compared them with a grain of sand. In
+1680, he wrote about three kinds:</p>
+<ul>
+<li><strong>the large ones:</strong> a grain of sand is 12 times as
+wide.</li>
+<li><strong>the middle ones:</strong> a large one is 4 times as wide as
+a middle one.</li>
+<li><strong>the small ones:</strong> a middle one is 10 times as wide as
+a small one.</li>
+</ul>
+<p>How many small ones are as big as one grain of sand? Guess first.
+Then finish <code>fitInside</code>, and multiply the three answers.</p>
+<details>
+<summary>Hint: 12 times as wide is not 12 times as big</summary>
+
+<p>Think of a cube of sugar. If a cube is 2 times as wide, it&#39;s also 2
+times as long and 2 times as high. So 2 × 2 × 2 = 8 small cubes fit in
+it. It works the same for balls and for grains of sand.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<div class="sourceCode" id="cb5"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> timesAsWide <span class="op">*</span> timesAsWide <span class="op">*</span> timesAsWide<span class="op">;</span></span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>In one grain of sand</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large ones</td>
+<td>1,728</td>
+</tr>
+<tr>
+<td>Middle ones</td>
+<td>110,592</td>
+</tr>
+<tr>
+<td>Small ones</td>
+<td><strong>110,592,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>These are the numbers that Van Leeuwenhoek found too. He wrote: more
+than 110 million. He did it without a computer, and he had never been to
+a university.</p>
+<p>You can also do it at once: the grain of sand is 12 × 4 × 10 = 480
+times as wide as a small one.</p>
+</details>
+
+<h2 id="step-5-did-anybody-believe-him">Step 5: did anybody believe
+him?</h2>
+<p>In 1677, he wrote to London that there were 1,000,000 living
+creatures in one drop of water. How many times as many is that as in
+your drop?</p>
+<details>
+<summary>The answer</summary>
+
+<p>20 times as many: 1,000,000 against 50,000.</p>
+<p>That doesn&#39;t mean that he was wrong. We don&#39;t know how large his drop
+was, and which water it came from. Water that stands for a few days with
+something rotting in it has far more bacteria than a canal. Try it with
+<code>numberIn</code>: with 20 million in each milliliter, you get his
+number.</p>
+</details>
+
+<p>He had really calculated 2,730,000. He wrote a lower number on
+purpose. Why do you think he did that?</p>
+<details>
+<summary>A reason</summary>
+
+<p>Nobody had ever seen these animals, so a million was already hard to
+believe. If you want people to believe you, it&#39;s better to say too
+little than too much.</p>
+</details>
+
+<h2 id="how-sure-is-this">How sure is this?</h2>
+<ul>
+<li><strong>Measured:</strong> about a million bacteria in every
+milliliter. That is an average for all lakes and rivers. In a dirty
+canal it can be much more, and in clean water less.</li>
+<li><strong>Our choice:</strong> a drop of 50 mm³, the bacterium, and
+the slipper animal (they are 0.06 to 0.3 mm long). Many bacteria in
+lakes are smaller than ours.</li>
+<li><strong>Left out:</strong> cells are not boxes. Balls and sausages
+leave holes between them, so fewer than 25 billion would really fit. And
+water also holds algae, viruses and other small life.</li>
+</ul>
+<p>A sharp image needs more than magnification. A bad lens makes
+everything large <em>and</em> blurry. That is why his lenses were so
+special.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<ul>
+<li><strong>How long until it&#39;s full?</strong> Suppose that the 50,000
+bacteria double every 20 minutes, as in <a href="a_billion_bacteria.html">A billion bacteria</a>. When is the drop
+full? And why does that never happen?</li>
+<li><strong>All of the canal.</strong> Take 100 meters of a canal, 10
+meters wide and 1.5 meters deep. How many bacteria live in it? Are there
+more of them than people on Earth?</li>
+<li><strong>How wide is his smallest animal?</strong> Suppose that his
+grain of sand was 0.5 mm wide. How wide were the small ones, in
+micrometers? Were they bacteria?</li>
+</ul>
+<p>Never drink water from a canal, and wash your hands after you touch
+it.</p>
+<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<ul>
+<li><strong>The lake in 1674:</strong> <a href="https://lensonleeuwenhoek.net/node/7155">Perhaps will to many seem
+incredible</a> on Lens on Leeuwenhoek.</li>
+<li><strong>The grain of sand, the million and the 2,730,000:</strong>
+<a href="https://lensonleeuwenhoek.net/node/6443">Counting the little
+animals</a> on Lens on Leeuwenhoek, about his letters of 1677 and
+1680.</li>
+<li><strong>His microscopes:</strong> <a href="https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek">Antonie van
+Leeuwenhoek</a> on Wikipedia.</li>
+<li><strong>A million bacteria in a milliliter:</strong> <a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108497">BioNumbers</a>,
+from a study by William Whitman and others (1998).</li>
+<li><strong>The slipper animal:</strong> <a href="https://en.wikipedia.org/wiki/Paramecium">Paramecium</a> on
+Wikipedia.</li>
+<li><strong>One drop:</strong> <a href="https://en.wikipedia.org/wiki/Drop_(unit)">Drop (unit)</a> on
+Wikipedia.</li>
+<li><strong>The smallest thing that you can see:</strong> <a href="https://en.wikipedia.org/wiki/Naked_eye">Naked eye</a> on
+Wikipedia.</li>
+</ul>
+<p><strong>Next:</strong> <a href="the_giraffe.html">How does a giraffe
+get blood to its head?</a></p>
+<nav><a class="home" href="../index.html">← JQuanta Biology</a></nav>
+</body>
+</html>

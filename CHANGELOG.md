@@ -10,6 +10,11 @@ Not released yet.
 
 - New in level 1: Your brain. How many watts does your brain use, and how much of your energy goes to it while you grow up?
 - New in level 2: The wolves. How many wolves can the Veluwe feed? The first exercise that uses `ArealObjectDensity`, for animals per square kilometer.
+- New in level 1: A lifetime of breaths. How much air do you breathe in your life, and how many trees do you need for the oxygen? With tests that you switch on yourself.
+- New in level 1: A drop of canal water. How many bacteria live in one drop, and how wide does it look at 250 times? You also redo a calculation that Antonie van Leeuwenhoek made in 1680. With tests that you switch on yourself.
+- New in level 2: Caffeine at night. How much of your coffee is still in your body when you go to bed?
+- New in level 2: Leaves or solar panels. Which part of the sunlight does a field of corn keep?
+- New in level 3: From shrew to blue whale. Fit a line through seven animals, and find out if they all get the same number of heartbeats.
 
 ### Uses
 
