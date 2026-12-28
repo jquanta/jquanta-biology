@@ -11,6 +11,10 @@ Not released yet.
 - New in level 1: Your brain. How many watts does your brain use, and how much of your energy goes to it while you grow up?
 - New in level 2: The wolves. How many wolves can the Veluwe feed? The first exercise that uses `ArealObjectDensity`, for animals per square kilometer.
 
+### The website
+
+- [For teachers](https://jquanta.dev/biology/docs/for_teachers.html) shows which topics the exercises cover, and which ones are not there yet. What is the same for every subject moved to [For teachers and parents](https://jquanta.dev/docs/for_teachers.html).
+
 ### Uses
 
 - You no longer need to install Maven. `./mvnw test`, or `.\mvnw test` on Windows, gets it for you and checks that everything works.
