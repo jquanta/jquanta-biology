@@ -2,14 +2,30 @@
 
 **Eleven exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, why Java checks the units, and what your school computers need.
+**Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
-**On this page:** [Where to start](#where-to-start) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+**On this page:** [Where to start](#where-to-start) · [What it covers](#what-it-covers) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
 
 ## Where to start
 
 - **They are new to Java:** begin with [Blood cells](blood_cells.md). It is the only one with a program that is almost finished, and with tests that students switch on themselves.
 - **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids, and Your brain with the numbers and empty methods. The others start with an empty file.
+
+## What it covers
+
+The topics in this table are close to those of the [IB Diploma](https://www.ibo.org/globalassets/new-structure/recognition/pdfs/dp_sciences_biology_subject-brief_jan_2022_e.pdf), because schools in many countries use it. Your own curriculum may put them in another order. An exercise shows one part of a topic, and doesn't replace a chapter. There is no library for biology: students write every calculation themselves, with the units of DJUnits.
+
+| Topic | Exercises |
+|---|---|
+| Cells, and how substances get in and out | [Why do you have a heart?](why_do_you_have_a_heart.md) |
+| Blood, the heart and blood pressure | [Blood cells](blood_cells.md), [Why do you have a heart?](why_do_you_have_a_heart.md), [The giraffe](the_giraffe.md) |
+| Nerves and the brain | [The stubbed toe](the_stubbed_toe.md), [Your brain](the_brain.md) |
+| Energy and body heat | [Your brain](the_brain.md), [The hummingbird](the_hummingbird.md) |
+| Bacteria, viruses and vaccination | [A billion bacteria](a_billion_bacteria.md), [Measles at school](measles_at_school.md) |
+| DNA, proteins and mutations | [Read the DNA](read_the_dna.md) |
+| Inheritance and natural selection | [The peppered moth](the_peppered_moth.md) |
+| Populations and ecosystems | [A billion bacteria](a_billion_bacteria.md), [The wolves](wolves_of_the_veluwe.md) |
+| **Not yet** | Photosynthesis, cell division, reproduction, hormones, digestion, the family tree of species, climate and biodiversity |
 
 ## Choose an exercise
 
@@ -87,4 +103,6 @@
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`: [see the solutions](https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, and [their tests](https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises). You can also [download everything with the solutions](https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip), to run them yourself.
+The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises), or [download everything](https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip) to run them yourself.
+
+**Tests for students:** Blood cells comes with tests that students switch on themselves.
