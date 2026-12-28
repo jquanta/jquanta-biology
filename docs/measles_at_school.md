@@ -153,7 +153,66 @@ More than 67%. The easier a virus spreads, the more people must be immune.
 
 </details>
 
-## Step 5: does the vaccine work?
+## Step 5: why 95%, and why less for the flu?
+
+Make a method that gives you the limit for every virus: `limit(double infects)`. Try it for these four:
+
+| Virus | One person infects |
+|---|---|
+| Flu, in an ordinary winter | 1.28 |
+| Flu of 1918 | 1.80 |
+| COVID-19, at the start of 2020 | 2.4 |
+| Measles | 15 |
+
+<details>
+<summary>The answer</summary>
+
+**limit = 1 − 1 ÷ infects**
+
+| Virus | Must be immune |
+|---|---|
+| Flu, in an ordinary winter | 22% |
+| Flu of 1918 | 44% |
+| COVID-19, at the start of 2020 | 58% |
+| Measles | 93% |
+
+For the flu in winter, that is 22% *extra*. Many people are already partly immune, because they had the flu before. That is one reason why the 1.28 is so low.
+
+</details>
+
+But *immune* is not the same as *vaccinated*. No vaccine protects everybody. One dose of the measles vaccine protects 93 of 100 people, and two doses protect 97 of 100.
+
+How many percent of all people must be vaccinated against measles, with two doses? Is one dose enough, if everybody gets it? And what if one person infects 12 others, or 18, instead of 15?
+
+<details>
+<summary>The answer</summary>
+
+Divide the limit by the part that is protected:
+
+| One person infects | Must have two doses |
+|---|---|
+| 12 | 94.5% |
+| 15 | 96.2% |
+| 18 | 97.4% |
+
+So that is why doctors say **at least 95%**. It is not a round number that somebody liked.
+
+With one dose and 15 contacts, you need 100.4% of all people. That is impossible! Measles spreads so easily that one dose is not enough, even if everybody gets it.
+
+</details>
+
+In 2025, 84% of all children in the world had one dose, and 77% of all children had also had the second one. How many others does one sick child infect, if all the others are children like that?
+
+<details>
+<summary>The answer</summary>
+
+77% × 0.97 + 7% × 0.93 = **81%** of the children are immune. Of the 15 others, 19% are not, so that is **2.8** children. That is more than 1, so measles can keep spreading.
+
+This is an average of the whole world. In some countries, almost everybody is vaccinated, and in others, far fewer are. An outbreak needs only one place where too few people are immune.
+
+</details>
+
+## Step 6: does the vaccine work?
 
 Of the 8 sick students, 6 had been vaccinated twice, and only 2 had never been vaccinated. Somebody says: "You see? Vaccinated students get measles more often!" What is wrong with that?
 
@@ -188,6 +247,9 @@ Always ask: how many of *how many*?
 - **The school:** [A limited measles outbreak in a highly vaccinated US boarding school](https://pubmed.ncbi.nlm.nih.gov/16322148/) (2005).
 - **The number of contacts:** [The basic reproduction number of measles](https://pubmed.ncbi.nlm.nih.gov/28757186/) (2017).
 - **The disease:** [Measles](https://www.who.int/news-room/fact-sheets/detail/measles), World Health Organization.
+- **The flu:** [Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza](https://pmc.ncbi.nlm.nih.gov/articles/PMC4169819/) (2014). **COVID-19:** [Report 9](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/disease-areas/covid-19/report-9-impact-of-npis-on-covid-19), Imperial College London (2020).
+- **93 and 97 of 100:** [Measles vaccination](https://www.cdc.gov/measles/vaccines/), CDC.
+- **The children in 2025:** [Measles](https://www.who.int/news-room/fact-sheets/detail/measles), World Health Organization.
 - **The 95%:** [Measles](https://en.wikipedia.org/wiki/Measles) on Wikipedia.
 
 **Next:** [What does your DNA say?](read_the_dna.md)

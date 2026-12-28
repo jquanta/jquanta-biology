@@ -365,7 +365,125 @@ others?</p>
 immune.</p>
 </details>
 
-<h2 id="step-5-does-the-vaccine-work">Step 5: does the vaccine
+<h2 id="step-5-why-95-and-why-less-for-the-flu">Step 5: why 95%, and why
+less for the flu?</h2>
+<p>Make a method that gives you the limit for every virus:
+<code>limit(double infects)</code>. Try it for these four:</p>
+<table>
+<thead>
+<tr>
+<th>Virus</th>
+<th>One person infects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flu, in an ordinary winter</td>
+<td>1.28</td>
+</tr>
+<tr>
+<td>Flu of 1918</td>
+<td>1.80</td>
+</tr>
+<tr>
+<td>COVID-19, at the start of 2020</td>
+<td>2.4</td>
+</tr>
+<tr>
+<td>Measles</td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>The answer</summary>
+
+<p><strong>limit = 1 − 1 ÷ infects</strong></p>
+<table>
+<thead>
+<tr>
+<th>Virus</th>
+<th>Must be immune</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flu, in an ordinary winter</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>Flu of 1918</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>COVID-19, at the start of 2020</td>
+<td>58%</td>
+</tr>
+<tr>
+<td>Measles</td>
+<td>93%</td>
+</tr>
+</tbody>
+</table>
+<p>For the flu in winter, that is 22% <em>extra</em>. Many people are
+already partly immune, because they had the flu before. That is one
+reason why the 1.28 is so low.</p>
+</details>
+
+<p>But <em>immune</em> is not the same as <em>vaccinated</em>. No
+vaccine protects everybody. One dose of the measles vaccine protects 93
+of 100 people, and two doses protect 97 of 100.</p>
+<p>How many percent of all people must be vaccinated against measles,
+with two doses? Is one dose enough, if everybody gets it? And what if
+one person infects 12 others, or 18, instead of 15?</p>
+<details>
+<summary>The answer</summary>
+
+<p>Divide the limit by the part that is protected:</p>
+<table>
+<thead>
+<tr>
+<th>One person infects</th>
+<th>Must have two doses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>94.5%</td>
+</tr>
+<tr>
+<td>15</td>
+<td>96.2%</td>
+</tr>
+<tr>
+<td>18</td>
+<td>97.4%</td>
+</tr>
+</tbody>
+</table>
+<p>So that is why doctors say <strong>at least 95%</strong>. It is not a
+round number that somebody liked.</p>
+<p>With one dose and 15 contacts, you need 100.4% of all people. That is
+impossible! Measles spreads so easily that one dose is not enough, even
+if everybody gets it.</p>
+</details>
+
+<p>In 2025, 84% of all children in the world had one dose, and 77% of
+all children had also had the second one. How many others does one sick
+child infect, if all the others are children like that?</p>
+<details>
+<summary>The answer</summary>
+
+<p>77% × 0.97 + 7% × 0.93 = <strong>81%</strong> of the children are
+immune. Of the 15 others, 19% are not, so that is <strong>2.8</strong>
+children. That is more than 1, so measles can keep spreading.</p>
+<p>This is an average of the whole world. In some countries, almost
+everybody is vaccinated, and in others, far fewer are. An outbreak needs
+only one place where too few people are immune.</p>
+</details>
+
+<h2 id="step-6-does-the-vaccine-work">Step 6: does the vaccine
 work?</h2>
 <p>Of the 8 sick students, 6 had been vaccinated twice, and only 2 had
 never been vaccinated. Somebody says: &quot;You see? Vaccinated students get
@@ -414,6 +532,14 @@ outbreak in a highly vaccinated US boarding school</a> (2005).</li>
 <li><strong>The number of contacts:</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/28757186/">The basic reproduction
 number of measles</a> (2017).</li>
 <li><strong>The disease:</strong> <a href="https://www.who.int/news-room/fact-sheets/detail/measles">Measles</a>,
+World Health Organization.</li>
+<li><strong>The flu:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4169819/">Estimates of
+the reproduction number for seasonal, pandemic, and zoonotic
+influenza</a> (2014). <strong>COVID-19:</strong> <a href="https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/disease-areas/covid-19/report-9-impact-of-npis-on-covid-19">Report
+9</a>, Imperial College London (2020).</li>
+<li><strong>93 and 97 of 100:</strong> <a href="https://www.cdc.gov/measles/vaccines/">Measles vaccination</a>,
+CDC.</li>
+<li><strong>The children in 2025:</strong> <a href="https://www.who.int/news-room/fact-sheets/detail/measles">Measles</a>,
 World Health Organization.</li>
 <li><strong>The 95%:</strong> <a href="https://en.wikipedia.org/wiki/Measles">Measles</a> on
 Wikipedia.</li>
