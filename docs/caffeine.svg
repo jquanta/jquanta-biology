@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="You drink a coffee at 16:00 and go to bed at 23:00. How much caffeine is left?">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">Is your coffee still awake at bedtime?</text>
+<path d="M64 170H196V250Q196 296 152 296H108Q64 296 64 250Z" fill="#fff" stroke="#57606a" stroke-width="4"/><path d="M196 192h18q26 0 26 28t-26 28h-18" fill="none" stroke="#57606a" stroke-width="8"/>
+<ellipse cx="130" cy="172" rx="66" ry="13" fill="#6b3d14" stroke="#57606a" stroke-width="4"/><path d="M50 312H212" stroke="#57606a" stroke-width="7" stroke-linecap="round"/>
+<path d="M106 146q-10 -16 0 -30t0 -30M140 146q-10 -16 0 -30t0 -30" fill="none" stroke="#a5adb8" stroke-width="5" stroke-linecap="round"/>
+<text x="130" y="352" text-anchor="middle" font-size="22" font-weight="bold">16:00</text><text x="130" y="380" text-anchor="middle">85 mg of caffeine</text>
+<path d="M290 116V300H520" fill="none" stroke="#57606a" stroke-width="3"/>
+<path d="M292 130C330 200 390 250 516 268" fill="none" stroke="#c8452f" stroke-width="6" stroke-linecap="round"/>
+<text x="404" y="330" text-anchor="middle">7 hours</text><text x="440" y="190" text-anchor="middle" font-weight="bold" fill="#c8452f">half, and half again</text>
+<rect x="556" y="90" width="204" height="222" rx="10" fill="#24344f"/><path d="M718 112a24 24 0 1 0 18 38a20 20 0 0 1 -18 -38Z" fill="#ffe08a"/>
+<g fill="#fff"><circle cx="590" cy="120" r="2.5"/><circle cx="640" cy="106" r="2"/><circle cx="672" cy="140" r="2.5"/><circle cx="612" cy="156" r="2"/></g>
+<path d="M572 196V304M744 246V304" stroke="#b98d35" stroke-width="9" stroke-linecap="round"/><rect x="572" y="256" width="172" height="28" fill="#e6eaef"/><rect x="580" y="234" width="50" height="24" rx="10" fill="#fff"/><circle cx="622" cy="230" r="19" fill="#f3c9a0" stroke="#8a5a2b" stroke-width="2.5"/><path d="M640 258Q650 224 700 228Q744 230 744 262V276H636Z" fill="#5b8fd0"/>
+<g stroke="#222" stroke-width="2"><circle cx="616" cy="226" r="4.5" fill="#fff"/><circle cx="629" cy="226" r="4.5" fill="#fff"/></g><circle cx="616" cy="226" r="1.6"/><circle cx="629" cy="226" r="1.6"/>
+<text x="658" y="352" text-anchor="middle" font-size="22" font-weight="bold">23:00</text><text x="658" y="380" text-anchor="middle">? mg of caffeine</text>
+</svg>

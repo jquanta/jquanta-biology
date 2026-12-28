@@ -192,3 +192,5 @@ Evolution didn't have a plan here, and no moth changed its color. Only the numbe
 - **Haldane, and why 1.5 is probably too much:** [Fifty per cent and all that: what Haldane actually said](https://eprints.whiterose.ac.uk/id/eprint/160446/) (2020).
 - **The northwest of England:** [Selection and gene flow on a diminishing cline of melanic peppered moths](https://pmc.ncbi.nlm.nih.gov/articles/PMC2571026/) (2008).
 - **The history:** [Peppered moth evolution](https://en.wikipedia.org/wiki/Peppered_moth_evolution) on Wikipedia.
+
+**Next:** [From shrew to blue whale](from_shrew_to_whale.md)

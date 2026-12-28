@@ -263,4 +263,4 @@ So is it exactly 15.99682667 watts? No. "About 16 watts for an adult, more for a
 - **The sugar cube:** [Sugar cube](https://en.wikipedia.org/wiki/Sugar_cube) on Wikipedia.
 - **The lamp:** [LED lamp](https://en.wikipedia.org/wiki/LED_lamp) on Wikipedia.
 
-**Next:** [How does a giraffe get blood to its head?](the_giraffe.md)
+**Next:** [How much air do you breathe in a lifetime?](a_lifetime_of_breaths.md)
