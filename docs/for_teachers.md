@@ -19,13 +19,16 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 |---|---|
 | Cells, and how substances get in and out | [Why do you have a heart?](why_do_you_have_a_heart.md) |
 | Blood, the heart and blood pressure | [Blood cells](blood_cells.md), [Why do you have a heart?](why_do_you_have_a_heart.md), [The giraffe](the_giraffe.md) |
+| Breathing and oxygen | [A lifetime of breaths](a_lifetime_of_breaths.md) |
 | Nerves and the brain | [The stubbed toe](the_stubbed_toe.md), [Your brain](the_brain.md) |
-| Energy and body heat | [Your brain](the_brain.md), [The hummingbird](the_hummingbird.md) |
-| Bacteria, viruses and vaccination | [A billion bacteria](a_billion_bacteria.md), [Measles at school](measles_at_school.md) |
+| Caffeine and half-life | [Caffeine at night](caffeine_at_night.md) |
+| Energy and body heat | [Your brain](the_brain.md), [The hummingbird](the_hummingbird.md), [From shrew to blue whale](from_shrew_to_whale.md) |
+| Bacteria, viruses and vaccination | [A billion bacteria](a_billion_bacteria.md), [A drop of canal water](a_drop_of_canal_water.md), [Measles at school](measles_at_school.md) |
+| Photosynthesis | [Leaves or solar panels](leaves_or_solar_panels.md), [A lifetime of breaths](a_lifetime_of_breaths.md) |
 | DNA, proteins and mutations | [Read the DNA](read_the_dna.md) |
 | Inheritance and natural selection | [The peppered moth](the_peppered_moth.md) |
 | Populations and ecosystems | [A billion bacteria](a_billion_bacteria.md), [The wolves](wolves_of_the_veluwe.md) |
-| **Not yet** | Photosynthesis, cell division, reproduction, hormones, digestion, the family tree of species, climate and biodiversity |
+| **Not yet** | Cell division, reproduction, hormones, digestion, the family tree of species, climate and biodiversity |
 
 ## Choose an exercise
 
@@ -122,4 +125,4 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 
 The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises), or [download everything](https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip) to run them yourself.
 
-**Tests for students:** Blood cells comes with tests that students switch on themselves.
+**Tests for students:** Blood cells, A lifetime of breaths and A drop of canal water come with tests that students switch on themselves.
