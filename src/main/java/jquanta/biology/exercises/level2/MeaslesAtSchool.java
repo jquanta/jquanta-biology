@@ -15,6 +15,20 @@ public class MeaslesAtSchool {
     /** What the virus can do with a student. */
     enum State { NOT_IMMUNE, SICK, IMMUNE }
 
+    /** How many others one sick person infects, if the virus meets no extra protection. */
+    enum Virus {
+        FLU_IN_WINTER(1.28), FLU_OF_1918(1.80), COVID_19_IN_2020(2.4), MEASLES(15);
+
+        final double infects;
+
+        Virus(double infects) {
+            this.infects = infects;
+        }
+    }
+
+    static final double ONE_DOSE = 0.93;
+    static final double TWO_DOSES = 0.97;
+
     static final int STUDENTS = 663;
     static final int CONTACTS = 15;
     static final Duration ROUND = new Duration(2, Duration.Unit.wk);
@@ -65,6 +79,28 @@ public class MeaslesAtSchool {
         }
         System.out.printf("The real school: %.1f on average, only one in %.0f%%, 8 or more in %.0f%%%n",
                 sum / times, 100.0 * nobodyElse / times, 100.0 * eightOrMore / times);
+
+        // Step 5
+        for (Virus virus : Virus.values()) {
+            System.out.printf("%s: more than %.0f%% must be immune%n", virus, 100 * limit(virus.infects));
+        }
+        for (int contacts : new int[] {12, 15, 18}) {
+            System.out.printf("Measles with %d contacts: vaccinate %.1f%% twice, or %.1f%% once%n", contacts,
+                    100 * mustBeVaccinated(contacts, TWO_DOSES), 100 * mustBeVaccinated(contacts, ONE_DOSE));
+        }
+        double immuneChildren = 0.77 * TWO_DOSES + (0.84 - 0.77) * ONE_DOSE;
+        System.out.printf("The world in 2025: %.0f%% of the children immune, so one infects %.1f others%n",
+                100 * immuneChildren, CONTACTS * (1 - immuneChildren));
+    }
+
+    /** Which part must be immune, so that one sick person infects fewer than one other. */
+    static double limit(double infects) {
+        return 1 - 1 / infects;
+    }
+
+    /** Which part must be vaccinated, if the vaccine protects only this part of the people who get it. More than 1 is impossible. */
+    static double mustBeVaccinated(double infects, double protects) {
+        return limit(infects) / protects;
     }
 
     /** The number of sick students in every round, until nobody is sick. */

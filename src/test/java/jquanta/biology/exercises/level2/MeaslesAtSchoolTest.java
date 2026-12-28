@@ -50,4 +50,30 @@ class MeaslesAtSchoolTest {
         }
         assertEquals(0.09, asLarge / 2000.0, 0.04);
     }
+
+    /** The answers of step 4 and 5. */
+    @Test
+    void everyVirusHasItsOwnLimit() {
+        assertEquals(0.933, limit(CONTACTS), 0.0005);
+        assertEquals(0.667, limit(3), 0.0005);
+        assertEquals(0.22, limit(Virus.FLU_IN_WINTER.infects), 0.005);
+        assertEquals(0.44, limit(Virus.FLU_OF_1918.infects), 0.005);
+        assertEquals(0.58, limit(Virus.COVID_19_IN_2020.infects), 0.005);
+    }
+
+    @Test
+    void measlesNeedsTwoDoses() {
+        assertEquals(0.945, mustBeVaccinated(12, TWO_DOSES), 0.0005);
+        assertEquals(0.962, mustBeVaccinated(15, TWO_DOSES), 0.0005);
+        assertEquals(0.974, mustBeVaccinated(18, TWO_DOSES), 0.0005);
+        assertTrue(mustBeVaccinated(15, ONE_DOSE) > 1);
+    }
+
+    /** In 2025, 84% of all children had one dose, and 77% had two. */
+    @Test
+    void inTheWorldOneSickChildInfectsAlmostThreeOthers() {
+        double immune = 0.77 * TWO_DOSES + 0.07 * ONE_DOSE;
+        assertEquals(0.81, immune, 0.005);
+        assertEquals(2.8, CONTACTS * (1 - immune), 0.05);
+    }
 }
