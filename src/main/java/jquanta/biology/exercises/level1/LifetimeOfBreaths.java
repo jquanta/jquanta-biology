@@ -3,9 +3,7 @@ package jquanta.biology.exercises.level1;
 import org.djunits.quantity.*;
 
 /**
- * Exercise: how much air do you breathe in a lifetime, and how many trees do you need for it?
- *
- * The assignment is in docs/a_lifetime_of_breaths. Every method below that says TODO is yours to finish.
+ * Solution of the exercise in docs/a_lifetime_of_breaths.
  */
 public class LifetimeOfBreaths {
 
@@ -35,36 +33,57 @@ public class LifetimeOfBreaths {
     public static void main(String[] args) {
         // Step 1
         FlowVolume quiet = airFlow(QUIET_BREATH, QUIET_BREATHS_PER_MINUTE);
-        System.out.println("Air when you sit still: " + quiet);
+        System.out.println("Air in one minute: " + airIn(quiet, ONE_MINUTE).format(Volume.Unit.L));
 
-        // Your next lines start here
+        // Step 2
+        Volume day = airIn(quiet, ONE_DAY);
+        Volume life = airIn(quiet, LIFETIME);
+        System.out.println("Air in a day: " + day.format(Volume.Unit.L));
+        System.out.println("Air in a lifetime: " + life.format(Volume.Unit.m3));
+        System.out.printf("That is %.0f swimming pools%n", life.divide(SWIMMING_POOL).si);
+        System.out.printf("Breaths in a lifetime: %,.0f%n", life.divide(QUIET_BREATH).si);
+
+        // Step 3
+        System.out.println("Oxygen in a day: " + oxygenFrom(day).format(Mass.Unit.kg));
+        System.out.println("Oxygen in a lifetime: " + oxygenFrom(life).format(Mass.Unit.t));
+
+        // Step 4
+        FlowVolume running = airFlow(DEEP_BREATH, FAST_BREATHS_PER_MINUTE);
+        System.out.println("Running, in one minute: " + airIn(running, ONE_MINUTE).format(Volume.Unit.L));
+        System.out.printf("That is %.0f times as much%n", running.divide(quiet).si);
+
+        // Step 5
+        Mass year = oxygenFrom(airIn(quiet, ONE_YEAR));
+        System.out.println("Oxygen in a year: " + year.format(Mass.Unit.kg));
+        System.out.printf("Thin trees: %.0f, medium trees: %.0f, thick trees: %.1f%n",
+                treesFor(year, THIN_TREE), treesFor(year, MEDIUM_TREE), treesFor(year, THICK_TREE));
     }
 
     /**
      * Step 1: calculates how much air flows in, if every breath is this big.
      */
     public static FlowVolume airFlow(Volume oneBreath, int breathsPerMinute) {
-        return null; // TODO
+        return oneBreath.scaleBy(breathsPerMinute).divide(ONE_MINUTE);
     }
 
     /**
      * Step 2: calculates how much air you breathe in this time.
      */
     public static Volume airIn(FlowVolume flow, Duration time) {
-        return null; // TODO
+        return flow.multiply(time);
     }
 
     /**
      * Step 3: calculates how much oxygen your body takes out of this much air.
      */
     public static Mass oxygenFrom(Volume air) {
-        return null; // TODO
+        return air.scaleBy(OXYGEN_IN - OXYGEN_OUT).multiply(OXYGEN);
     }
 
     /**
      * Step 5: calculates how many trees make this much oxygen in a year.
      */
     public static double treesFor(Mass oxygenPerYear, Mass perTree) {
-        return 0; // TODO
+        return oxygenPerYear.divide(perTree).si;
     }
 }
