@@ -179,4 +179,4 @@ But you can't eat the stems and the leaves. This corn is grown to feed cows, and
 - **The steps in a leaf:** [Photosynthetic efficiency](https://en.wikipedia.org/wiki/Photosynthetic_efficiency) on Wikipedia. The 4.6% and 6% are in [this study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7358635) (2020).
 - **The solar panel:** [Solar panel efficiency](https://solar.com/learn/solar-panel-efficiency/) on Solar.com: 21 to 23% for new panels.
 
-**Next:** [How does a hummingbird survive the night?](the_hummingbird.md)
+**Next:** [What does flattening the curve change?](flatten_the_curve.md)
