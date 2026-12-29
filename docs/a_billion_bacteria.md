@@ -183,4 +183,12 @@ But the most important answer doesn't depend on any of that: something that keep
 - **A billion in a milliliter:** [SnapShot: key numbers in biology](https://alum.mit.edu/www/nslavov/Slavov-Lab-Publications/Protocols/KeyNumbers.pdf), by Uri Moran, Rob Phillips and Ron Milo.
 - **The mass of the Earth:** [Earth mass](https://en.wikipedia.org/wiki/Earth_mass) on Wikipedia.
 
+## Go on in JQuanta Health
+
+You know how fast something grows if it doubles again and again. In [JQuanta Health](https://jquanta.dev/health/), you find out what stops it:
+
+- [How does measles go through a school?](https://jquanta.dev/health/exercises/docs/level-2/1_measles_at_school/measles_at_school.html): a virus jumps from one student to the next. How many must be vaccinated before it can't go on?
+- [How do bacteria beat an antibiotic?](https://jquanta.dev/health/exercises/docs/level-3/2_bacteria_that_beat_a_drug/bacteria_that_beat_a_drug.html): your billion bacteria get a drug, and a few of them survive.
+- [Why don't you take three pills at once?](https://jquanta.dev/health/exercises/docs/level-1/2_three_pills_at_once/three_pills_at_once.html): this one is level 1 too, and it halves instead of doubles.
+
 **Next:** [Why do you have a heart?](why_do_you_have_a_heart.md)

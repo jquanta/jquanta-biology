@@ -12,19 +12,17 @@
 | [A lifetime of breaths](docs/a_lifetime_of_breaths.md) | 1 | How much air do you breathe, and how many trees do you need for it? |
 | [A drop of canal water](docs/a_drop_of_canal_water.md) | 1 | What did Van Leeuwenhoek see in it, and how much of it? |
 | [The giraffe](docs/the_giraffe.md) | 2 | How does blood get to a head that is so high? |
-| [Measles at school](docs/measles_at_school.md) | 2 | Can the vaccination of others protect you? |
 | [Read the DNA](docs/read_the_dna.md) | 2 | What happens if one letter of a gene changes? |
 | [The wolves](docs/wolves_of_the_veluwe.md) | 2 | How many wolves can the Veluwe feed? |
 | [Caffeine at night](docs/caffeine_at_night.md) | 2 | Is your coffee still awake when you go to bed? |
 | [Leaves or solar panels](docs/leaves_or_solar_panels.md) | 2 | Which one keeps more of the sunlight? |
-| [Flatten the curve](docs/flatten_the_curve.md) | 2 | Why does a week matter in an epidemic? |
 | [The hummingbird](docs/the_hummingbird.md) | 3 | How does it survive a cold night on a quarter of a gram of fat? |
 | [The peppered moth](docs/the_peppered_moth.md) | 3 | Can hungry birds change the color of a species in 50 years? |
 | [From shrew to blue whale](docs/from_shrew_to_whale.md) | 3 | Does every animal get the same number of heartbeats? |
-| [Bacteria that beat a drug](docs/bacteria_that_beat_a_drug.md) | 3 | Why do doctors give two drugs at once? |
 
 - **Start:** open `src/main/java/jquanta/biology/exercises/level1/BloodCells.java`. You need Java 25 or newer.
 - **To check that everything works:** `./mvnw test` in a terminal, or `.\mvnw test` on Windows. You need only Java: it gets Maven for you.
+- **Go on:** measles at a school, flattening the curve, and bacteria that beat a drug are now in [JQuanta Health](https://jquanta.dev/health/).
 - **Solutions:** on the branch `solutions`, with their tests.
 - **After changing the text:** `sh make-html.sh` makes the page again.
 

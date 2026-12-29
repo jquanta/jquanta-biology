@@ -15,9 +15,7 @@ Not released yet.
 - New in level 2: Caffeine at night. How much of your coffee is still in your body when you go to bed?
 - New in level 2: Leaves or solar panels. Which part of the sunlight does a field of corn keep?
 - New in level 3: From shrew to blue whale. Fit a line through seven animals, and find out if they all get the same number of heartbeats.
-- New in level 2: Flatten the curve. How many hospital beds does an epidemic need, and why does one week matter so much?
-- New in level 3: Bacteria that beat a drug. Why did the first drug against tuberculosis stop working, and why do two drugs at once work so much better than one after the other?
-- Measles at school has a new step 5: why measles needs 95% vaccination, and the flu much less.
+- Measles at school, Flatten the curve and Bacteria that beat a drug are now in [JQuanta Health](https://jquanta.dev/health/), a new part about public health. The old addresses lead you there. A billion bacteria shows you how to go on, and the homepage has a new part, Take it further.
 
 ### The website
 
