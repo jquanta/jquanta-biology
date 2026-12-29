@@ -1,6 +1,6 @@
 # For teachers: choose a biology exercise
 
-**Fifteen exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
+**Sixteen exercises in which students discover biology by programming it. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -9,7 +9,7 @@
 ## Where to start
 
 - **They are new to Java:** begin with [Blood cells](blood_cells.md). It is the only one with a program that is almost finished. A lifetime of breaths and A drop of canal water are a good next step: like Blood cells, they have tests that students switch on themselves.
-- **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids, and Your brain, A lifetime of breaths and A drop of canal water with the numbers and empty methods. The others start with an empty file.
+- **They know some Java:** choose what fits your lesson. Read the DNA begins with the gene and the list of amino acids, Which penguin is this? with a file of real data and empty methods, and Your brain, A lifetime of breaths and A drop of canal water with the numbers and empty methods. The others start with an empty file.
 
 ## What it covers
 
@@ -27,6 +27,7 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 | Photosynthesis | [Leaves or solar panels](leaves_or_solar_panels.md), [A lifetime of breaths](a_lifetime_of_breaths.md) |
 | DNA, proteins and mutations | [Read the DNA](read_the_dna.md) |
 | Inheritance and natural selection | [The peppered moth](the_peppered_moth.md) |
+| Species, and differences inside a species | [Which penguin is this?](which_penguin_is_this.md) |
 | Populations and ecosystems | [A billion bacteria](a_billion_bacteria.md), [The wolves](wolves_of_the_veluwe.md) |
 | **Not yet** | Cell division, reproduction, hormones, digestion, the family tree of species, climate and biodiversity |
 
@@ -59,6 +60,7 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 | [4. The wolves](wolves_of_the_veluwe.md) | Predators and prey, how a herd grows, territories | Small methods, a loop over the years, a chart, an own unit | Densities per km², percentages, growth per year | Step 4 |
 | [5. Caffeine at night](caffeine_at_night.md) | Half-life, concentration, sleep | Small methods, a chart, an own unit | Powers, and a logarithm in step 5 | Step 3 |
 | [6. Leaves or solar panels](leaves_or_solar_panels.md) | Photosynthesis, glucose, energy | An array, a loop, small methods, a chart | Percentages | Step 3 |
+| [7. Which penguin is this?](which_penguin_is_this.md) | Species, differences inside a species, males and females | Records, lists, an enum, `null`, functions as parameters, tests | Averages | Step 3 |
 
 **Do this first:** Why do you have a heart? before The giraffe.
 
@@ -90,9 +92,10 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 | A drop of canal water | Count how many drops go into 5 milliliters. How large is one drop? Look at pond water under a microscope | A pipette, a measuring cup, a microscope |
 | Caffeine at night | Throw 80 coins, and take away all heads. Throw the rest again, and draw how many are left after each throw | 80 coins |
 | Leaves or solar panels | Measure the shadow of a potted plant and of a solar garden lamp. Which one catches more light, and what does each do with it? | A plant, a solar lamp, graph paper |
+| Which penguin is this? | Pick 20 leaves of two kinds of trees, measure how long and how wide they are, and make a rule with one or two limits. Then let somebody else test it on 10 new leaves | Leaves, a ruler |
 | From shrew to blue whale | Build cubes of 1, 8 and 27 sugar cubes, and count the outsides. How much skin is there for each sugar cube? | 36 sugar cubes |
 
-**Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well. Nobody should hold their breath, or drink or bring caffeine for these exercises. Wash your hands after you touch water from a ditch or a canal, and keep it away from your mouth. Vaccinations and illnesses in the family are private. Some students lost somebody in the COVID-19 epidemic, had a hard time when schools were closed, or come from a family that thinks differently about vaccinations: keep to the numbers, and don't ask what they or their family did. A student in your class may have sickle cell disease, or know somebody who has. Don't ask about it, and use the numbers of the exercise. Food, eating and body mass are personal: let students use the numbers of the exercise, and don't let them compare their own meals or weight. Wolves are a heated subject, also for farmers who lost animals to wolves: let students give arguments, and keep to the numbers.
+**Take care:** don't grow bacteria from hands or food without the rules and the equipment of your school. Somebody who may not do sports should not run up the stairs either. A pulse, a body mass and a blood pressure are personal, so let students decide if they want to share theirs. Example numbers work just as well. Nobody should hold their breath, or drink or bring caffeine for these exercises. Wash your hands after you touch water from a ditch or a canal, and keep it away from your mouth. Vaccinations and illnesses in the family are private. Some students lost somebody in the COVID-19 epidemic, had a hard time when schools were closed, or come from a family that thinks differently about vaccinations: keep to the numbers, and don't ask what they or their family did. A student in your class may have sickle cell disease, or know somebody who has. Don't ask about it, and use the numbers of the exercise. Food, eating and body mass are personal: let students use the numbers of the exercise, and don't let them compare their own meals or weight. The same goes for the penguins: measure leaves, and not each other. Wolves are a heated subject, also for farmers who lost animals to wolves: let students give arguments, and keep to the numbers.
 
 ## Questions to discuss
 
@@ -117,6 +120,9 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 - **A drop of canal water, step 5:** Van Leeuwenhoek wrote a lower number than he had calculated. Would a scientist do that today? Should they?
 - **Caffeine at night, step 2:** after the same cup, one person has six times as much caffeine left as another. What does that mean for advice such as "no coffee after 15:00"?
 - **Leaves or solar panels, step 3:** a panel keeps 31 times as much energy as corn. Should farmers put panels on their fields?
+- **Which penguin is this?, step 2:** your program stops because one number is missing. Would you rather have a program that goes on? What should it tell you then?
+- **Which penguin is this?, step 3:** in every species, long beaks are thicker, but all together, they are thinner. Where else could one average for everybody hide something?
+- **Which penguin is this?, step 5:** one limit for all penguins works badly for the gentoos. What would you check before you use one rule for everybody?
 - **From shrew to blue whale, step 3:** without one animal, the slope is close to 3/4, and without another one it is close to 2/3. How many animals do you need before you believe a law?
 - **From shrew to blue whale, step 5:** large animals have slow hearts and long lives. How could you find out if the one causes the other?
 
@@ -124,4 +130,4 @@ The topics in this table are close to those of the [IB Diploma](https://www.ibo.
 
 The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-biology/tree/solutions/src/main/java/jquanta/biology/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-biology/tree/solutions/src/test/java/jquanta/biology/exercises), or [download everything](https://github.com/jquanta/jquanta-biology/archive/refs/heads/solutions.zip) to run them yourself.
 
-**Tests for students:** Blood cells, A lifetime of breaths and A drop of canal water come with tests that students switch on themselves.
+**Tests for students:** Blood cells, A lifetime of breaths, A drop of canal water and Which penguin is this? come with tests that students switch on themselves.

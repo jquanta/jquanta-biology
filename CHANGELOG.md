@@ -6,6 +6,12 @@ Every version of JQuanta Biology, newest first. The version on top, with "Not re
 
 Not released yet.
 
+Our first exercise with real data: 344 penguins from Antarctica.
+
+### The exercises
+
+- New in level 2: Which penguin is this? Your program learns to tell three species apart, from the length of a beak and a wing. Some numbers are missing, so you also find out if you can trust the others. With tests that you switch on yourself.
+
 ## 0.2.0 (29 December 2026)
 
 Seven new exercises, from a drop of canal water to the wolves of the Veluwe.
