@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222" role="img" aria-label="Three heads of penguins. The Adelie has a black head with a white ring around its eye, and a short beak. The chinstrap has a white face, with a thin black line under its chin. The gentoo has a white stripe over its head and a long, thin, orange beak.">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" font-weight="bold">Three neighbors in Antarctica</text>
+<rect x="20" y="70" width="246" height="330" rx="10" fill="#d9e8f3"/>
+<g transform="translate(118,158)"><path d="M-82,150 C-84,95 -66,60 -62,20 C-62,-34 -34,-62 4,-62 C40,-62 62,-38 62,-6 C62,22 52,36 50,52 C52,84 78,108 82,150 Z" fill="#23272e"/><path d="M50,50 C40,60 26,64 14,66 C-4,92 -10,120 -8,150 L82,150 C78,108 52,84 50,50 Z" fill="#ffffff"/><path d="M46,-22 C82,-23 108,-12 118,7 C105,7 79,10 46,10 Z" fill="#8a4b3a"/><path d="M52,-4 C79,-2 98,0 115,7" fill="none" stroke="#222" stroke-width="1.5"/><path d="M44,-26 C66,-26 84,-14 92,2 C80,14 62,16 44,16 Z" fill="#23272e"/><circle cx="22" cy="-18" r="11" fill="#fff"/><circle cx="22" cy="-18" r="6.5" fill="#111"/></g>
+<rect x="20" y="308" width="246" height="92" rx="10" fill="#fff"/>
+<text x="143" y="335" text-anchor="middle" font-size="20" font-weight="bold">Adelie</text>
+<text x="143" y="360" text-anchor="middle" font-size="16">A white ring</text>
+<text x="143" y="382" text-anchor="middle" font-size="16">around its eye</text>
+<rect x="277" y="70" width="246" height="330" rx="10" fill="#d9e8f3"/>
+<g transform="translate(375,158)"><path d="M-82,150 C-84,95 -66,60 -62,20 C-62,-34 -34,-62 4,-62 C40,-62 62,-38 62,-6 C62,22 52,36 50,52 C52,84 78,108 82,150 Z" fill="#23272e"/><path d="M62,-14 C44,-34 22,-34 6,-24 C-14,-10 -22,14 -20,36 C-18,64 -26,110 -20,150 L82,150 C78,108 52,84 50,52 C52,36 62,22 62,-6 Z" fill="#ffffff"/><path d="M-24,2 C-10,30 20,44 54,34" fill="none" stroke="#23272e" stroke-width="5"/><path d="M46,-22 C90,-23 123,-12 135,7 C119,7 85,10 46,10 Z" fill="#30343b"/><path d="M52,-4 C85,-2 110,0 132,7" fill="none" stroke="#222" stroke-width="1.5"/><circle cx="24" cy="-18" r="7" fill="#7a4a21"/><circle cx="24" cy="-18" r="4" fill="#111"/></g>
+<rect x="277" y="308" width="246" height="92" rx="10" fill="#fff"/>
+<text x="400" y="335" text-anchor="middle" font-size="20" font-weight="bold">Chinstrap</text>
+<text x="400" y="360" text-anchor="middle" font-size="16">A thin black line</text>
+<text x="400" y="382" text-anchor="middle" font-size="16">under its chin</text>
+<rect x="534" y="70" width="246" height="330" rx="10" fill="#d9e8f3"/>
+<g transform="translate(632,158)"><path d="M-82,150 C-84,95 -66,60 -62,20 C-62,-34 -34,-62 4,-62 C40,-62 62,-38 62,-6 C62,22 52,36 50,52 C52,84 78,108 82,150 Z" fill="#23272e"/><path d="M50,50 C40,60 26,64 14,66 C-4,92 -10,120 -8,150 L82,150 C78,108 52,84 50,50 Z" fill="#ffffff"/><path d="M4,-62 C20,-62 32,-57 40,-50 C34,-40 34,-30 30,-28 C20,-36 0,-40 -14,-58 C-8,-61 -2,-62 4,-62 Z" fill="#fff"/><path d="M46,-19 C89,-20 121,-11 133,5 C117,5 84,7 46,7 Z" fill="#e8702a"/><path d="M52,-4 C84,-2 109,-1 130,4" fill="none" stroke="#222" stroke-width="1.5"/><circle cx="22" cy="-16" r="8" fill="#fff"/><circle cx="22" cy="-16" r="5" fill="#111"/></g>
+<rect x="534" y="308" width="246" height="92" rx="10" fill="#fff"/>
+<text x="657" y="335" text-anchor="middle" font-size="20" font-weight="bold">Gentoo</text>
+<text x="657" y="360" text-anchor="middle" font-size="16">A white stripe</text>
+<text x="657" y="382" text-anchor="middle" font-size="16">over its head</text>
+</svg>
