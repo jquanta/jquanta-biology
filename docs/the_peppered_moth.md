@@ -9,7 +9,7 @@
 - **Java:** records, enums, lists of objects, and searching with a simulation
 - **You get:** an empty file. You design the program yourself
 
-It helps if you have made a simulation with chance before, such as [How does measles go through a school?](measles_at_school.md)
+It helps if you have made a simulation with chance before, such as [How does measles go through a school?](https://jquanta.dev/health/exercises/docs/level-2/1_measles_at_school/measles_at_school.html) in JQuanta Health.
 
 Guess first: suppose a bird finds one color a bit more easily. How much is "a bit", if it changes a whole city in 50 years?
 
