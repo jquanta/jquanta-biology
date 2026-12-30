@@ -18,6 +18,10 @@ Our first exercise with real data: 344 penguins from Antarctica.
 - From shrew to blue whale: how often does your own heart beat in 80 years?
 - On two exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
+### Uses
+
+- JQuanta Common 0.7.0: you can zoom in on the charts, with the wheel of your mouse, the keys, or the buttons below it. In your own programs, you can use its new animations and maps.
+
 ## 0.2.0 (29 December 2026)
 
 Seven new exercises, from a drop of canal water to the wolves of the Veluwe.
