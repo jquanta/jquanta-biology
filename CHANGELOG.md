@@ -11,6 +11,7 @@ Our first exercise with real data: 344 penguins from Antarctica.
 ### The exercises
 
 - New in level 2: Which penguin is this? Your program learns to tell three species apart, from the length of a beak and a wing. Some numbers are missing, so you also find out if you can trust the others. With tests that you switch on yourself.
+- On two exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
 ## 0.2.0 (29 December 2026)
 
