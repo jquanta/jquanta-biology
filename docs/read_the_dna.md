@@ -25,7 +25,7 @@ It took scientists until the 1960s to find out what all the codons mean. Almost 
 
 ## Step 1: letters that can't be wrong
 
-Open `src/main/java/jquanta/biology/exercises/level2/ReadTheDna.java`. In `GENE`, you find the human gene for a part of *hemoglobin*, the protein that makes your blood red and carries oxygen.
+Open `src/main/java/jquanta/biology/exercises/level2/ReadTheDna.java`. In [`GENE`](https://github.com/jquanta/jquanta-biology/blob/master/src/main/java/jquanta/biology/exercises/level2/ReadTheDna.java#L11-L19), you find the human gene for a part of *hemoglobin*, the protein that makes your blood red and carries oxygen.
 
 It's a `String`, so it could also contain an X, or a smiley. Make a type with only the four letters, and turn the text into a `List<Base>`:
 
@@ -53,7 +53,7 @@ Java makes a method for you: `Base.valueOf("A")` gives you `Base.A`. It wants a 
 
 Translate the gene into a list of amino acids, until it says stop. `AminoAcid` is finished, and contains all 20 of them, and `STOP`.
 
-In `CODE`, you find what all 64 codons mean, one letter for each. They are in order: TTT, TTC, TTA, TTG, TCT and so on, to GGG. `AminoAcid.of('F')` turns such a letter into an amino acid.
+In [`CODE`](https://github.com/jquanta/jquanta-biology/blob/master/src/main/java/jquanta/biology/exercises/level2/ReadTheDna.java#L22), you find what all 64 codons mean, one letter for each. They are in order: TTT, TTC, TTA, TTG, TCT and so on, to GGG. `AminoAcid.of('F')` turns such a letter into an amino acid.
 
 <details>
 <summary>Hint: a good design</summary>
