@@ -173,9 +173,6 @@ methods</li>
 </ul>
 <p>It helps if you have made a simulation before, such as <a href="https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html">The
 big drop</a> in JQuanta Physics.</p>
-<p>Guess first, and write it down: how long would oxygen need from your
-lungs to your toes if your blood stood still? A minute? An hour? A
-day?</p>
 <h2 id="the-biology-a-molecule-without-a-plan">The biology: a molecule
 without a plan</h2>
 <p>Every cell in your body needs oxygen. You breathe it in, and it has
@@ -189,6 +186,9 @@ well.</p>
 move anymore, and carefully put in one drop of ink or food coloring.
 Leave it alone, and look again after an hour. Then do the same with a
 second glass, and stir.</p>
+<p><strong>Guess first:</strong> how long would oxygen need from your
+lungs to your toes if your blood stood still: about <strong>a
+day</strong>, <strong>a month</strong> or <strong>10 years</strong>?</p>
 <h2 id="step-1-let-it-wander">Step 1: let it wander</h2>
 <p>Make it a game of heads or tails. The molecule starts at 0. Every
 turn, you toss a coin: heads is one step to the right, tails is one step
@@ -355,7 +355,8 @@ that make no sense.</p>
 <ol type="1">
 <li>4.8 liters per minute.</li>
 <li>About 1 minute. A volume divided by a flow is a duration.</li>
-<li>About 7000 liters, or 45 full bathtubs.</li>
+<li>About 7000 liters. So all your blood goes around about 1400 times a
+day.</li>
 </ol>
 <p>Your own heart is smaller, but you also have less blood. So for you
 it&#39;s about a minute as well.</p>
@@ -408,30 +409,107 @@ capillaries.</p>
 </details>
 
 <p>August Krogh, a scientist in Copenhagen, wanted to know how your
-muscles get more oxygen when you move. He discovered that most
-capillaries in a muscle are closed while you rest, and open when you
-start to work. Then there is always one close by. In 1920, he received
-the Nobel Prize for it.</p>
+muscles get more oxygen when you move. His answer: most capillaries in a
+muscle are closed while you rest, and they open when you start to work.
+In 1920, he received the Nobel Prize for it.</p>
+<p>Today, scientists can look much better. They see that blood flows
+through most of the capillaries all the time, even when you rest. So a
+part of his answer was wrong, and later scientists found out. That is
+how science works, even with a Nobel Prize.</p>
 <h2 id="how-sure-is-this">How sure is this?</h2>
-<p>The numbers are rounded, and no two people are the same. Oxygen
-wanders faster in one part of your body than in another, so it could
-also be 7 years. But whether it&#39;s 7 or 10 doesn&#39;t matter here: you can&#39;t
-wait for it. In biology, an answer that is roughly right often tells you
-enough.</p>
-<h2 id="extra-challenges">Extra challenges</h2>
 <ul>
-<li><strong>The elephant and the mouse.</strong> The heart of an
-elephant beats about 30 times a minute, and that of a mouse about 600
-times. Look up how old they get. How many times does each heart beat in
-a whole life? And yours?</li>
-<li><strong>Three directions.</strong> Your molecule only goes left and
-right. Let it go up, down, forward and backward as well. Does &quot;four
-times as long is twice as far&quot; still hold?</li>
-<li><strong>A race.</strong> How far must two places be apart before
-it&#39;s faster to go with the blood than to wander? Blood flows through a
-capillary at about 1 millimeter per second.</li>
+<li><strong>By chance:</strong> your molecules toss a coin, so every run
+gives a slightly different distance.</li>
+<li><strong>From real sources:</strong> how fast oxygen wanders, how
+much a heart pumps, how thick a flatworm is, and how far your cells are
+from a capillary.</li>
+<li><strong>Our choice:</strong> 1 meter from your lungs to your toes,
+and round numbers for the steps.</li>
 </ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>Oxygen wanders faster in one part of your body than in another.</li>
+<li>The cells along the way use up the oxygen before it arrives.</li>
+</ul>
+<p>So 10 years could also be 7 years. But that doesn&#39;t matter here: you
+can&#39;t wait for it. In biology, an answer that is roughly right often
+tells you enough.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>The elephant and the mouse.</strong> The heart of an elephant
+beats about 30 times a minute, and that of a mouse about 600 times. Look
+up how old they get. How many times does each heart beat in a whole
+life? And yours?</p>
+<details>
+<summary>The answer</summary>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Beats in a minute</th>
+<th>Years</th>
+<th>Beats in a life</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mouse</td>
+<td>600</td>
+<td>2.5</td>
+<td>0.8 billion</td>
+</tr>
+<tr>
+<td>Elephant</td>
+<td>30</td>
+<td>65</td>
+<td>1.0 billion</td>
+</tr>
+<tr>
+<td>You</td>
+<td>70</td>
+<td>80</td>
+<td><strong>2.9 billion</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The mouse and the elephant get almost the same number! You get about
+three times as many. In <a href="from_shrew_to_whale.html">From shrew to
+blue whale</a> you find out more about this.</p>
+</details>
+
+<p><strong>Three directions.</strong> Your molecule only goes left and
+right. Let it go up, down, forward and backward as well. Does &quot;four
+times as long is twice as far&quot; still hold?</p>
+<details>
+<summary>Hint: how far is that, with three directions?</summary>
+
+<p>Keep three numbers: left or right, forward or backward, and up or
+down. Then the distance is
+<code>Math.sqrt(x * x + y * y + z * z)</code>.</p>
+</details>
+
+<details>
+<summary>The answer</summary>
+
+<p><strong>Yes.</strong> After 100 steps, a molecule is about 9.2
+micrometers from the start, and after 400 steps about 18.4. The
+distances are a bit different, but the rule is the same.</p>
+</details>
+
+<p><strong>A race.</strong> How far must two places be apart before it&#39;s
+faster to go with the blood than to wander? Blood flows through a
+capillary at about 0.3 millimeters per second.</p>
+<details>
+<summary>The answer</summary>
+
+<p>About <strong>11 micrometers</strong>, about as wide as one cell. For
+anything shorter, wandering wins. For anything longer, the blood wins,
+and the longer the way, the more it wins.</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>How fast oxygen wanders:</strong> 2.6 billionths of a square
 meter per second in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6187926/">water of 37
@@ -445,7 +523,12 @@ at Florida State University.</li>
 <li><strong>The distance to a capillary:</strong> <a href="https://www.ncbi.nlm.nih.gov/books/NBK26848/">Molecular Biology of
 the Cell</a>.</li>
 <li><strong>August Krogh:</strong> <a href="https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/">The
-Nobel Prize</a>.</li>
+Nobel Prize</a>. What scientists think today comes from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6850982/">an overview by
+David Poole</a> (2019).</li>
+<li><strong>How fast blood flows in a capillary:</strong> <a href="https://en.wikipedia.org/wiki/Hemodynamics">Hemodynamics</a> on
+Wikipedia.</li>
+<li><strong>The animals:</strong> <a href="https://en.wikipedia.org/wiki/Heart_rate">Heart rate</a>, <a href="https://en.wikipedia.org/wiki/House_mouse">House mouse</a> and <a href="https://en.wikipedia.org/wiki/Elephant">Elephant</a> on
+Wikipedia.</li>
 </ul>
 <p><strong>Next:</strong> <a href="the_stubbed_toe.html">When do you
 feel your toe?</a></p>

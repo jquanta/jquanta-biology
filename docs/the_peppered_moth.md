@@ -11,8 +11,6 @@
 
 It helps if you have made a simulation with chance before, such as [How does measles go through a school?](https://jquanta.dev/health/exercises/docs/level-2/1_measles_at_school/measles_at_school.html) in JQuanta Health.
 
-Guess first: suppose a bird finds one color a bit more easily. How much is "a bit", if it changes a whole city in 50 years?
-
 ## The biology: moths and soot
 
 The peppered moth is active at night, and rests on trees during the day. Most of them were light, with dark spots. On a tree with light *lichens*, you hardly see them.
@@ -20,6 +18,8 @@ The peppered moth is active at night, and rests on trees during the day. Most of
 Then came the factories. Their smoke killed the lichens, and soot made the trees black. In Manchester, somebody caught a dark moth in 1848. By 1895, 98% of them were dark. A hundred years later, the air was much cleaner, and the dark moths almost disappeared again.
 
 The idea: birds eat the moths that they see. The others have children, who look like them. That is *natural selection*.
+
+**Guess first:** the trees are black, so birds find light moths more easily. How many times as often must a dark moth survive as a light one, to take over a whole city in 50 years: about **1.4 times**, **5 times** or **50 times**?
 
 ## Step 1: do birds really choose?
 
@@ -174,19 +174,50 @@ Then your program never gets a light moth again, however clean the air is. Selec
 
 ## How sure is this?
 
-- **Measured:** the moths that were eaten, and the 12% and 1% near Cambridge. In the last year, that 1% was only a few moths, so your 0.65 could also be a bit higher or lower.
-- **Not sure:** the 1% and the 99% in Manchester. They are estimates from old reports. That is why the answers of scientists are so different.
-- **Left out:** moths fly from one place to another. In the northwest of England, scientists who included that found a weaker difference: about 0.8 per generation.
+- **By chance:** who the parents are, and which gene they pass on. So your numbers are a bit different in every run.
+- **From real sources:** the moths that were eaten, and the 12% and 1% near Cambridge. In the last year, that 1% was only a few moths, so your 0.65 could also be a bit higher or lower. The 1% and the 99% in Manchester are estimates from old reports. That is why the answers of scientists are so different.
+- **Our choice:** 20,000 moths, and birds that choose equally in every year.
 
-Evolution didn't have a plan here, and no moth changed its color. Only the numbers changed.
+**Left out:**
+
+- Moths fly from one place to another. In the northwest of England, scientists who included that found a weaker difference: about 0.8 per generation.
+
+So nobody knows if it was 1.2 or 1.5 times. But it was not 5 times: a small advantage is enough, if it lasts for 50 years. Evolution didn't have a plan here, and no moth changed its color. Only the numbers changed.
 
 ## Extra challenges
 
-- **A small island.** Do step 2 again with only 20 moths, of which 10% is dark. Run it ten times. What happens now, even without birds?
-- **The other way around.** Suppose that a moth needs *two* dark genes to be dark. How long does it take now, from 1% to 99%?
-- **Two cities.** One has black trees, and one has clean trees. Let 5% of the moths move to the other city every year. Can both colors stay?
+**A small island.** Do step 2 again with only 20 moths, of which 10% is dark. Run it ten times. What happens now, even without birds?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+In most runs, the dark moths are **gone** after 50 years. We ran it 1,000 times, and that happened in 91% of them. In 2%, all moths were dark.
+
+On a small island, chance alone can remove a color. This is called *genetic drift*. With 20,000 moths, you saw almost nothing of it.
+
+</details>
+
+**The other way around.** Suppose that a moth needs *two* dark genes to be dark. How long does it take now, from 1% to 99%? Use the 0.7 of step 3.
+
+<details>
+<summary>The answer</summary>
+
+About **45 years** instead of 50. But the chart looks very different. Now it is slow at the *start*, because the few dark genes are hidden inside light moths. At the end it is fast, because no light gene can hide anymore.
+
+</details>
+
+**Two cities.** One has black trees, and one has clean trees. Let 5% of the moths move to the other city every year. Light moths survive 0.7 times as often in the black city, and dark ones 0.65 times in the clean city. Can both colors stay?
+
+<details>
+<summary>The answer</summary>
+
+**Yes.** After 200 years, about 89% is dark in the black city, and about 12% in the clean one. Without moving, it is almost 100% and 0%. Every year, new moths bring back the color that the birds take away.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The experiment, and the dark moths near Cambridge:** [Selective bird predation on the peppered moth: the last experiment of Michael Majerus](https://pmc.ncbi.nlm.nih.gov/articles/PMC3391436/) (2012).
 - **Haldane, and why 1.5 is probably too much:** [Fifty per cent and all that: what Haldane actually said](https://eprints.whiterose.ac.uk/id/eprint/160446/) (2020).

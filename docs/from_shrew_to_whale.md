@@ -11,8 +11,6 @@
 
 You need powers and logarithms. It helps if you did [Your brain](the_brain.md) first, for the power of a body at rest.
 
-Guess first: how many times does your heart beat in your whole life? A million, a hundred million, or a few billion?
-
 ## Your animals
 
 *At rest* means lying still, awake, not eating, and not cold. The longest life is the oldest animal of its kind that we know of. Most animals die much younger.
@@ -28,6 +26,8 @@ Guess first: how many times does your heart beat in your whole life? A million, 
 | Asian elephant | 3,672 kg | 2,336.5 W | 30 | 79.6 years |
 
 There is no blue whale in this table. Nobody can keep one still in a laboratory to measure its power. You will predict it.
+
+**Guess first:** how many times does your heart beat in your whole life: about **a million**, **a hundred million** or **a few billion** times?
 
 ## Step 1: one kilogram of animal
 
@@ -215,6 +215,8 @@ From a shrew to a whale, it's **about a billion**. The whale is more than 8 mill
 
 Only the human doesn't fit. We live much longer than an animal of our size should.
 
+And you? The 4.51 billion is for the oldest human ever. If you live for 80 years, with 70 beats per minute, your heart beats 2.9 billion times. So **a few billion** is right.
+
 </details>
 
 So do you die when your heartbeats are used up? Then sport would be bad for you!
@@ -232,19 +234,60 @@ The scientist who wrote about this in 1997 also thought that the heart rate only
 
 ## How sure is this?
 
-- **Measured:** the mass, the power and the longest life. They come from a database of animals. A single very old animal decides the longest life, and we know many more very old people than very old shrews. That makes the human look even more special.
+- **Exact:** the best line through your seven points.
+- **From real sources:** the mass, the power and the longest life. They come from a database of animals. A single very old animal decides the longest life, and we know many more very old people than very old shrews. That makes the human look even more special. The 15 beats of the blue whale were never measured as an average. That number comes from a line through other animals, just like yours. So it can't prove that your line is right!
 - **Our choice:** for most animals, we took the middle of the normal heart rates. For a mouse, that is 450 to 750. 70 for a human is a normal value. And a whale of 70 tons is an average one. The largest are more than twice as heavy.
-- **Not measured:** the 15 beats of the blue whale. That number comes from a line through other animals, just like yours. So it can't prove that your line is right!
-- **Left out:** bats and birds. They live much longer than a mouse of the same size.
+
+**Left out:**
+
+- Bats and birds. They live much longer than a mouse of the same size.
+
+So "about a billion" can be half a billion or two billion for one animal. That sounds like a lot, but the masses go from 8 grams to 70 tons.
 
 ## Extra challenges
 
-- **Sugar for a day.** How many grams of glucose does each animal burn at rest in one day, with 15.6 kJ in a gram? How many percent of its own mass is that?
-- **A giant mouse.** Suppose that a mouse grows to the size of an elephant, but every gram keeps burning as before. How much power does it make for each square meter of skin? Take a ball with the density of water. Compare it with a real elephant.
-- **How sure is your slope?** Leave out one animal at a time, and calculate the slope each time. What is the lowest, and what is the highest?
-- **Your own animal.** Choose another mammal, and predict its power, its heart rate and its longest life. Then look them up in the database AnAge. How far off are you?
+**Sugar for a day.** How many grams of glucose does each animal burn at rest in one day, with 15.6 kJ in a gram? How many percent of its own mass is that?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+| Animal | Glucose a day | Of its own mass |
+|---|---|---|
+| Shrew | 1.9 g | **23%** |
+| Mouse | 1.5 g | 8.3% |
+| Rat | 7.8 g | 3.8% |
+| Rabbit | 41 g | 1.9% |
+| Human | 458 g | 0.65% |
+| Cow | 1.7 kg | 0.49% |
+| Elephant | 12.9 kg | **0.35%** |
+
+The tiny shrew burns more than the mouse, although the mouse is twice as heavy.
+
+</details>
+
+**A giant mouse.** Suppose that a mouse grows to the size of an elephant, but every gram keeps burning as before. How much power does it make for each square meter of skin? Take a ball with the density of water. Compare it with a real elephant.
+
+<details>
+<summary>The answer</summary>
+
+**4,800 watts** for each square meter. A real elephant makes 203, and a real mouse 82. So the giant mouse has to lose 24 times as much heat through its skin as an elephant. It would get far too hot.
+
+</details>
+
+**How sure is your slope?** Leave out one animal at a time, and calculate the slope each time. What is the lowest, and what is the highest?
+
+<details>
+<summary>The answer</summary>
+
+The lowest is **0.67**, without the elephant. The highest is **0.73**, without the shrew. For the other animals, it stays between 0.69 and 0.70. So the animals at the two ends of your line decide the most.
+
+</details>
+
+**Your own animal.** Choose another mammal, and predict its power, its heart rate and its longest life. Then look them up in the database AnAge. How far off are you?
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The mass, the power and the longest life:** [AnAge](https://genomics.senescence.info/species/entry.php?species=Sorex_araneus), the database of animal aging, for example the page of the common shrew.
 - **The heart of the shrew, and why it is special:** [Basic functional properties of the cardiac muscle of the common shrew](https://cob.silverchair.com/jeb/article-pdf/145/1/339/2453777/jexbio_145_1_339.pdf) by Matti Vornanen (1989). What it eats: [Common shrew](https://en.wikipedia.org/wiki/Common_shrew) on Wikipedia.
@@ -253,5 +296,7 @@ The scientist who wrote about this in 1997 also thought that the heart rate only
 - **Kleiber's law, and 3/4:** [Kleiber's law](https://en.wikipedia.org/wiki/Kleiber%27s_law) on Wikipedia.
 - **2/3:** [Mammalian basal metabolic rate is proportional to body mass^(2/3)](https://pmc.ncbi.nlm.nih.gov/articles/PMC153045) by Craig White and Roger Seymour (2003).
 - **About a billion heartbeats:** [Rest heart rate and life expectancy](https://pubmed.ncbi.nlm.nih.gov/9316546/) by Herbert Levine (1997).
+
+This was the last exercise about biology. There is more about bacteria, viruses and medicine in JQuanta Health.
 
 **Next:** [How do bacteria beat an antibiotic?](https://jquanta.dev/health/exercises/docs/level-3/2_bacteria_that_beat_a_drug/bacteria_that_beat_a_drug.html), in JQuanta Health.

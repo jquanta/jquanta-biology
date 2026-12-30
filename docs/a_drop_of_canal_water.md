@@ -2,7 +2,7 @@
 
 **Antonie van Leeuwenhoek lived in Delft, a city full of canals. He put a drop of water under his microscope, and saw that it was alive. How many bacteria are in one drop? And how large does the drop look under a microscope?**
 
-![A drop of water of 5 millimeters looks more than a meter wide when it is magnified 250 times](canal_water.svg)
+![A drop of water, and the little animals that you see in it under a microscope that magnifies 250 times](canal_water.svg)
 
 - **Level:** 1, from about 13 years old
 - **Biology:** bacteria, single-celled animals and the first microscopes
@@ -10,8 +10,6 @@
 - **You get:** a program with all the numbers in it, and the first lines of `main`. You write the methods, and the rest of `main`.
 
 Do [How many blood cells do you make every second?](blood_cells.md) first, if you have never used DJUnits.
-
-Guess first, and write it down: how many bacteria are in one drop of water from a canal? 5? 500? 50,000?
 
 ## The biology: little animals
 
@@ -45,6 +43,8 @@ Water from a canal or a lake is full of life. Here are two examples:
 | `length.format(Length.Unit.mm)` | a text with the length in millimeters. A micrometer is `Length.Unit.mum` |
 
 `BACTERIA_IN_WATER` is a `VolumetricObjectDensity`: things in a volume.
+
+**Guess first:** which part of the drop do the bacteria fill: **about half**, **about a thousandth**, or **less than a hundred-thousandth**?
 
 ## Step 1: count the bacteria
 
@@ -94,7 +94,7 @@ return whole.divide(box).si;
 
 - **Bacteria that fit:** 25 billion.
 - **Slipper animals that fit:** 100,000.
-- **The real bacteria:** 50,000 of the 25 billion places are taken. That is only 1 in 500,000.
+- **The real bacteria:** 50,000 of the 25 billion places are taken. That is only 1 in 500,000, so **less than a hundred-thousandth**.
 
 So the drop is almost empty! For a bacterium, the drop is a sea with somebody else far away.
 
@@ -127,7 +127,7 @@ return real.scaleBy(times);
 ```
 
 - **The drop** is 4.6 mm wide, and looks **1.14 meters** wide. You only see a small part of it at once.
-- **A bacterium** looks half a millimeter long. That is a tiny speck.
+- **A bacterium** looks half a millimeter long. That is a tiny speck, but you can see it.
 - **A slipper animal** looks 5 cm long. Now you can see what it does.
 - **The smallest thing** is 0.28 µm. So a bacterium of 2 µm is large enough to see.
 
@@ -143,7 +143,7 @@ Van Leeuwenhoek wanted to know *how small* his animals were. He had no ruler for
 - **the middle ones:** a large one is 4 times as wide as a middle one.
 - **the small ones:** a middle one is 10 times as wide as a small one.
 
-How many small ones are as big as one grain of sand? Guess first. Then finish `fitInside`, and multiply the three answers.
+How many small ones are as big as one grain of sand? What do you think? Then finish `fitInside`, and multiply the three answers.
 
 <details>
 <summary>Hint: 12 times as wide is not 12 times as big</summary>
@@ -165,7 +165,7 @@ return timesAsWide * timesAsWide * timesAsWide;
 | Middle ones | 110,592 |
 | Small ones | **110,592,000** |
 
-These are the numbers that Van Leeuwenhoek found too. He wrote: more than 110 million. He did it without a computer, and he had never been to a university.
+These are the numbers that Van Leeuwenhoek found too. He wrote: more than 110 million. He did it without a computer. And he wasn't a professor: he had learned to sell cloth.
 
 You can also do it at once: the grain of sand is 12 × 4 × 10 = 480 times as wide as a small one.
 
@@ -195,28 +195,59 @@ Nobody had ever seen these animals, so a million was already hard to believe. If
 
 ## How sure is this?
 
-- **Measured:** about a million bacteria in every milliliter. That is an average for all lakes and rivers. In a dirty canal it can be much more, and in clean water less.
-- **Our choice:** a drop of 50 mm³, the bacterium, and the slipper animal (they are 0.06 to 0.3 mm long). Many bacteria in lakes are smaller than ours.
-- **Left out:** cells are not boxes. Balls and sausages leave holes between them, so fewer than 25 billion would really fit. And water also holds algae, viruses and other small life.
+- **Exact:** the calculation with the grain of sand. You found the same numbers as Van Leeuwenhoek.
+- **From real sources:** about a million bacteria in every milliliter. That is an average for all lakes and rivers. In a dirty canal it can be much more, and in clean water less.
+- **Our choice:** a drop of 50 mm³, the size of the bacterium, and the size of the slipper animal (they are 0.06 to 0.3 mm long). Many bacteria in lakes are smaller than ours.
 
-A sharp image needs more than magnification. A bad lens makes everything large *and* blurry. That is why his lenses were so special.
+**Left out:**
+
+- Cells are not boxes. Balls and sausages leave holes between them, so fewer than 25 billion would really fit.
+- Water also holds algae, viruses and other small life.
+- A sharp image needs more than magnification. A bad lens makes everything large *and* blurry. That is why his lenses were so special.
+
+So 50,000 could also be 5,000 or 500,000. But even then, the drop is almost empty.
 
 ## Extra challenges
 
-- **How long until it's full?** Suppose that the 50,000 bacteria double every 20 minutes, as in [A billion bacteria](a_billion_bacteria.md). When is the drop full? And why does that never happen?
-- **All of the canal.** Take 100 meters of a canal, 10 meters wide and 1.5 meters deep. How many bacteria live in it? Are there more of them than people on Earth?
-- **How wide is his smallest animal?** Suppose that his grain of sand was 0.5 mm wide. How wide were the small ones, in micrometers? Were they bacteria?
+**How long until it's full?** Suppose that the 50,000 bacteria double every 20 minutes, as in [A billion bacteria](a_billion_bacteria.md). When is the drop full? And why does that never happen?
+
+<details>
+<summary>The answer</summary>
+
+After 19 doublings, so **6 hours and 20 minutes**. But there is far too little food in the water for that many. And slipper animals eat them all day long.
+
+</details>
+
+**All of the canal.** Take 100 meters of a canal, 10 meters wide and 1.5 meters deep. How many bacteria live in it? Are there more of them than people on Earth?
+
+<details>
+<summary>The answer</summary>
+
+1500 cubic meters of water, with **1.5 × 10¹⁵** bacteria. That is almost 190,000 for every person on Earth, in one piece of one canal.
+
+</details>
+
+**How wide is his smallest animal?** Suppose that his grain of sand was 0.5 mm wide. How wide were the small ones, in micrometers? Were they bacteria?
+
+<details>
+<summary>The answer</summary>
+
+0.5 mm divided by 480 is **1 micrometer**. That is just as wide as the bacterium in your program. So yes, they probably were.
+
+</details>
 
 Never drink water from a canal, and wash your hands after you touch it.
 
-## Where the numbers come from
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The lake in 1674:** [Perhaps will to many seem incredible](https://lensonleeuwenhoek.net/node/7155) on Lens on Leeuwenhoek.
 - **The grain of sand, the million and the 2,730,000:** [Counting the little animals](https://lensonleeuwenhoek.net/node/6443) on Lens on Leeuwenhoek, about his letters of 1677 and 1680.
-- **His microscopes:** [Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek) on Wikipedia.
+- **His microscopes, and the cloth:** [Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek) on Wikipedia.
 - **A million bacteria in a milliliter:** [BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108497), from a study by William Whitman and others (1998).
 - **The slipper animal:** [Paramecium](https://en.wikipedia.org/wiki/Paramecium) on Wikipedia.
 - **One drop:** [Drop (unit)](https://en.wikipedia.org/wiki/Drop_(unit)) on Wikipedia.
-- **The smallest thing that you can see:** [Naked eye](https://en.wikipedia.org/wiki/Naked_eye) on Wikipedia.
+- **The smallest thing that you can see:** [Naked eye](https://en.wikipedia.org/wiki/Naked_eye) on Wikipedia. It gives an angle. If you hold something 25 centimeters from your eye, that angle is about 0.07 mm.
 
 **Next:** [How does a giraffe get blood to its head?](the_giraffe.md)

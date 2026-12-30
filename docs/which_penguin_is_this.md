@@ -2,7 +2,7 @@
 
 **Scientists caught 344 penguins in Antarctica, and measured their beaks, their wings and their weight. Can your program tell which species it is, from the numbers alone?**
 
-![Three heads of penguins. The Adelie has a black head with a white ring around its eye, and a short beak. The chinstrap has a white face, with a thin black line under its chin. The gentoo has a white stripe over its head and a long, thin, orange beak](penguins.svg)
+![Three heads of penguins. The Adelie has a black head with a white ring around its eye. The chinstrap has a white face, with a thin black line under its chin. The gentoo has a white stripe over its head and a long, thin, orange beak](penguins.svg)
 
 Near Palmer Station, in Antarctica, three kinds of penguins have their nests: Adelies, chinstraps and gentoos. They are close family. If you see one, you know at once which one it is.
 
@@ -14,8 +14,6 @@ Your program can't see. It only gets a line of numbers. And some of those number
 - **You get:** [344 real penguins](https://github.com/jquanta/jquanta-biology/blob/master/src/main/resources/data/antarctica/palmer-station/penguins.csv), from 2007 to 2009
 
 It helps to do [How many wolves can the Veluwe feed?](wolves_of_the_veluwe.md) first.
-
-Guess first: a chinstrap and an Adelie are about equally heavy. What is the best way to tell them apart with a ruler: the wing, the length of the beak, or its thickness?
 
 ## The biology: three species, one coast
 
@@ -32,6 +30,8 @@ This is how the scientists worked. They looked for nests with two parents, and c
 | Mass | A spring scale | 25 or 50 g |
 
 They also took a drop of blood. From the outside, a male and a female look almost the same. The DNA in the blood tells the difference.
+
+**Guess first:** a chinstrap and an Adelie are about equally heavy. What is the best way to tell them apart with a ruler: **the wing**, **the length of the beak** or **the thickness of the beak**?
 
 ## Step 1: who lives where?
 
@@ -110,7 +110,7 @@ Because what if you call a missing mass 0? Then the average is 4,177 grams, and 
 | Chinstrap | 48.8 mm | 18.4 mm | 196 mm | 3,733 g |
 | Gentoo | 47.5 mm | 15.0 mm | 217 mm | 5,076 g |
 
-An Adelie and a chinstrap differ in one thing: the length of the beak. A gentoo is larger, has longer flippers, and a thinner beak.
+An Adelie and a chinstrap differ most in **the length of the beak**: 10 mm. The wings are only 6 mm apart, and that is not much for a wing of 19 centimeters. A gentoo is larger, has longer flippers, and a thinner beak.
 
 </details>
 
@@ -296,28 +296,58 @@ So if somebody shows you one average for everybody, ask what is inside.
 
 And about the answer:
 
+- **Exact:** the averages and the counting.
 - **From real sources:** all sizes, the islands, and males and females.
 - **Our choice:** two limits, and to learn from two years and test with the third one.
-- **Left out:** the file doesn't say which two penguins were a pair. And a penguin on Torgersen is always an Adelie in this file, but your rule doesn't use that.
+
+**Left out:**
+
+- The file doesn't say which two penguins were a pair.
+- A penguin on Torgersen is always an Adelie in this file, but your rule doesn't use that.
+
+Your rule gets 92% right in a year that it had never seen. In another place, or with young penguins, it can be much less.
 
 ## Extra challenges
 
-- **A third limit.** A gentoo has a long flipper *and* a thin beak. Add a limit for the thickness, and let your program find the best one. Try 14 to 20 mm, in steps of 0.5.
-- **The nearest neighbor.** Forget the rules. For every penguin of 2009, find the one in `LEARN` that looks most like it, and copy its species. Take the difference of all four numbers, square them, add them up, and take the root.
-- **A fair neighbor.** A difference of 100 grams is normal, but a difference of 100 millimeters is impossible. So the grams count much too heavily. Turn every number into one between 0, for the smallest penguin in `LEARN`, and 1, for the largest. What happens?
-- **All males.** What if you always say "male" in step 5? How many are right in `TEST`?
+**A third limit.** A gentoo has a long flipper *and* a thin beak. Add a limit for the thickness, and let your program find the best one. Try 14 to 20 mm, in steps of 0.5.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **A third limit:** 17.5 mm. Now 115 of the 119 are right.
-- **The nearest neighbor:** 106 of the 119. That is worse than your simple rule!
-- **A fair neighbor:** all **119** of the 119. The method didn't change, only the scale did. Computers that learn from data often work better if you do this first.
-- **All males:** 59 of 117: about half. So one limit for everybody, with 70, is hardly better than saying the same thing every time.
+17.5 mm. Now **115** of the 119 are right.
 
 </details>
 
-## Where the numbers come from
+**The nearest neighbor.** Forget the rules. For every penguin of 2009, find the one in `LEARN` that looks most like it, and copy its species. Take the difference of all four numbers, square them, add them up, and take the root.
+
+<details>
+<summary>The answer</summary>
+
+**106** of the 119. That is worse than your simple rule!
+
+</details>
+
+**A fair neighbor.** A difference of 100 grams is normal, but a difference of 100 millimeters is impossible. So the grams count much too heavily. Turn every number into one between 0, for the smallest penguin in `LEARN`, and 1, for the largest. What happens?
+
+<details>
+<summary>The answer</summary>
+
+All **119** of the 119! The method didn't change, only the scale did. Computers that learn from data often work better if you do this first.
+
+</details>
+
+**All males.** What if you always say "male" in step 5? How many are right in `TEST`?
+
+<details>
+<summary>The answer</summary>
+
+59 of 117: about **half**. So one limit for everybody, with 70, is hardly better than saying the same thing every time.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - The penguins: Kristen Gorman, Tony Williams and William Fraser, [Ecological sexual dimorphism and environmental variability within a community of Antarctic penguins](https://doi.org/10.1371/journal.pone.0090081), PLOS ONE, 2014. They measured them for the [Palmer Station Long Term Ecological Research Program](https://pallter.marine.rutgers.edu/). How they measured is in the same article.
 - The file: [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/), by Allison Horst, Alison Hill and Kristen Gorman. Everybody may use it (CC0). [What we changed](https://github.com/jquanta/jquanta-biology/blob/master/src/main/resources/data/antarctica/palmer-station/SOURCE.md) is next to the file.

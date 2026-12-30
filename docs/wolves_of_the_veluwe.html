@@ -174,8 +174,6 @@ territories</li>
 chart, and your own unit in DJUnits</li>
 <li><strong>You get:</strong> an empty file</li>
 </ul>
-<p>Guess first: how many packs of wolves can live on the Veluwe? 2, 7,
-20 or 50?</p>
 <h2 id="the-biology-predators-and-prey">The biology: predators and
 prey</h2>
 <p>Wolves are <em>predators</em>: they hunt other animals, their
@@ -202,6 +200,10 @@ that half of the roe deer are does, so the herd grows by 35%.</li>
 </ul>
 <p>Wolves can eat the new animals. If they eat more than that, the herd
 gets smaller every year.</p>
+<p><strong>Guess first:</strong> how many packs of wolves can the deer
+and the wild boar of the Veluwe feed: about <strong>5</strong>,
+<strong>20</strong> or <strong>50</strong>? And do you think that there
+are really that many?</p>
 <h2 id="step-1-how-much-prey-is-there">Step 1: how much prey is
 there?</h2>
 <p>The Veluwe is about 1,100 km². In the spring of 2025, people counted
@@ -225,8 +227,10 @@ And how many is that on the whole Veluwe?</li>
 and that is a very small number for deer. So make your own unit, &quot;per
 square kilometer&quot;. A square kilometer is a million square meters, so one
 per km² is 0.000001 per m²:</p>
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> <span class="dt">final</span> ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span> PER_KM2 <span class="op">=</span> <span class="op">(</span>ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">)</span> ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">per_m2</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        <span class="op">.</span><span class="fu">deriveUnit</span><span class="op">(</span><span class="st">&quot;/km2&quot;</span><span class="op">,</span> <span class="st">&quot;per square kilometer&quot;</span><span class="op">,</span> <span class="fl">1e-6</span><span class="op">,</span> UnitSystem<span class="op">.</span><span class="fu">SI_DERIVED</span><span class="op">);</span></span></code></pre></div>
+<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">static</span> <span class="dt">final</span> ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span> PER_KM2 <span class="op">=</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span>ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">)</span> ArealObjectDensity<span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">per_m2</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>                <span class="op">.</span><span class="fu">deriveUnit</span><span class="op">(</span><span class="st">&quot;/km2&quot;</span><span class="op">,</span> <span class="st">&quot;per square kilometer&quot;</span><span class="op">,</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>                        <span class="fl">1e-6</span><span class="op">,</span> UnitSystem<span class="op">.</span><span class="fu">SI_DERIVED</span><span class="op">);</span></span></code></pre></div>
 <p>You need <code>import org.djunits.unit.system.UnitSystem;</code>. Now
 <code>new ArealObjectDensity(2.24, PER_KM2)</code> works, and so does
 <code>density.format(PER_KM2)</code>.</p>
@@ -328,7 +332,8 @@ How many is that together, and per km²?</li>
 <ol type="1">
 <li>547 red deer, 3,136 wild boar and 862 roe deer. Together 4,545 new
 animals a year, or 4.13 per km².</li>
-<li>4,545 / 212 = 21.5 packs, or 107 wolves.</li>
+<li>4,545 ÷ 212 = <strong>21.5 packs</strong>, or 107 wolves. So about
+<strong>20</strong> was the best guess.</li>
 </ol>
 <p>Most of the food is wild boar, because they have the most young. That
 fits the droppings: 60% wild boar.</p>
@@ -426,8 +431,8 @@ for each wolf?</li>
 <summary>The answer</summary>
 
 <ol type="1">
-<li>The space. The food is enough for about 21 packs, but only 5 to 7
-territories fit.</li>
+<li><strong>The space.</strong> The food is enough for about 21 packs,
+but only 5 to 7 territories fit.</li>
 <li>1,482 animals, which is 33% of the 4,545 new animals.</li>
 <li>0.032 wolves per km², and 191 prey animals for each wolf.</li>
 </ol>
@@ -568,47 +573,102 @@ attack, what the damage costs, how many deer and boar are shot by
 hunters, and how often people meet a wolf.</p>
 <h2 id="how-sure-is-this">How sure is this?</h2>
 <ul>
-<li><strong>Measured:</strong> the spring counts, the roe deer per
-hectare, how much wolves eat and kill in Poland, the sizes of
-territories, and the number of packs.</li>
+<li><strong>From real sources:</strong> the spring counts, the roe deer
+per hectare, how much wolves eat and kill in Poland, the sizes of
+territories, and the number of packs. But counts are never exact. Since
+the wolves came, people see deer less often, so they may miss some.</li>
 <li><strong>Our choice:</strong> 1,100 km² for the Veluwe (Wikipedia
 also gives 912 km²), half of the roe deer are does, 130% for the wild
-boar, 5 wolves in every pack, and that wolves on the Veluwe eat as much
-as wolves in Poland. We also put all prey together in one group, even
-though wild boar grow much faster than red deer.</li>
-<li><strong>Left out:</strong> hunting, deer and boar killed by cars,
-and fallow deer (only 293 were counted in 2025). Also sheep and other
-farm animals, young wolves that live alone, and animals that wolves kill
-but don&#39;t eat. Wolves eat mostly young animals. Counts are never exact:
-since the wolves came, deer are seen less often, so some may be missed.
-And some packs are bigger than 5: the pack on the Kroondomein Het Loo
-had 10 to 13 wolves in spring.</li>
+boar, and 5 wolves in every pack. The pack on the Kroondomein Het Loo
+had 10 to 13 wolves in spring. We also chose that wolves on the Veluwe
+eat as much as wolves in Poland, and we put all prey together in one
+group, although wild boar grow much faster than red deer.</li>
 </ul>
-<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>Left out:</strong></p>
 <ul>
-<li><strong>A year without acorns.</strong> After a year with few
-acorns, wild boar can have almost no young. Use 0% for the wild boar.
-How many packs can the food feed now? Compare that with the 7 real
-packs.</li>
-<li><strong>A year with many acorns.</strong> Use 200% for the wild
-boar. How many packs now?</li>
-<li><strong>Big packs.</strong> Use 13 wolves per pack, as on the
+<li>Hunting, and deer and boar that are killed by cars.</li>
+<li>Fallow deer. Only 293 were counted in 2025.</li>
+<li>Sheep and other farm animals, and animals that wolves kill but don&#39;t
+eat.</li>
+<li>Young wolves that live alone.</li>
+</ul>
+<p>So &quot;21.5 packs&quot; is not exact at all. With other acorns or larger
+packs, it can be 7 or 29. But in a normal year, with normal packs, the
+space runs out long before the food.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>A year without acorns.</strong> After a year with few acorns,
+wild boar can have almost no young. Use 0% for the wild boar. How many
+packs can the food feed now? Compare that with the 7 real packs.</p>
+<details>
+<summary>The answer</summary>
+
+<p>Only 1,409 animals are born, enough for <strong>6.7 packs</strong>.
+The 7 real packs eat 105% of that, so the herds get a little smaller.
+One such year is no problem. Many of them in a row would be.</p>
+</details>
+
+<p><strong>A year with many acorns.</strong> Use 200% for the wild boar.
+How many packs now?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>29.4 packs</strong>. So the food of the wolves depends on the
+trees!</p>
+</details>
+
+<p><strong>Big packs.</strong> Use 13 wolves per pack, as on the
 Kroondomein Het Loo. How many packs can the food feed? And which part of
-the new animals do 7 of those packs eat?</li>
-<li><strong>Three herds.</strong> Make the model of step 4 with three
+the new animals do 7 of those packs eat?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>8.3 packs</strong>, and 7 of them eat <strong>85%</strong> of
+the new animals. So &quot;how many packs&quot; is only half of the question. You
+also have to know how large they are.</p>
+</details>
+
+<p><strong>Three herds.</strong> Make the model of step 4 with three
 separate herds, each with its own growth. Let the wolves take 60% of
 their prey from the wild boar, 18% from the red deer and 16% from the
-roe deer. Which herd is gone first with 25 packs?</li>
-<li><strong>More than a hundred wolves.</strong> The province counts
-more than 100 wolves on the Veluwe. Use 100 wolves instead of 7 packs of
-5 in step 6. Which part of the new animals do they eat now? Why could
-the real part be lower? Think of the pups.</li>
-<li><strong>The real wolves in a chart.</strong> Put the table of the
+roe deer. Which herd is gone first with 25 packs?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>The red deer</strong>, after 4 years. The wild boar are gone
+after 6 years, and the roe deer stay.</p>
+<p>The red deer can feed only 14.3 packs, the wild boar 24.7, and the
+roe deer 25.5. If you put all animals together, as in step 4, you don&#39;t
+see that. A total can hide that one of its parts is in trouble.</p>
+</details>
+
+<p><strong>More than a hundred wolves.</strong> The province counts more
+than 100 wolves on the Veluwe. Use 100 wolves instead of 7 packs of 5 in
+step 6. Which part of the new animals do they eat now? Why could the
+real part be lower? Think of the pups.</p>
+<details>
+<summary>The answer</summary>
+
+<p>4,234 animals: <strong>93%</strong> of the new ones. But in a count
+of all wolves, many are pups, and those eat less than an adult. The 5.58
+kg a day is for an average wolf in Poland.</p>
+</details>
+
+<p><strong>The real wolves in a chart.</strong> Put the table of the
 real wolves in a <code>SimpleChart</code>, with one line for the wolves
 found by DNA and one for the attacks. By how many percent did each grow
-every year from 2021 to 2025? Do they grow at the same speed?</li>
-</ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+every year from 2021 to 2025? Do they grow at the same speed?</p>
+<details>
+<summary>The answer</summary>
+
+<p>The wolves grew by <strong>54%</strong> a year, and the attacks by
+<strong>76%</strong> a year. So the attacks grew faster. The table
+doesn&#39;t tell you why. Which reasons can you think of, and how could you
+check them?</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>The Veluwe:</strong> <a href="https://en.wikipedia.org/wiki/Veluwe">Veluwe</a> on
 Wikipedia.</li>

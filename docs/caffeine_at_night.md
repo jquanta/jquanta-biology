@@ -9,8 +9,6 @@
 - **Java:** small methods, a power, a logarithm, a chart, and your own unit in DJUnits
 - **You get:** an empty file
 
-Guess first: which part of the caffeine is left after 7 hours? Nothing, a tenth, a third, or a half?
-
 ## The biology: half, and half again
 
 Caffeine keeps you awake. In your body, it goes to almost every place with water in it, also to your brain. Your liver breaks it down.
@@ -19,9 +17,11 @@ The liver doesn't break down the same *amount* every hour, but the same *part*. 
 
 | Drink | Caffeine |
 |---|---|
-| A cup of coffee, 125 mL | 85 mg |
+| A cup of coffee, 125 mL | 60 mg |
 | A can of energy drink, 250 mL | 80 mg |
 | A can of cola, 330 mL | 33 mg |
+
+**Guess first:** which part of the caffeine is left after 7 hours: about **a tenth**, **a third** or **a half**?
 
 ## Step 1: count in halves
 
@@ -34,12 +34,12 @@ Work in `src/main/java/jquanta/biology/exercises/level2/CaffeineAtNight.java`. U
 
 | Time | Caffeine left |
 |---|---|
-| 16:00 | 85 mg |
-| 20:00 | 42.5 mg |
-| 0:00 | 21.3 mg |
-| 4:00 | 10.6 mg |
-| 8:00 | 5.3 mg |
-| 12:00 | 2.7 mg |
+| 16:00 | 60 mg |
+| 20:00 | 30 mg |
+| 0:00 | 15 mg |
+| 4:00 | 7.5 mg |
+| 8:00 | 3.8 mg |
+| 12:00 | 1.9 mg |
 
 At breakfast, there is still some of yesterday's coffee in you.
 
@@ -67,13 +67,13 @@ How many half-lives is it? Divide a `Duration` by a `Duration`, and take the `.s
 
 | Drink | Left at 23:00 |
 |---|---|
-| Coffee | 25.3 mg |
+| Coffee | 17.8 mg |
 | Energy drink | 23.8 mg |
 | Cola | 9.8 mg |
 
-So **30%** is left, for every drink.
+So **30%** is left, for every drink. That is almost **a third**.
 
-For the coffee, it is 7.5 mg with a half-life of 2 hours, and 46.3 mg with 8 hours. That is six times as much, after the same cup! So one person sleeps well after a coffee, and another one lies awake.
+For the coffee, it is 5.3 mg with a half-life of 2 hours, and 32.7 mg with 8 hours. That is six times as much, after the same cup! So one person sleeps well after a coffee, and another one lies awake.
 
 </details>
 
@@ -84,7 +84,7 @@ Draw the caffeine of the coffee from 16:00 until 8:00 the next morning, with `Si
 <details>
 <summary>What the chart should look like</summary>
 
-![Three curves that start at 85 mg. They go down fast at first, and then more and more slowly. After 16 hours, about 0, 5 and 21 mg is left](caffeine_chart.png)
+![Three curves that start at 60 mg. They go down fast at first, and then more and more slowly. After 16 hours, about 0, 4 and 15 mg is left](caffeine_chart.png)
 
 This is called *exponential decay*. It goes fast at first, when there is a lot, and then slower and slower. In [A billion bacteria](a_billion_bacteria.md), you saw the opposite: doubling instead of halving.
 
@@ -120,9 +120,9 @@ You need `import org.djunits.unit.system.UnitSystem;`. Now `density.format(MG_PE
 | | 40 kg | 80 kg |
 |---|---|---|
 | Body water with caffeine | 24 L | 48 L |
-| At 16:00 | 3.5 mg/L | 1.8 mg/L |
-| At 23:00 | 1.05 mg/L | 0.53 mg/L |
-| Caffeine for each kilogram | 2.1 mg | 1.1 mg |
+| At 16:00 | 2.5 mg/L | 1.25 mg/L |
+| At 23:00 | 0.74 mg/L | 0.37 mg/L |
+| Caffeine for each kilogram | 1.5 mg | 0.75 mg |
 
 With half the mass, you get twice the concentration. So the same cup works twice as strongly in a small body.
 
@@ -133,9 +133,13 @@ The European food safety authority, EFSA, gives two limits. About 1.4 mg for eac
 <details>
 <summary>The answer</summary>
 
-One coffee is 2.1 mg for each kilogram of the person of 40 kg. That is above 1.4, so it can disturb sleep. A second cup makes it 4.3 mg for each kilogram, which is more than the limit of 3 for a whole day.
+For the person of 40 kg, one coffee is 1.5 mg for each kilogram. That is just above 1.4, so close to bedtime it can disturb their sleep. A second cup makes it 3 mg for each kilogram: exactly the limit for a whole day. The person of 80 kg gets half of that.
 
-The Dutch nutrition center says: no drinks with a lot of caffeine if you are younger than 13, and at most one a day if you are 13 to 18.
+The Dutch nutrition center gives this advice:
+
+- **From 9 to 13 years old:** at most one cup of coffee a day.
+- **From 14 to 18 years old:** at most one or two cups a day.
+- **Cola and energy drinks:** better not, or only as an exception.
 
 </details>
 
@@ -146,7 +150,7 @@ Suppose that you want at most 10 mg left at 23:00. What is the latest time for y
 <details>
 <summary>Hint: turn it around</summary>
 
-How many times must you halve 85 mg to get 10 mg? That is a question for a logarithm:
+How many times must you halve 60 mg to get 10 mg? That is a question for a logarithm:
 
 **number of halvings = log(start ÷ goal) ÷ log(2)**
 
@@ -159,30 +163,63 @@ You can also let your program search, in steps of a minute.
 <details>
 <summary>The answer</summary>
 
-- **Coffee:** it takes 12.3 hours, so drink it before **10:39** in the morning.
+- **Coffee:** it takes 10.3 hours, so drink it before **12:40**.
 - **Cola:** it takes 6.9 hours, so drink it before **16:07**.
 
-The coffee has only 2.6 times as much caffeine as the cola. But you need it 5.5 hours earlier.
+The coffee has 1.8 times as much caffeine as the cola, so you have to drink it almost 3.5 hours earlier. And twice as much caffeine always costs you exactly one half-life: 4 hours.
 
 </details>
 
 ## How sure is this?
 
-- **Measured:** the caffeine in the drinks, on average. One cup of coffee can have up to 180 mg. Also the half-life of about 4 hours, in healthy adults.
+- **Exact:** the halving. With a half-life of 4 hours, 30% is left after 7 hours, for every drink.
+- **From real sources:** the caffeine in the drinks and the half-life, both on average. A cup can have more or less: it depends on the beans, the machine and the size. A mug of 250 mL already has 120 mg.
 - **Our choice:** 0.6 liters for each kilogram. In one study, the caffeine of adults spread through 37 liters. With our 0.6, that fits somebody of 62 kg. The 10 mg of step 5 is our choice too. It is not a medical limit.
-- **Left out:** the caffeine is not in your body at once. It takes up to 45 minutes before your gut has let it all in. So the real line starts at 0, goes up fast, and then comes down. And how badly you sleep doesn't only depend on the milligrams.
+
+**Left out:**
+
+- The caffeine is not in your body at once. It takes up to 45 minutes before your gut has let it all in.
+- How badly you sleep doesn't only depend on the milligrams.
+
+The half-life makes the biggest difference. In one person, 9% of the coffee is left at 23:00, and in another one 55%. So your program can't tell you how *you* will sleep.
 
 ## Extra challenges
 
-- **Three coffees.** Somebody drinks a coffee at 8:00, at 12:00 and at 16:00. How much caffeine is in their body at 23:00? Draw the whole day in a chart.
-- **Every day the same.** Drink one coffee every day at 16:00, for two weeks. Does the caffeine pile up? Try it with a half-life of 4 hours, and with one of 15 hours, which pregnant women can have.
-- **The first 45 minutes.** Let the caffeine come in slowly, in steps of one minute, while the liver already breaks it down. How high is the top of the line now?
+**Three coffees.** Somebody drinks a coffee at 8:00, at 12:00 and at 16:00. How much caffeine is in their body at 23:00? Draw the whole day in a chart.
+
+<details>
+<summary>The answer</summary>
+
+**31 mg**. The most is in their body right after the last cup: 60 + 30 + 15 = 105 mg.
+
+</details>
+
+**Every day the same.** Drink one coffee every day at 16:00, for two weeks. Does the caffeine pile up? Try it with a half-life of 4 hours, and with one of 15 hours, which pregnant women can have.
+
+<details>
+<summary>The answer</summary>
+
+- **4 hours:** no. After a day, almost nothing is left. The top is 61 mg every day, instead of 60.
+- **15 hours:** yes. The top climbs to about **90 mg** within a week. But then it stops! With more caffeine in the body, the liver breaks down more every day, until that is just as much as one cup.
+
+</details>
+
+**The first 45 minutes.** Let the caffeine come in slowly, in steps of one minute, while the liver already breaks it down. How high is the top of the line now?
+
+<details>
+<summary>The answer</summary>
+
+**56 mg** instead of 60, after 45 minutes. At 23:00, 19 mg is left instead of 17.8. So this doesn't change much.
+
+</details>
 
 You don't need to drink anything for this exercise. The program does it for you.
 
-## Where the numbers come from
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
 
-- **The caffeine in the drinks, and the Dutch advice:** [Factsheet Caffeine](https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/VC_FSheet%20Caffeine_ENG_def%20LR-2.pdf), Netherlands Nutrition Centre. It gives 18 mg for a glass of cola of 180 mL, so a can of 330 mL has 33 mg.
+## Where this comes from
+
+- **The caffeine in the drinks, and the Dutch advice:** [Cafeïne](https://www.voedingscentrum.nl/encyclopedie/cafeine.aspx), Voedingscentrum, the nutrition center of the Netherlands. It gives 20 mg for a glass of cola of 200 mL, so a can of 330 mL has 33 mg.
 - **The half-life:** [EFSA explains caffeine](https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf), European Food Safety Authority (2015).
 - **The two limits:** [Caffeine](https://www.efsa.europa.eu/en/topics/topic/caffeine), European Food Safety Authority.
 - **The 37 liters:** [Effects of moderate exercise on the pharmacokinetics of caffeine](https://pubmed.ncbi.nlm.nih.gov/2060565/) (1991), with 12 volunteers. It also found a half-life of 4 hours at rest.

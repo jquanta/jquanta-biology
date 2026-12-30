@@ -11,8 +11,6 @@
 
 Do [How many blood cells do you make every second?](blood_cells.md) first, if you have never used DJUnits.
 
-Guess first, and write it down: how many watts does your brain use? 2? 20? 200?
-
 ## The biology: an expensive organ
 
 Your brain never stops. Even when you sleep, its cells send signals to each other all the time, and that costs energy. Your brain gets almost all of that energy from one kind of sugar: *glucose*. Your blood brings it in. The brain can store only a little glucose itself, so it needs a fresh supply all day. When you sit still and haven't eaten, your brain takes about 60% of the glucose in your blood.
@@ -41,6 +39,8 @@ Scientists measured how much glucose the brain takes up, from babies to adults. 
 | `power.scaleBy(0.2)` | a `Power` that is 0.2 times as big |
 
 A watt is one joule per second. A lamp of 60 watts uses 60 joules every second.
+
+**Guess first:** when does your brain take the largest part of all the energy that your body uses at rest: when you are **a baby**, **4 years old**, or **an adult**?
 
 ## Step 1: your body at rest
 
@@ -165,8 +165,11 @@ return energy.divide(power);
 ```
 
 ```java
-System.out.println("One sugar cube lasts " + howLong(energyIn(SUGAR_CUBE), brain).format(Duration.Unit.min));
-System.out.printf("Sugar cubes in a day: %.1f%n", BRAIN_GLUCOSE.divide(SUGAR_CUBE).si());
+Duration one = howLong(energyIn(SUGAR_CUBE), brain);
+System.out.println("One sugar cube lasts "
+        + one.format(Duration.Unit.min));
+System.out.printf("Sugar cubes in a day: %.1f%n",
+        BRAIN_GLUCOSE.divide(SUGAR_CUBE).si());
 System.out.printf("LED lamps: %.1f%n", brain.divide(LED_LAMP).si());
 ```
 
@@ -190,11 +193,13 @@ The program also has the numbers for boys and girls from 0 to 15 years old. `BOY
 <summary>Hint: a loop and a chart</summary>
 
 ```java
-SimpleChart chart = new SimpleChart("How much of your resting energy goes to your brain?");
+SimpleChart chart = new SimpleChart(
+        "How much of your resting energy goes to your brain?");
 chart.setXAxis("Age (years)");
 chart.setYAxis("Brain (% of the resting energy)");
 for (int age = 0; age < BOYS_GLUCOSE.length; age++) {
-    chart.addPoint("Boys", age, brainShare(BOYS_GLUCOSE[age], BOYS_RESTING[age]));
+    chart.addPoint("Boys", age,
+            brainShare(BOYS_GLUCOSE[age], BOYS_RESTING[age]));
 }
 chart.show();
 ```
@@ -207,7 +212,8 @@ Add the girls in the same loop.
 <summary>The answer</summary>
 
 ```java
-return percent(powerOf(energyIn(glucosePerDay)), powerOf(restingPerDay));
+return percent(powerOf(energyIn(glucosePerDay)),
+        powerOf(restingPerDay));
 ```
 
 | Age | Boys | Girls |
@@ -217,9 +223,11 @@ return percent(powerOf(energyIn(glucosePerDay)), powerOf(restingPerDay));
 | 4 | **66%** | **65%** |
 | 13 | 33% | 35% |
 
-An adult man uses 19% (step 2). A child of 4 uses **two thirds** of their resting energy for their brain! Its brain is not much bigger than yours, but it is busy building: it makes many more connections between its cells than it will need later. While you grow up, it removes the ones you don't use.
+An adult man uses 19% (step 2). A child of **4 years old** uses **two thirds** of their resting energy for their brain! Their brain is not much bigger than yours, but it is busy building: it makes many more connections between its cells than it will need later. While you grow up, it removes the ones you don't use.
 
 At 1 year old, the line goes down. In that year, a baby's body grows very fast, so the rest of the body needs more of the energy.
+
+The scientists saw something else as well. Children grow slowest at just the age when their brain needs the most energy. It looks as if the body has to wait for the brain.
 
 </details>
 
@@ -241,23 +249,50 @@ At 5 years old, it's **30 watts**: almost twice as much as an adult. At 13, it's
 
 ## How sure is this?
 
-The scientists measured the glucose with brain scans, in children and adults of different ages. They drew a smooth line through those measurements, and the numbers in your program come from that line. The resting energy was not measured in the same children: it comes from formulas that use age and mass.
+- **From real sources:** the glucose and the energy at rest. Scientists measured the glucose with brain scans, in children and adults of different ages. They drew a smooth line through those measurements, and the numbers in your program come from that line. The energy at rest was not measured in the same children: it comes from formulas that use age and mass.
+- **Our choice:** a sugar cube of 4 grams (they are 3 to 5 grams), and an LED lamp of 8.5 watts.
 
-Not all the glucose is burned for energy. The brain also builds with some of it. So the real watts are a bit lower than your program says.
+**Left out:**
 
-We chose a few numbers ourselves: a sugar cube of 4 grams (they are 3 to 5 grams), and an LED lamp of 8.5 watts. And a sugar cube is not pure glucose, but another sugar. Your body splits it into glucose and *fructose*.
+- The brain doesn't burn all of its glucose. It also builds with some of it. So the real watts are a bit lower than your program says.
+- A sugar cube is not pure glucose, but another sugar. Your body splits it into glucose and *fructose*.
 
 So is it exactly 15.99682667 watts? No. "About 16 watts for an adult, more for a child" is an honest answer. And no two people are the same.
 
 ## Extra challenges
 
-- **A woman.** An adult woman in the same study has a body of 51.1 kg, a brain of 1310 g, a resting energy of 1243.4 kcal a day, and her brain takes up 80.2 g of glucose a day. Calculate the watts and the two percentages. Why is her percentage higher?
-- **A hard test.** When you think hard, the blood flow in a part of your brain changes by 5% or less. Suppose that your whole brain used 5% more during a test of one hour. How many kcal is that extra, and how many grams of glucose? Use `power.multiply(duration)`. Does thinking hard make you hungry?
-- **Your breakfast.** Look at the label of something you eat for breakfast, and find the kcal of one serving. How many hours could that keep your brain going?
+**A woman.** An adult woman in the same study has a body of 51.1 kg, a brain of 1310 g, a resting energy of 1243.4 kcal a day, and her brain takes up 80.2 g of glucose a day. Calculate the watts and the two percentages. Why is her percentage higher?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
 
-- **The glucose and the resting energy:** tables S1 and S2 of [Metabolic costs and evolutionary implications of human brain development](https://doi.org/10.1073/pnas.1323099111) by Christopher Kuzawa and others (2014), also for the 3.72 kcal per gram and the extra connections. It also says that the brain of an adult man uses 19.1%, the same as your program.
+Her brain uses **14.4 watts**. That is 24.0% of her power at rest, and her brain is 2.6% of her mass. Her brain is a bit smaller than his, but the rest of her body is *much* smaller. So her brain is a larger part of the whole.
+
+</details>
+
+**A hard test.** When you think hard, the blood flow in a part of your brain changes by 5% or less. Suppose that your whole brain used 5% more during a test of one hour. How many kcal is that extra, and how many grams of glucose? Use `power.multiply(duration)`. Does thinking hard make you hungry?
+
+<details>
+<summary>The answer</summary>
+
+0.69 kcal extra, or **0.19 grams** of glucose. That is about a twentieth of a sugar cube. So if you are hungry after a test, it isn't because of the energy that your brain used.
+
+</details>
+
+**Your breakfast.** Look at the label of something you eat for breakfast, and find the kcal of one serving. How many hours could that keep your brain going?
+
+<details>
+<summary>The answer</summary>
+
+Your brain needs almost 14 kcal in an hour. So a breakfast of 200 kcal would last for **14.5 hours**. But the rest of your body wants to eat as well!
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
+
+- **The glucose and the resting energy:** tables S1 and S2 of [Metabolic costs and evolutionary implications of human brain development](https://doi.org/10.1073/pnas.1323099111) by Christopher Kuzawa and others (2014), also for the 3.72 kcal per gram, the extra connections, and how slowly children grow. It also says that the brain of an adult man uses 19.1%, the same as your program.
 - **The brain:** [Human brain](https://en.wikipedia.org/wiki/Human_brain) on Wikipedia: 2% of your mass, up to 20% of your energy, the 60% of your blood glucose and the small store.
 - **10 times, and 5% or less:** [Appraising the brain's energy budget](https://doi.org/10.1073/pnas.172399499) by Marcus Raichle and Debra Gusnard (2002).
 - **The sugar cube:** [Sugar cube](https://en.wikipedia.org/wiki/Sugar_cube) on Wikipedia.

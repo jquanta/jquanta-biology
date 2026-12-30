@@ -9,8 +9,6 @@
 - **Java:** small methods, a loop over the years, a chart, and your own unit in DJUnits
 - **You get:** an empty file
 
-Guess first: how many packs of wolves can live on the Veluwe? 2, 7, 20 or 50?
-
 ## The biology: predators and prey
 
 Wolves are *predators*: they hunt other animals, their *prey*. A wolf lives in a *pack*, which is a family: two parents and their young. A pack has 5 wolves on average, but it can be anything from 2 to 9. The young leave when they are 1 or 2 years old, and look for a place of their own.
@@ -26,6 +24,8 @@ Every spring, people count the deer and the boar. After that, the young are born
 - **roe deer:** a doe raises 0.7 young a year. We say that half of the roe deer are does, so the herd grows by 35%.
 
 Wolves can eat the new animals. If they eat more than that, the herd gets smaller every year.
+
+**Guess first:** how many packs of wolves can the deer and the wild boar of the Veluwe feed: about **5**, **20** or **50**? And do you think that there are really that many?
 
 ## Step 1: how much prey is there?
 
@@ -43,8 +43,10 @@ Work in `src/main/java/jquanta/biology/exercises/level2/VeluweWolves.java`.
 DJUnits has a quantity for "things per area": `ArealObjectDensity`. Its only unit is "per square meter", and that is a very small number for deer. So make your own unit, "per square kilometer". A square kilometer is a million square meters, so one per km² is 0.000001 per m²:
 
 ```java
-static final ArealObjectDensity.Unit PER_KM2 = (ArealObjectDensity.Unit) ArealObjectDensity.Unit.per_m2
-        .deriveUnit("/km2", "per square kilometer", 1e-6, UnitSystem.SI_DERIVED);
+static final ArealObjectDensity.Unit PER_KM2 =
+        (ArealObjectDensity.Unit) ArealObjectDensity.Unit.per_m2
+                .deriveUnit("/km2", "per square kilometer",
+                        1e-6, UnitSystem.SI_DERIVED);
 ```
 
 You need `import org.djunits.unit.system.UnitSystem;`. Now `new ArealObjectDensity(2.24, PER_KM2)` works, and so does `density.format(PER_KM2)`.
@@ -116,7 +118,7 @@ The wolves may eat the new animals of each year, but not more.
 <summary>The answer</summary>
 
 1. 547 red deer, 3,136 wild boar and 862 roe deer. Together 4,545 new animals a year, or 4.13 per km².
-2. 4,545 / 212 = 21.5 packs, or 107 wolves.
+2. 4,545 ÷ 212 = **21.5 packs**, or 107 wolves. So about **20** was the best guess.
 
 Most of the food is wild boar, because they have the most young. That fits the droppings: 60% wild boar.
 
@@ -201,7 +203,7 @@ Two `ArealObjectDensity`s divided by each other give a `Dimensionless`: the area
 <details>
 <summary>The answer</summary>
 
-1. The space. The food is enough for about 21 packs, but only 5 to 7 territories fit.
+1. **The space.** The food is enough for about 21 packs, but only 5 to 7 territories fit.
 2. 1,482 animals, which is 33% of the 4,545 new animals.
 3. 0.032 wolves per km², and 191 prey animals for each wolf.
 
@@ -247,20 +249,79 @@ Some things to know about these numbers:
 
 ## How sure is this?
 
-- **Measured:** the spring counts, the roe deer per hectare, how much wolves eat and kill in Poland, the sizes of territories, and the number of packs.
-- **Our choice:** 1,100 km² for the Veluwe (Wikipedia also gives 912 km²), half of the roe deer are does, 130% for the wild boar, 5 wolves in every pack, and that wolves on the Veluwe eat as much as wolves in Poland. We also put all prey together in one group, even though wild boar grow much faster than red deer.
-- **Left out:** hunting, deer and boar killed by cars, and fallow deer (only 293 were counted in 2025). Also sheep and other farm animals, young wolves that live alone, and animals that wolves kill but don't eat. Wolves eat mostly young animals. Counts are never exact: since the wolves came, deer are seen less often, so some may be missed. And some packs are bigger than 5: the pack on the Kroondomein Het Loo had 10 to 13 wolves in spring.
+- **From real sources:** the spring counts, the roe deer per hectare, how much wolves eat and kill in Poland, the sizes of territories, and the number of packs. But counts are never exact. Since the wolves came, people see deer less often, so they may miss some.
+- **Our choice:** 1,100 km² for the Veluwe (Wikipedia also gives 912 km²), half of the roe deer are does, 130% for the wild boar, and 5 wolves in every pack. The pack on the Kroondomein Het Loo had 10 to 13 wolves in spring. We also chose that wolves on the Veluwe eat as much as wolves in Poland, and we put all prey together in one group, although wild boar grow much faster than red deer.
+
+**Left out:**
+
+- Hunting, and deer and boar that are killed by cars.
+- Fallow deer. Only 293 were counted in 2025.
+- Sheep and other farm animals, and animals that wolves kill but don't eat.
+- Young wolves that live alone.
+
+So "21.5 packs" is not exact at all. With other acorns or larger packs, it can be 7 or 29. But in a normal year, with normal packs, the space runs out long before the food.
 
 ## Extra challenges
 
-- **A year without acorns.** After a year with few acorns, wild boar can have almost no young. Use 0% for the wild boar. How many packs can the food feed now? Compare that with the 7 real packs.
-- **A year with many acorns.** Use 200% for the wild boar. How many packs now?
-- **Big packs.** Use 13 wolves per pack, as on the Kroondomein Het Loo. How many packs can the food feed? And which part of the new animals do 7 of those packs eat?
-- **Three herds.** Make the model of step 4 with three separate herds, each with its own growth. Let the wolves take 60% of their prey from the wild boar, 18% from the red deer and 16% from the roe deer. Which herd is gone first with 25 packs?
-- **More than a hundred wolves.** The province counts more than 100 wolves on the Veluwe. Use 100 wolves instead of 7 packs of 5 in step 6. Which part of the new animals do they eat now? Why could the real part be lower? Think of the pups.
-- **The real wolves in a chart.** Put the table of the real wolves in a `SimpleChart`, with one line for the wolves found by DNA and one for the attacks. By how many percent did each grow every year from 2021 to 2025? Do they grow at the same speed?
+**A year without acorns.** After a year with few acorns, wild boar can have almost no young. Use 0% for the wild boar. How many packs can the food feed now? Compare that with the 7 real packs.
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+Only 1,409 animals are born, enough for **6.7 packs**. The 7 real packs eat 105% of that, so the herds get a little smaller. One such year is no problem. Many of them in a row would be.
+
+</details>
+
+**A year with many acorns.** Use 200% for the wild boar. How many packs now?
+
+<details>
+<summary>The answer</summary>
+
+**29.4 packs**. So the food of the wolves depends on the trees!
+
+</details>
+
+**Big packs.** Use 13 wolves per pack, as on the Kroondomein Het Loo. How many packs can the food feed? And which part of the new animals do 7 of those packs eat?
+
+<details>
+<summary>The answer</summary>
+
+**8.3 packs**, and 7 of them eat **85%** of the new animals. So "how many packs" is only half of the question. You also have to know how large they are.
+
+</details>
+
+**Three herds.** Make the model of step 4 with three separate herds, each with its own growth. Let the wolves take 60% of their prey from the wild boar, 18% from the red deer and 16% from the roe deer. Which herd is gone first with 25 packs?
+
+<details>
+<summary>The answer</summary>
+
+**The red deer**, after 4 years. The wild boar are gone after 6 years, and the roe deer stay.
+
+The red deer can feed only 14.3 packs, the wild boar 24.7, and the roe deer 25.5. If you put all animals together, as in step 4, you don't see that. A total can hide that one of its parts is in trouble.
+
+</details>
+
+**More than a hundred wolves.** The province counts more than 100 wolves on the Veluwe. Use 100 wolves instead of 7 packs of 5 in step 6. Which part of the new animals do they eat now? Why could the real part be lower? Think of the pups.
+
+<details>
+<summary>The answer</summary>
+
+4,234 animals: **93%** of the new ones. But in a count of all wolves, many are pups, and those eat less than an adult. The 5.58 kg a day is for an average wolf in Poland.
+
+</details>
+
+**The real wolves in a chart.** Put the table of the real wolves in a `SimpleChart`, with one line for the wolves found by DNA and one for the attacks. By how many percent did each grow every year from 2021 to 2025? Do they grow at the same speed?
+
+<details>
+<summary>The answer</summary>
+
+The wolves grew by **54%** a year, and the attacks by **76%** a year. So the attacks grew faster. The table doesn't tell you why. Which reasons can you think of, and how could you check them?
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The Veluwe:** [Veluwe](https://en.wikipedia.org/wiki/Veluwe) on Wikipedia.
 - **When the wolves came:** [Ruimtelijke analyse van schade aan vee door wolvenaanvallen in Nederland](https://edepot.wur.nl/703382), Wageningen Environmental Research (2026).
