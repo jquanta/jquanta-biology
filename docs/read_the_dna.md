@@ -51,7 +51,7 @@ Java makes a method for you: `Base.valueOf("A")` gives you `Base.A`. It wants a 
 
 ## Step 2: read the gene
 
-Translate the gene into a list of amino acids, until it says stop. `AminoAcid` is finished, and contains all 20 of them, and `STOP`.
+Translate the gene into a list of amino acids, until it says stop. [`AminoAcid`](https://github.com/jquanta/jquanta-biology/blob/master/src/main/java/jquanta/biology/exercises/level2/AminoAcid.java) is finished, and contains all 20 of them, and `STOP`.
 
 In [`CODE`](https://github.com/jquanta/jquanta-biology/blob/master/src/main/java/jquanta/biology/exercises/level2/ReadTheDna.java#L22), you find what all 64 codons mean, one letter for each. They are in order: TTT, TTC, TTA, TTG, TCT and so on, to GGG. `AminoAcid.of('F')` turns such a letter into an amino acid.
 

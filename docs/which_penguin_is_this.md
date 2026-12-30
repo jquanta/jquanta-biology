@@ -11,7 +11,7 @@ Your program can't see. It only gets a line of numbers. And some of those number
 - **Level:** 2, from about 15 years old
 - **Biology:** species, differences inside a species, and males and females
 - **Java:** records, lists, enums, `null`, and a rule that learns from data
-- **You get:** 344 real penguins, from 2007 to 2009
+- **You get:** [344 real penguins](https://github.com/jquanta/jquanta-biology/blob/master/src/main/resources/data/antarctica/palmer-station/penguins.csv), from 2007 to 2009
 
 It helps to do [How many wolves can the Veluwe feed?](wolves_of_the_veluwe.md) first.
 
