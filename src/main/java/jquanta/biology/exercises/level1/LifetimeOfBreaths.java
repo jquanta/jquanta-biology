@@ -57,6 +57,14 @@ public class LifetimeOfBreaths {
         System.out.println("Oxygen in a year: " + year.format(Mass.Unit.kg));
         System.out.printf("Thin trees: %.0f, medium trees: %.0f, thick trees: %.1f%n",
                 treesFor(year, THIN_TREE), treesFor(year, MEDIUM_TREE), treesFor(year, THICK_TREE));
+
+        // Extra challenge: 30 students in a closed classroom, for one hour
+        Volume used = oxygenUsed(quiet, 30, new Duration(1, Duration.Unit.h));
+        System.out.printf("A closed classroom: %s of oxygen, %.2f%% of the air%n", used.format(Volume.Unit.L),
+                100 * used.divide(new Volume(150, Volume.Unit.m3)).si);
+
+        // Extra challenge: 2 hours of sport every week
+        System.out.printf("Extra swimming pools: %.1f%n", extraPools(new FlowVolume(40, FlowVolume.Unit.L_min), quiet));
     }
 
     /**
@@ -85,5 +93,17 @@ public class LifetimeOfBreaths {
      */
     public static double treesFor(Mass oxygenPerYear, Mass perTree) {
         return oxygenPerYear.divide(perTree).si;
+    }
+
+    /** Extra: how many liters of oxygen this many people take out of the air. */
+    static Volume oxygenUsed(FlowVolume flow, int people, Duration time) {
+        return airIn(flow, time).scaleBy(people * (OXYGEN_IN - OXYGEN_OUT));
+    }
+
+    /** Extra: how many more swimming pools you breathe in a lifetime, with 2 hours of sport every week. */
+    static double extraPools(FlowVolume sport, FlowVolume quiet) {
+        double weeks = LIFETIME.divide(new Duration(7, Duration.Unit.day)).si;
+        Duration sportTime = new Duration(2, Duration.Unit.h).scaleBy(weeks);
+        return airIn(sport, sportTime).subtract(airIn(quiet, sportTime)).divide(SWIMMING_POOL).si;
     }
 }

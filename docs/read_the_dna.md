@@ -9,8 +9,6 @@
 - **Java:** an `enum`, a `record` and lists
 - **You get:** a file with a real human gene, and a finished `enum` with the amino acids
 
-Guess first: if you change one letter of a gene, does that always change something?
-
 ## The biology: from letters to a protein
 
 DNA is a very long chain of four building blocks, with the letters A, C, G and T. A *gene* is a piece of it, with the recipe for a *protein*. Proteins do most of the work in your body.
@@ -22,6 +20,8 @@ A protein is a chain as well, of *amino acids*. There are 20 kinds. Your cells r
 - `TAA` means: stop, the protein is finished.
 
 It took scientists until the 1960s to find out what all the codons mean. Almost all living things use the same code: you, a tree, and the bacteria in your gut.
+
+**Guess first:** take a gene, and change one letter by chance. How often does that change *nothing* in the protein: **never**, in about **a quarter** of all cases, or in about **half**?
 
 ## Step 1: letters that can't be wrong
 
@@ -124,17 +124,19 @@ Such a changed letter is a *mutation*. Is every mutation that bad? You can try a
 3. the protein stops too early
 4. the protein goes on too long
 
-Guess first how many do nothing.
+Look back at your guess. How many do nothing?
 
 <details>
 <summary>The answer</summary>
 
 | What happens | Mutations | Part |
 |---|---|---|
-| Nothing | 325 | **24%** |
-| One other amino acid | 966 | 73% |
-| It stops too early | 34 | 3% |
-| It goes on too long | 7 | 1% |
+| Nothing | 325 | **24.4%** |
+| One other amino acid | 966 | 72.5% |
+| It stops too early | 34 | 2.6% |
+| It goes on too long | 7 | 0.5% |
+
+So about **a quarter** of all mistakes do nothing.
 
 </details>
 
@@ -145,7 +147,7 @@ How can a changed letter do nothing?
 
 There are 64 codons, but only 20 amino acids. So many codons mean the same: `GAA` and `GAG` are both glutamic acid. Print the codons for each amino acid. Which of the three letters matters least?
 
-It's the third one. The code of life can take some mistakes.
+It's the third one. Of the 325 mutations that do nothing, 306 change the third letter of a codon. The code of life can take some mistakes.
 
 </details>
 
@@ -177,21 +179,58 @@ The gene is 151 nanometers long. All DNA in one cell together is **2.1 meters**,
 
 ## How sure is this?
 
-This is the real gene, and the real code. But a cell does more than your program. In your DNA, the gene is in three pieces, with other text in between. The cell cuts that out first. `GENE` is the text after the cutting.
+- **Exact:** the counting. Your program tried every single mutation.
+- **From real sources:** the gene, the code, and the size of your DNA. This is the real gene of a human.
+- **Our choice:** every mutation is equally likely. In real life, some happen more often than others.
 
-The 24% is only for this gene, and for mutations that are all equally likely. In real life, some are more likely than others.
+**Left out:**
+
+- In your DNA, this gene is in three pieces, with other text in between. The cell cuts that out first. `GENE` is the text after the cutting.
+- Your program doesn't know what a protein does. It can't tell you which of the 966 changes make somebody ill.
+
+The 24.4% is only for this gene. Another gene gives another number, but the reason stays the same: many codons mean the same thing.
 
 ## Extra challenges
 
-- **Write your name.** `M`, `A`, `R` and `K` are all letters of amino acids. Find codons for them, and you have a piece of DNA that says MARK. Which names are impossible?
-- **The letter next to it.** Some people have an A instead of a G at letter 19. Which amino acid changes into what? Is it the same one as in sickle cell disease?
-- **Two letters at once.** If two letters next to each other change, how often does nothing happen?
+**Write your name.** `M`, `A`, `R` and `K` are all letters of amino acids. Find codons for them, and you have a piece of DNA that says MARK. Which names are impossible?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+For example `ATG GCT CGT AAA`. There are more good answers, because most amino acids have several codons.
+
+A name is impossible if it has a **B, J, O, U, X or Z**. No amino acid in your list has one of those letters. So ANNA and DAVID work, but JOB doesn't.
+
+</details>
+
+**The letter next to it.** Some people have an A instead of a G at letter 19. Which amino acid changes into what? Is it the same one as in sickle cell disease?
+
+<details>
+<summary>The answer</summary>
+
+It is the same amino acid, number 7. But glutamic acid now becomes **lysine**, and not valine.
+
+This is called *hemoglobin C*. People with one copy don't notice it. People with two copies usually only have a mild anemia: a bit too few red blood cells. So it matters *what* the amino acid changes into.
+
+</details>
+
+**Two letters at once.** If two letters next to each other both change, how often does nothing happen?
+
+<details>
+<summary>The answer</summary>
+
+Only in 43 of the 3,987 cases: **1.1%**. The third letter of a codon often doesn't matter, but now one of its neighbors changes too.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The gene:** [HBB, NM_000518](https://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5), from the database of the National Center for Biotechnology Information.
 - **The code, and who discovered it:** [Genetic code](https://en.wikipedia.org/wiki/Genetic_code) on Wikipedia.
 - **Sickle cell disease and malaria:** [Sickle cell disease](https://en.wikipedia.org/wiki/Sickle_cell_disease) on Wikipedia, and [the protection against malaria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4512610/) (2015).
+- **The other letter at place 19:** [Hemoglobin C](https://en.wikipedia.org/wiki/Hemoglobin_C) on Wikipedia.
 - **The number of letters in a cell:** [Human genome](https://en.wikipedia.org/wiki/Human_genome) on Wikipedia.
 - **The distance between two letters:** [Base pair](https://en.wikipedia.org/wiki/Base_pair) on Wikipedia.
 

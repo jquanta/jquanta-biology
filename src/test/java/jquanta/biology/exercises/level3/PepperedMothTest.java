@@ -60,4 +60,50 @@ class PepperedMothTest {
     private static List<Moth> repeat(List<Moth> moths, int times) {
         return java.util.Collections.nCopies(times, moths).stream().flatMap(List::stream).toList();
     }
+
+    @Test
+    void answersOfStep1() {
+        double light = 1 - 963.0 / 4522;
+        double dark = 1 - 100.0 / 342;
+        assertEquals(0.79, light, 0.005);
+        assertEquals(0.71, dark, 0.005);
+        assertEquals(0.90, dark / light, 0.005);
+        assertEquals(0.66, Math.pow(0.90, 4), 0.005);
+    }
+
+    @Test
+    void answersOfStep3To5() {
+        assertEquals(1.23, 1 / lightSurvivalInManchester(0.95, random), 0.06);
+        assertEquals(0.65, darkSurvivalNearCambridge(random), 0.04);
+        assertEquals(0.10, shareOfLightGenes(population(0.99, MOTHS, random)), 0.01);
+    }
+
+    /** With 20 moths, the dark ones are gone in about nine of the ten runs, without any birds. */
+    @Test
+    void onASmallIslandChanceDecides() {
+        int gone = 0;
+        int all = 0;
+        for (int run = 0; run < 1000; run++) {
+            double dark = share(Color.DARK, after(50, population(0.1, 20, random), new Survival(1, 1), random));
+            gone += dark == 0 ? 1 : 0;
+            all += dark == 1 ? 1 : 0;
+        }
+        assertEquals(0.91, gone / 1000.0, 0.03);
+        assertEquals(0.02, all / 1000.0, 0.02);
+    }
+
+    @Test
+    void twoDarkGenesAreSlowAtTheStart() {
+        assertEquals(44, yearsWithTwoDarkGenes(0.7, random), 4);
+    }
+
+    @Test
+    void inTwoCitiesBothColorsStay() {
+        List<List<Moth>> cities = twoCities(0.05, 200, random);
+        assertEquals(0.89, share(Color.DARK, cities.get(0)), 0.03);
+        assertEquals(0.12, share(Color.DARK, cities.get(1)), 0.03);
+        List<List<Moth>> alone = twoCities(0, 200, random);
+        assertTrue(share(Color.DARK, alone.get(0)) > 0.98);
+        assertTrue(share(Color.DARK, alone.get(1)) < 0.01);
+    }
 }

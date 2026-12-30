@@ -36,7 +36,47 @@ public class WhyDoYouHaveAHeart {
         FlowVolume flow = pumped(new Duration(26, Duration.Unit.s), 30);
         System.out.println("Your heart pumps " + flow.format(FlowVolume.Unit.L_min) + ", so one round takes "
                 + BLOOD.divide(flow).format(Duration.Unit.s));
-        System.out.println("In a day: " + flow.multiply(new Duration(1, Duration.Unit.day)).format(Volume.Unit.L));
+        Volume inADay = flow.multiply(new Duration(1, Duration.Unit.day));
+        System.out.println("In a day: " + inADay.format(Volume.Unit.L) + ", so " + inADay.divide(BLOOD).si() + " rounds");
+
+        // Extra challenge: the heartbeats of a whole life
+        System.out.printf("Elephant: %,.0f, mouse: %,.0f, you: %,.0f%n", beatsInALife(30, 65), beatsInALife(600, 2.5),
+                beatsInALife(70, 80));
+
+        // Extra challenge: three directions
+        for (int steps : new int[] {100, 400}) {
+            System.out.println(steps + " steps in space: " + averageDistanceInSpace(steps, random).format(Length.Unit.mum));
+        }
+
+        // Extra challenge: a race against the blood
+        System.out.println("Equally fast at " + equallyFast(new Speed(0.0003, Speed.Unit.m_s)).format(Length.Unit.mum));
+    }
+
+    static double beatsInALife(double perMinute, double years) {
+        return perMinute * 60 * 24 * 365 * years;
+    }
+
+    /** How far a molecule is from its start, on average, if every step goes in one of six directions. */
+    static Length averageDistanceInSpace(int steps, Random random) {
+        int molecules = 10_000;
+        double total = 0;
+        for (int i = 0; i < molecules; i++) {
+            int[] place = new int[3];
+            for (int step = 0; step < steps; step++) {
+                place[random.nextInt(3)] += random.nextBoolean() ? 1 : -1;
+            }
+            total += Math.sqrt(place[0] * place[0] + place[1] * place[1] + place[2] * place[2]);
+        }
+        return STEP.scaleBy(total / molecules);
+    }
+
+    /** The distance where wandering takes just as long as going with the blood. The program tries it in small steps. */
+    static Length equallyFast(Speed blood) {
+        Length distance = micrometers(0.1);
+        while (wanderingTime(distance).lt(distance.divide(blood))) {
+            distance = distance.add(micrometers(0.1));
+        }
+        return distance;
     }
 
     /** How far a molecule is from its start, on average. */

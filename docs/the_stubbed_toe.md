@@ -11,8 +11,6 @@
 
 Do [How many blood cells do you make every second?](blood_cells.md) first, if you have never used DJUnits.
 
-Guess first, and write it down: how long does it take until your brain knows that you hit your toe?
-
 ## The biology: messages with a speed
 
 You don't feel with your toe, but with your brain. Your toe only sends a message, through a *nerve*. For a long time, people thought that such a message arrives immediately. In 1849, Hermann von Helmholtz measured it in the leg of a frog, and it did take time.
@@ -26,6 +24,8 @@ Your skin has different nerves for different messages. Every kind has its own sp
 | dull pain | 1 m/s | 0.5 to 2 m/s |
 
 The fast ones are thicker, and have a layer around them, like the plastic around an electric wire. That layer is called *myelin*.
+
+**Guess first:** something bites a blue whale in its tail. When does the *dull pain* arrive in its brain: after **half a second**, **3 seconds** or **half a minute**?
 
 ## Step 1: the bump
 
@@ -104,7 +104,7 @@ How long are these messages on their way in a mouse (0.1 meters), a giraffe (5 m
 | Giraffe | 0.1 s | 0.3 s | 5 s |
 | Blue whale | 0.6 s | 2 s | **30 s** |
 
-If something bites a whale in its tail, the whale knows it after 0.6 seconds. But the dull pain only comes half a minute later!
+If something bites a whale in its tail, the whale knows it after 0.6 seconds. But the dull pain only comes **half a minute** later!
 
 </details>
 
@@ -138,22 +138,48 @@ Do it again a few times. Do you get faster? Which part can get faster, do you th
 
 ## How sure is this?
 
-The speeds in your program are somewhere in the middle of what scientists measured. With the slowest and the fastest nerves, the dull pain takes between 0.75 and 3 seconds. And no two people are the same.
+- **Exact:** the calculation. A distance divided by a speed is a time.
+- **From real sources:** the speeds. We took one in the middle of what scientists measured. With the slowest and the fastest nerves, the dull pain from your toe takes between 0.75 and 3 seconds.
+- **Our choice:** 1.5 meters from your toe to your brain, 5 seconds for the circle, and one round length for each animal.
 
-The animals are a guess as well: we used the speeds of a human for all of them.
+**Left out:**
+
+- The animals have their own nerves. We used the speeds of a human for all of them.
+- Your skin and your brain need time too. You saw that in step 4.
+
+So for you, the numbers are about right. For the whale, "half a minute" could also be 15 seconds or a whole minute.
 
 ## Extra challenges
 
-- **A hot pan.** If you touch something very hot, you pull your hand back before you feel it. The message doesn't go to your brain first, but only to the nerves in your back: say 0.8 meters at 15 m/s, and then 0.6 meters back to your muscles at 50 m/s. How long is it on its way?
-- **No myelin.** Suppose that your touch nerves were as slow as the ones for dull pain. A ball flies at 10 m/s, and touches your hand. How far is it when you feel it?
-- **Your own numbers.** Measure the distance from your toe to your head, and the time of your own circle.
+**A hot pan.** If you touch something very hot, you pull your hand back before you feel it. The message doesn't go to your brain first, but only to the nerves in your back: say 0.8 meters at 15 m/s, and then 0.6 meters back to your muscles at 50 m/s. How long is it on its way?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+0.8 ÷ 15 + 0.6 ÷ 50 = **0.065 seconds**. This is called a *reflex*. Your hand is already moving when the pain arrives in your brain.
+
+</details>
+
+**No myelin.** Suppose that your touch nerves were as slow as the ones for dull pain. A ball flies at 10 m/s, and touches your hand. How far does it fly on before you feel it? Take 0.8 meters from your hand to your brain.
+
+<details>
+<summary>The answer</summary>
+
+**8 meters.** The message takes 0.8 seconds. With your real touch nerves, it takes 0.016 seconds, and the ball flies only 16 centimeters. So without myelin, you could never catch a ball by feeling it.
+
+</details>
+
+**Your own numbers.** Measure the distance from your toe to your head, and the time of your own circle.
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The speeds:** [a table of nerves and pain](https://pmc.ncbi.nlm.nih.gov/articles/PMC10380260/table/ijms-24-11825-t001) (2023).
 - **The toe:** [Neuroscience for Kids](https://staff.washington.edu/chudler/cv.html), and [first and second pain](https://pressbooks.uiowa.edu/inb/chapter/pain-2) at the University of Iowa.
 - **The layer around a nerve:** [Myelin](https://en.wikipedia.org/wiki/Myelin) on Wikipedia.
+- **The reflex:** [Withdrawal reflex](https://en.wikipedia.org/wiki/Withdrawal_reflex) on Wikipedia.
 - **The frog:** [Hermann von Helmholtz](https://en.wikipedia.org/wiki/Hermann_von_Helmholtz) on Wikipedia.
-- **The whale:** [Blue whale](https://en.wikipedia.org/wiki/Blue_whale) on Wikipedia.
+- **How large the animals are:** [House mouse](https://en.wikipedia.org/wiki/House_mouse), [Giraffe](https://en.wikipedia.org/wiki/Giraffe) and [Blue whale](https://en.wikipedia.org/wiki/Blue_whale) on Wikipedia.
 
 **Next:** [Does your brain run on 20 watts?](the_brain.md)

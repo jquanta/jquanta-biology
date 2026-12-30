@@ -52,4 +52,21 @@ public class LeavesOrPanelsTest {
         Assertions.assertEquals(3054, food.getInUnit(Energy.Unit.MJ), 0.5);
         Assertions.assertEquals(119, areaFor(food, CORN).getInUnit(Area.Unit.m2), 0.5);
     }
+
+    @Test
+    public void testAnswersOfTheExtraChallenges() {
+        Energy panel = SUN.scaleBy(PANEL);
+        double electric = kilometers(panel, 0.2);
+        double alcohol = kilometers(CORN.scaleBy(0.5), 0.6);
+        Assertions.assertEquals(1115, electric, 0.5);
+        Assertions.assertEquals(5.9, alcohol, 0.05);
+        Assertions.assertEquals(188, electric / alcohol, 0.5);
+
+        Assertions.assertEquals(267.5, panel.divideBy(3).getInUnit(Energy.Unit.MJ), 0.05);
+        Assertions.assertEquals(20.5, CORN.scaleBy(0.8).getInUnit(Energy.Unit.MJ), 0.05);
+
+        Energy country = SUN.scaleBy(LAND.divide(ONE_M2).si);
+        Assertions.assertEquals(124_000, country.getInUnit(Energy.Unit.PJ), 100);
+        Assertions.assertEquals(9.5, percent(USED_IN_A_YEAR, country.scaleBy(PANEL)), 0.05);
+    }
 }

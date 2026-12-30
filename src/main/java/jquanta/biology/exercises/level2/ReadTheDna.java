@@ -1,7 +1,9 @@
 package jquanta.biology.exercises.level2;
 
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 import org.djunits.quantity.Length;
 
 /**
@@ -54,18 +56,10 @@ public class ReadTheDna {
         printDifferences(protein, translate(sickle));
 
         // Step 4
-        int[] counts = new int[Effect.values().length];
-        for (int i = 0; i < gene.size(); i++) {
-            for (Base base : Base.values()) {
-                if (base != gene.get(i)) {
-                    counts[effect(gene, change(gene, i, base)).ordinal()]++;
-                }
-            }
-        }
-        for (Effect effect : Effect.values()) {
-            int count = counts[effect.ordinal()];
-            System.out.printf("%s: %d, %.0f%%%n", effect, count, 100.0 * count / (3 * gene.size()));
-        }
+        print(allMutations(gene));
+        int[] nothing = nothingPerPlace(gene);
+        System.out.printf("Changes of the first, second and third letter that do nothing: %d, %d and %d of %d%n",
+                nothing[0], nothing[1], nothing[2], gene.size());
 
         // Step 5
         List<Base> shorter = new ArrayList<>(gene);
@@ -75,6 +69,16 @@ public class ReadTheDna {
         // Step 6
         System.out.println("This gene: " + lengthOf(gene.size()).format(Length.Unit.nm));
         System.out.println("All DNA in one cell: " + lengthOf(6.2e9).format(Length.Unit.m));
+
+        // Extra challenge: write your name
+        System.out.println("MARK: " + codonsFor("MARK"));
+        System.out.println("Letters without an amino acid: " + impossibleLetters());
+
+        // Extra challenge: the letter next to it
+        printDifferences(protein, translate(change(gene, 18, Base.A)));
+
+        // Extra challenge: two letters at once
+        print(allPairs(gene));
     }
 
     static List<Base> read(String text) {
@@ -115,6 +119,77 @@ public class ReadTheDna {
             return Effect.STOPS_TOO_EARLY;
         }
         return after.size() > before.size() ? Effect.GOES_ON_TOO_LONG : Effect.OTHER_AMINO_ACID;
+    }
+
+    /** How many of all possible mutations of one letter have each effect. */
+    static Map<Effect, Integer> allMutations(List<Base> gene) {
+        Map<Effect, Integer> counts = new EnumMap<>(Effect.class);
+        for (int i = 0; i < gene.size(); i++) {
+            for (Base base : Base.values()) {
+                if (base != gene.get(i)) {
+                    counts.merge(effect(gene, change(gene, i, base)), 1, Integer::sum);
+                }
+            }
+        }
+        return counts;
+    }
+
+    /** How many mutations do nothing, for the first, the second and the third letter of the codons. */
+    static int[] nothingPerPlace(List<Base> gene) {
+        int[] counts = new int[3];
+        for (int i = 0; i < gene.size(); i++) {
+            for (Base base : Base.values()) {
+                if (base != gene.get(i) && effect(gene, change(gene, i, base)) == Effect.NOTHING) {
+                    counts[i % 3]++;
+                }
+            }
+        }
+        return counts;
+    }
+
+    /** The same as allMutations, but now two letters next to each other change, both of them. */
+    static Map<Effect, Integer> allPairs(List<Base> gene) {
+        Map<Effect, Integer> counts = new EnumMap<>(Effect.class);
+        for (int i = 0; i + 1 < gene.size(); i++) {
+            for (Base one : Base.values()) {
+                for (Base other : Base.values()) {
+                    if (one != gene.get(i) && other != gene.get(i + 1)) {
+                        List<Base> changed = change(change(gene, i, one), i + 1, other);
+                        counts.merge(effect(gene, changed), 1, Integer::sum);
+                    }
+                }
+            }
+        }
+        return counts;
+    }
+
+    private static void print(Map<Effect, Integer> counts) {
+        int total = counts.values().stream().mapToInt(Integer::intValue).sum();
+        counts.forEach((effect, count) ->
+                System.out.printf("%s: %d of %d, %.1f%%%n", effect, count, total, 100.0 * count / total));
+    }
+
+    /** For every letter of the name the first codon that means it. */
+    static String codonsFor(String name) {
+        StringBuilder text = new StringBuilder();
+        for (char letter : name.toCharArray()) {
+            int place = CODE.indexOf(letter);
+            if (place < 0) {
+                throw new IllegalArgumentException("There is no amino acid with the letter " + letter);
+            }
+            text.append(Base.values()[place / 16]).append(Base.values()[place / 4 % 4]).append(Base.values()[place % 4]);
+        }
+        return text.toString();
+    }
+
+    static String impossibleLetters() {
+        StringBuilder text = new StringBuilder();
+        for (char letter = 'A'; letter <= 'Z'; letter++) {
+            if (CODE.indexOf(letter) < 0) {
+                text.append(letter);
+            }
+        }
+        return text.toString();
     }
 
     /** Two neighbors in DNA are 0.34 nanometers apart. */

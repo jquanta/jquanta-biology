@@ -9,8 +9,6 @@
 - **Java:** small methods with quantities, an array, a loop and a chart
 - **You get:** an empty file
 
-Guess first: which part of the sunlight does a field of corn store in a year? 50%, 20%, 5% or 1%?
-
 ## The biology: sugar from light
 
 A leaf makes *glucose*, a sugar, out of carbon dioxide and water. It takes energy to do that, and the energy comes from sunlight. This is *photosynthesis*. The plant uses a part of the glucose to stay alive. With the rest, it builds itself: stems, leaves, roots and seeds.
@@ -32,6 +30,8 @@ static final double[] SUNLIGHT = {
         73, 129, 267, 424, 542, 551,
         553, 469, 314, 188, 84, 54};
 ```
+
+**Guess first:** which part of the sunlight does a field of corn store in a year: about **50%**, **20%**, **5%** or **1%**?
 
 ## Step 1: how much sun?
 
@@ -76,7 +76,7 @@ An `Energy` divided by a `Duration` is a `Power`.
 | Corn | 1.64 kg | 25.6 MJ | **0.70%** |
 | Forest | 1.2 kg | 18.7 MJ | **0.51%** |
 
-Less than one percent! And almost all life on land runs on it, also you.
+Even **1%** was a bit too high! And almost all life on land runs on it, also you.
 
 </details>
 
@@ -159,24 +159,57 @@ But you can't eat the stems and the leaves. This corn is grown to feed cows, and
 
 ## How sure is this?
 
-- **Measured:** the sunlight, the harvest of corn, and the panel. The harvest is the average of the Netherlands in 2016. It changes from year to year.
-- **Our choice:** all plant material counts as glucose. Wood and seeds have a bit more energy in every gram, so the real percentages are a bit higher. For the forest we use a round average for all forests in mild climates.
-- **Left out:** the roots of the corn. A panel on a roof also loses something: it gets hot, dirty and old, the cables take some, and it doesn't always point at the sun. And making the panel, and the fertilizer for the corn, costs energy too.
-- **The steps in a leaf** are a simple calculation for a perfect day. Other scientists come to at most 4.6% for most plants, and 6% for plants such as corn.
+- **Exact:** the multiplying. The percentages follow from the numbers in the tables.
+- **From real sources:** the sunlight, the harvest of corn, and the panel. The harvest is the average of the Netherlands in 2016. It changes from year to year. The steps in a leaf are a simple calculation for a perfect day. Other scientists come to at most 4.6% for most plants, and 6% for plants such as corn.
+- **Our choice:** all plant material counts as glucose. Wood and seeds have a bit more energy in every gram, so the real percentages are a bit higher. For the forest, we use a round average for all forests in mild climates.
+
+**Left out:**
+
+- The roots of the corn.
+- A panel on a roof gets hot, dirty and old, the cables take some energy, and it doesn't always point at the sun.
+- Making the panel costs energy, and so does the fertilizer for the corn.
+
+Even if both numbers are a third off, the panel still catches more than 10 times as much energy as the corn.
 
 ## Extra challenges
 
-- **Drive or eat.** A car can drive on electricity, or on alcohol made of corn. Suppose that an electric car needs 0.2 kWh for a kilometer. How far does it drive on one square meter of panel in a year? Suppose that you could turn half of the energy of the corn into alcohol, and that such a car needs 0.6 kWh for a kilometer. How far does it get?
-- **Half and half.** On some fields, there are solar panels *above* the plants. Suppose that the panels cover a third of the field, and the plants grow 20% less. How much energy do they catch together?
-- **The whole country.** The Netherlands has about 34,000 km² of land. How much sunlight falls on it in a year? Look up how much energy the country uses. How many percent of the land would you need with panels?
+**Drive or eat.** A car can drive on electricity, or on alcohol made of corn. Suppose that an electric car needs 0.2 kWh for a kilometer. How far does it drive on one square meter of panel in a year? Suppose that you could turn half of the energy of the corn into alcohol, and that such a car needs 0.6 kWh for a kilometer. How far does it get?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+On the panel: **1,115 km**. On the corn: **5.9 km**. That is 188 times less, from the same square meter!
+
+</details>
+
+**Half and half.** On some fields, there are solar panels *above* the plants. Suppose that the panels cover a third of the field, and the plants grow 20% less. How much energy does one square meter of that field catch in a year?
+
+<details>
+<summary>The answer</summary>
+
+**288 MJ**: 267.5 from the panels, and 20.5 from the corn. That is 11 times as much as corn alone, and you still harvest 80% of the food.
+
+</details>
+
+**The whole country.** The Netherlands has about 34,000 km² of land. How much sunlight falls on it in a year? In 2025, the country used about 2,600 PJ of energy (1 PJ is a billion MJ). How many percent of the land would you need for panels?
+
+<details>
+<summary>The answer</summary>
+
+About **124,000 PJ** falls on it, 48 times as much as the country uses. With panels, you would need **9.5%** of the land. That is a lot, and it only works if you can keep the energy of the summer for the winter.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The sunlight:** [Klimaattabel De Bilt 1991-2020](https://cdn.knmi.nl/knmi/map/page/klimatologie/klimaatatlas/tabel/stationsdata/klimtab_9120_260.pdf), KNMI. It gives 364.8 kJ on every square centimeter in a year.
 - **The corn:** [Groei uit grasopbrengst](https://edepot.wur.nl/526021) by Alice Booij, in the magazine Veeteelt (2020): 16.4 metric tons of dry matter on a hectare in 2016.
 - **The forest:** [Synthesis of biome information](https://www.appstate.edu/~neufeldhs/ecosystems/biomessynthesis.htm), Appalachian State University.
 - **The energy in glucose:** [Glucose](https://en.wikipedia.org/wiki/Glucose) on Wikipedia: 2,805 kJ for a mole, which is 180 grams.
-- **The steps in a leaf:** [Photosynthetic efficiency](https://en.wikipedia.org/wiki/Photosynthetic_efficiency) on Wikipedia. The 4.6% and 6% are in [this study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7358635) (2020).
-- **The solar panel:** [Solar panel efficiency](https://solar.com/learn/solar-panel-efficiency/) on Solar.com: 21 to 23% for new panels.
+- **The steps in a leaf:** [Photosynthetic efficiency](https://en.wikipedia.org/wiki/Photosynthetic_efficiency) on Wikipedia. The 4.6% and 6% are from [What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?](https://doi.org/10.1016/j.copbio.2008.02.004) (2008).
+- **The solar panel:** [Photovoltaics Report](https://www.ise.fraunhofer.de/en/publications/studies/photovoltaics-report.html), Fraunhofer Institute for Solar Energy Systems (2026). New panels turn 22 to 25.5% of the light into electricity. We use the lowest number.
+- **The energy that the Netherlands uses:** [Energiebalans](https://opendata.cbs.nl/statline/#/CBS/nl/dataset/83140NED/table), Statistics Netherlands (CBS): about 2,600 PJ in 2025.
 
 **Next:** [Which penguin is this?](which_penguin_is_this.md)

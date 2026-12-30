@@ -177,9 +177,6 @@ rest of <code>main</code>.</li>
 </ul>
 <p>Do <a href="blood_cells.html">How many blood cells do you make every
 second?</a> first, if you have never used DJUnits.</p>
-<p>Guess first, and write it down: how many swimming pools can you fill
-with the air of your whole life? 1? 10? 100? Think of a big Olympic
-pool, of 2,500 cubic meters.</p>
 <h2 id="the-biology-in-and-out">The biology: in and out</h2>
 <p>Your body needs oxygen to get energy out of your food. That oxygen
 comes from the air. When you breathe in, about 21% of the air is oxygen.
@@ -271,6 +268,10 @@ you the <code>double</code></td>
 </tr>
 </tbody>
 </table>
+<p><strong>Guess first:</strong> how many swimming pools can you fill
+with the air of your whole life: <strong>1</strong>, <strong>10</strong>
+or <strong>more than 100</strong>? Think of a big Olympic pool, of 2,500
+cubic meters.</p>
 <h2 id="step-1-one-minute">Step 1: one minute</h2>
 <p>Open
 <code>src/main/java/jquanta/biology/exercises/level1/LifetimeOfBreaths.java</code>,
@@ -322,7 +323,8 @@ breaths, how many times does one breath fit?</p>
 <ul>
 <li><strong>A day:</strong> 10,080 liters.</li>
 <li><strong>A lifetime:</strong> about 294,000 cubic meters.</li>
-<li><strong>Swimming pools:</strong> 118.</li>
+<li><strong>Swimming pools:</strong> 118, so <strong>more than
+100</strong>.</li>
 <li><strong>Breaths:</strong> 589 million.</li>
 </ul>
 <p>That is if you sit still for 80 years. You don&#39;t, so the real number
@@ -441,33 +443,59 @@ number can still be a bad reason!</p>
 
 <h2 id="how-sure-is-this">How sure is this?</h2>
 <ul>
-<li><strong>Measured:</strong> the size of a quiet breath, and the
-oxygen in the air that goes in and out. The numbers for running come
-from a hard exercise test of 148 children and teenagers, who were 14
-years old on average. Doctors tested them because they were often short
-of breath, so a trained runner can breathe much more.</li>
+<li><strong>From real sources:</strong> the size of a quiet breath, the
+oxygen in the air that goes in and out, and the oxygen of the trees. The
+numbers for running come from a hard exercise test of 148 children and
+teenagers, who were 14 years old on average. Doctors tested them because
+they were often short of breath, so a trained runner can breathe much
+more.</li>
 <li><strong>Our choice:</strong> 14 breaths in a minute (12 to 20 is
 normal), 80 years, and 16% oxygen in the air that comes out (it can be
 less, down to 13.6%).</li>
-<li><strong>Left out:</strong> a baby takes smaller and faster breaths,
-and you move, play sports and sleep. The trees are from cities in the
-United States. A tree in a dark forest grows more slowly.</li>
 </ul>
-<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>Left out:</strong></p>
 <ul>
-<li><strong>Your own breath.</strong> Sit still, and count your breaths
+<li>A baby takes smaller and faster breaths.</li>
+<li>You move, play sports and sleep.</li>
+<li>The trees are from cities in the United States. A tree in a dark
+forest grows more slowly.</li>
+</ul>
+<p>So your real number of pools is not exactly 118. It&#39;s probably
+higher, but &quot;more than 100&quot; is safe.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>Your own breath.</strong> Sit still, and count your breaths
 for a minute. Change <code>QUIET_BREATHS_PER_MINUTE</code>. How many
 swimming pools is it now? Counting changes how you breathe, so ask
-somebody else to count too.</li>
-<li><strong>A closed classroom.</strong> A classroom of 150 cubic meters
+somebody else to count too.</p>
+<p><strong>A closed classroom.</strong> A classroom of 150 cubic meters
 has 30 students in it, and all windows are closed. How many liters of
 oxygen do they use in one hour? Which part of the air is that? Does the
-oxygen run out? So why should you open a window?</li>
-<li><strong>Two hours of sport.</strong> Suppose that you play sports
-for 2 hours a week, with 40 liters a minute. How many more swimming
-pools is that in your life?</li>
-</ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+oxygen run out? So why should you open a window?</p>
+<details>
+<summary>The answer</summary>
+
+<p>They use <strong>630 liters</strong>, and that is only 0.4% of the
+air. The oxygen goes from 21% to 20.6%, so it doesn&#39;t run out.</p>
+<p>But almost as much carbon dioxide comes in its place. Outside, only
+0.04% of the air is carbon dioxide. After one hour, your classroom has
+about <strong>ten times</strong> as much. That is why you should open a
+window!</p>
+</details>
+
+<p><strong>Two hours of sport.</strong> Suppose that you play sports for
+2 hours a week, with 40 liters a minute. How many more swimming pools is
+that in your life?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>Between 6 and 7</strong> more. You sit still for so many
+hours that sport doesn&#39;t change the total much. But your heart and your
+muscles do notice it.</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>One breath:</strong> <a href="https://en.wikipedia.org/wiki/Tidal_volume">Tidal volume</a> on
 Wikipedia.</li>
@@ -479,6 +507,11 @@ limitation of exercise in pediatric subjects evaluated for exertional
 dyspnea</a> (2019), table 2.</li>
 <li><strong>The oxygen in the air, in and out:</strong> <a href="https://en.wikipedia.org/wiki/Breathing">Breathing</a> on
 Wikipedia.</li>
+<li><strong>Carbon dioxide:</strong> <a href="https://en.wikipedia.org/wiki/Breathing">Breathing</a> for the air
+that comes out, and <a href="https://en.wikipedia.org/wiki/Carbon_dioxide">Carbon dioxide</a>
+for the air outside, both on Wikipedia.</li>
+<li><strong>The elephant:</strong> <a href="https://en.wikipedia.org/wiki/Asian_elephant">Asian elephant</a>
+on Wikipedia: about 4 metric tons for a male.</li>
 <li><strong>The trees, the 0.84 kg a day, and why it doesn&#39;t
 matter:</strong> <a href="https://auf.isa-arbor.com/content/isa/33/3/220.full.pdf">Oxygen
 production by urban trees in the United States</a> by David Nowak,

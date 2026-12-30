@@ -172,8 +172,6 @@ and lists</li>
 <li><strong>You get:</strong> a file with a real human gene, and a
 finished <code>enum</code> with the amino acids</li>
 </ul>
-<p>Guess first: if you change one letter of a gene, does that always
-change something?</p>
 <h2 id="the-biology-from-letters-to-a-protein">The biology: from letters
 to a protein</h2>
 <p>DNA is a very long chain of four building blocks, with the letters A,
@@ -190,6 +188,10 @@ kinds. Your cells read a gene three letters at a time. Such a group is a
 <p>It took scientists until the 1960s to find out what all the codons
 mean. Almost all living things use the same code: you, a tree, and the
 bacteria in your gut.</p>
+<p><strong>Guess first:</strong> take a gene, and change one letter by
+chance. How often does that change <em>nothing</em> in the protein:
+<strong>never</strong>, in about <strong>a quarter</strong> of all
+cases, or in about <strong>half</strong>?</p>
 <h2 id="step-1-letters-that-cant-be-wrong">Step 1: letters that can&#39;t be
 wrong</h2>
 <p>Open
@@ -298,7 +300,7 @@ That is 1332 mutations. What happens to the protein?</p>
 <li>the protein stops too early</li>
 <li>the protein goes on too long</li>
 </ol>
-<p>Guess first how many do nothing.</p>
+<p>Look back at your guess. How many do nothing?</p>
 <details>
 <summary>The answer</summary>
 
@@ -314,25 +316,26 @@ That is 1332 mutations. What happens to the protein?</p>
 <tr>
 <td>Nothing</td>
 <td>325</td>
-<td><strong>24%</strong></td>
+<td><strong>24.4%</strong></td>
 </tr>
 <tr>
 <td>One other amino acid</td>
 <td>966</td>
-<td>73%</td>
+<td>72.5%</td>
 </tr>
 <tr>
 <td>It stops too early</td>
 <td>34</td>
-<td>3%</td>
+<td>2.6%</td>
 </tr>
 <tr>
 <td>It goes on too long</td>
 <td>7</td>
-<td>1%</td>
+<td>0.5%</td>
 </tr>
 </tbody>
 </table>
+<p>So about <strong>a quarter</strong> of all mistakes do nothing.</p>
 </details>
 
 <p>How can a changed letter do nothing?</p>
@@ -343,7 +346,9 @@ That is 1332 mutations. What happens to the protein?</p>
 same: <code>GAA</code> and <code>GAG</code> are both glutamic acid.
 Print the codons for each amino acid. Which of the three letters matters
 least?</p>
-<p>It&#39;s the third one. The code of life can take some mistakes.</p>
+<p>It&#39;s the third one. Of the 325 mutations that do nothing, 306 change
+the third letter of a codon. The code of life can take some
+mistakes.</p>
 </details>
 
 <p>And one other amino acid is often not a problem either. But your
@@ -374,25 +379,66 @@ that you can&#39;t even see!</p>
 </details>
 
 <h2 id="how-sure-is-this">How sure is this?</h2>
-<p>This is the real gene, and the real code. But a cell does more than
-your program. In your DNA, the gene is in three pieces, with other text
-in between. The cell cuts that out first. <code>GENE</code> is the text
-after the cutting.</p>
-<p>The 24% is only for this gene, and for mutations that are all equally
-likely. In real life, some are more likely than others.</p>
-<h2 id="extra-challenges">Extra challenges</h2>
 <ul>
-<li><strong>Write your name.</strong> <code>M</code>, <code>A</code>,
+<li><strong>Exact:</strong> the counting. Your program tried every
+single mutation.</li>
+<li><strong>From real sources:</strong> the gene, the code, and the size
+of your DNA. This is the real gene of a human.</li>
+<li><strong>Our choice:</strong> every mutation is equally likely. In
+real life, some happen more often than others.</li>
+</ul>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>In your DNA, this gene is in three pieces, with other text in
+between. The cell cuts that out first. <code>GENE</code> is the text
+after the cutting.</li>
+<li>Your program doesn&#39;t know what a protein does. It can&#39;t tell you
+which of the 966 changes make somebody ill.</li>
+</ul>
+<p>The 24.4% is only for this gene. Another gene gives another number,
+but the reason stays the same: many codons mean the same thing.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>Write your name.</strong> <code>M</code>, <code>A</code>,
 <code>R</code> and <code>K</code> are all letters of amino acids. Find
 codons for them, and you have a piece of DNA that says MARK. Which names
-are impossible?</li>
-<li><strong>The letter next to it.</strong> Some people have an A
-instead of a G at letter 19. Which amino acid changes into what? Is it
-the same one as in sickle cell disease?</li>
-<li><strong>Two letters at once.</strong> If two letters next to each
-other change, how often does nothing happen?</li>
-</ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+are impossible?</p>
+<details>
+<summary>The answer</summary>
+
+<p>For example <code>ATG GCT CGT AAA</code>. There are more good
+answers, because most amino acids have several codons.</p>
+<p>A name is impossible if it has a <strong>B, J, O, U, X or Z</strong>.
+No amino acid in your list has one of those letters. So ANNA and DAVID
+work, but JOB doesn&#39;t.</p>
+</details>
+
+<p><strong>The letter next to it.</strong> Some people have an A instead
+of a G at letter 19. Which amino acid changes into what? Is it the same
+one as in sickle cell disease?</p>
+<details>
+<summary>The answer</summary>
+
+<p>It is the same amino acid, number 7. But glutamic acid now becomes
+<strong>lysine</strong>, and not valine.</p>
+<p>This is called <em>hemoglobin C</em>. People with one copy don&#39;t
+notice it. People with two copies usually only have a mild anemia: a bit
+too few red blood cells. So it matters <em>what</em> the amino acid
+changes into.</p>
+</details>
+
+<p><strong>Two letters at once.</strong> If two letters next to each
+other both change, how often does nothing happen?</p>
+<details>
+<summary>The answer</summary>
+
+<p>Only in 43 of the 3,987 cases: <strong>1.1%</strong>. The third
+letter of a codon often doesn&#39;t matter, but now one of its neighbors
+changes too.</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>The gene:</strong> <a href="https://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5">HBB,
 NM_000518</a>, from the database of the National Center for
@@ -402,6 +448,8 @@ Wikipedia.</li>
 <li><strong>Sickle cell disease and malaria:</strong> <a href="https://en.wikipedia.org/wiki/Sickle_cell_disease">Sickle cell
 disease</a> on Wikipedia, and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4512610/">the protection
 against malaria</a> (2015).</li>
+<li><strong>The other letter at place 19:</strong> <a href="https://en.wikipedia.org/wiki/Hemoglobin_C">Hemoglobin C</a> on
+Wikipedia.</li>
 <li><strong>The number of letters in a cell:</strong> <a href="https://en.wikipedia.org/wiki/Human_genome">Human genome</a> on
 Wikipedia.</li>
 <li><strong>The distance between two letters:</strong> <a href="https://en.wikipedia.org/wiki/Base_pair">Base pair</a> on

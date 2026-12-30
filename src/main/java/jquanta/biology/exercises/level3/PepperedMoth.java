@@ -4,6 +4,7 @@ import jquanta.common.charts.SimpleChart;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
+import java.util.function.ToDoubleFunction;
 
 /**
  * Solution of the exercise in docs/the_peppered_moth.
@@ -47,7 +48,8 @@ public class PepperedMoth {
         // Step 1
         double light = 1 - 963.0 / 4522;
         double dark = 1 - 100.0 / 342;
-        System.out.printf("Survived: light %.0f%%, dark %.0f%%, so dark %.2f times as often%n", 100 * light, 100 * dark, dark / light);
+        System.out.printf("Survived: light %.0f%%, dark %.0f%%, so dark %.2f times as often%n",
+                100 * light, 100 * dark, dark / light);
 
         // Step 2
         List<Moth> start = population(0.01, MOTHS, random);
@@ -57,7 +59,8 @@ public class PepperedMoth {
 
         // Step 3
         double lightSurvival = lightSurvivalInManchester(0.99, random);
-        System.out.printf("Manchester: light moths survive %.2f times as often, so dark ones %.2f times%n", lightSurvival, 1 / lightSurvival);
+        System.out.printf("Manchester: light moths survive %.2f times as often, so dark ones %.2f times%n",
+                lightSurvival, 1 / lightSurvival);
 
         SimpleChart chart = new SimpleChart("Dark moths in Manchester");
         chart.setXAxis("Years since 1848");
@@ -91,6 +94,56 @@ public class PepperedMoth {
             years++;
         }
         System.out.println("Clean air: less than 5% dark after " + years + " years");
+
+        // Extra challenge: a small island
+        for (int run = 1; run <= 10; run++) {
+            System.out.printf("Island %d: %.0f%% dark after 50 years%n",
+                    run, 100 * share(Color.DARK, after(50, population(0.1, 20, random), nobodyIsEaten, random)));
+        }
+
+        // Extra challenge: the other way around
+        System.out.println("If a moth needs two dark genes: " + yearsWithTwoDarkGenes(0.7, random) + " years");
+
+        // Extra challenge: two cities
+        for (double moving : new double[] {0, 0.05}) {
+            List<List<Moth>> cities = twoCities(moving, 200, random);
+            System.out.printf("%.0f%% moves: %.0f%% dark in the black city, and %.0f%% in the clean one%n", 100 * moving,
+                    100 * share(Color.DARK, cities.get(0)), 100 * share(Color.DARK, cities.get(1)));
+        }
+    }
+
+    static boolean hasTwoDarkGenes(Moth moth) {
+        return moth.fromMother() == Gene.DARK && moth.fromFather() == Gene.DARK;
+    }
+
+    /** From 1% to 99% dark moths, if a moth needs two dark genes to be dark. A tenth of the genes is dark at the start. */
+    static int yearsWithTwoDarkGenes(double lightSurvival, Random random) {
+        List<Moth> moths = new ArrayList<>();
+        for (int i = 0; i < MOTHS; i++) {
+            moths.add(new Moth(randomGene(0.9, random), randomGene(0.9, random)));
+        }
+        int years = 0;
+        while (moths.stream().filter(PepperedMoth::hasTwoDarkGenes).count() < 0.99 * MOTHS) {
+            moths = nextGeneration(moths, moth -> hasTwoDarkGenes(moth) ? 1 : lightSurvival, random);
+            years++;
+        }
+        return years;
+    }
+
+    /** A city with black trees and one with clean trees. Every year, a part of the moths moves to the other city. */
+    static List<List<Moth>> twoCities(double moving, int years, Random random) {
+        List<Moth> black = population(0.5, MOTHS, random);
+        List<Moth> clean = population(0.5, MOTHS, random);
+        int movers = (int) Math.round(moving * MOTHS);
+        for (int year = 0; year < years; year++) {
+            // The children are in a random order, so the first ones are as good as any
+            for (int i = 0; i < movers; i++) {
+                black.set(i, clean.set(i, black.get(i)));
+            }
+            black = nextGeneration(black, new Survival(1, 0.7), random);
+            clean = nextGeneration(clean, new Survival(0.65, 1), random);
+        }
+        return List.of(black, clean);
     }
 
     /** A population with this share of dark moths, after generations of mating by chance. */
@@ -110,9 +163,14 @@ public class PepperedMoth {
 
     /** Birds eat some of the moths. The others are the parents of the next generation, which is just as large. */
     static List<Moth> nextGeneration(List<Moth> moths, Survival survival, Random random) {
+        return nextGeneration(moths, moth -> survival.of(moth.color()), random);
+    }
+
+    /** The same, but the chance to survive can depend on anything of the moth. */
+    static List<Moth> nextGeneration(List<Moth> moths, ToDoubleFunction<Moth> survival, Random random) {
         List<Moth> parents = new ArrayList<>();
         for (Moth moth : moths) {
-            if (random.nextDouble() < survival.of(moth.color())) {
+            if (random.nextDouble() < survival.applyAsDouble(moth)) {
                 parents.add(moth);
             }
         }

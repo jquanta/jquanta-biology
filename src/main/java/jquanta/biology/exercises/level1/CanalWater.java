@@ -18,6 +18,9 @@ public class CanalWater {
     static final Length SLIPPER_LONG = new Length(0.2, Length.Unit.mm);
     static final Length SLIPPER_WIDE = new Length(0.05, Length.Unit.mm);
 
+    /** Extra: 100 meters of a canal, 10 meters wide and 1.5 meters deep. */
+    static final Volume CANAL = new Volume(100 * 10 * 1.5, Volume.Unit.m3);
+
     static final double MICROSCOPE = 250;
     /** The smallest thing that you can see without a microscope. */
     static final Length SMALLEST_YOU_SEE = new Length(0.07, Length.Unit.mm);
@@ -51,6 +54,12 @@ public class CanalWater {
 
         // Step 5
         System.out.printf("His drop has %.0f times as many as yours%n", 1e6 / bacteria);
+
+        // Extra challenges
+        System.out.println("The drop is full after " + timeUntilFull(bacteria, fit).format(Duration.Unit.min));
+        double inTheCanal = numberIn(BACTERIA_IN_WATER, CANAL);
+        System.out.printf("In 100 meters of canal: %,.0f, or %,.0f for every person on Earth%n", inTheCanal, inTheCanal / 8e9);
+        System.out.println("His smallest animal: " + smallestAnimal(new Length(0.5, Length.Unit.mm)).format(Length.Unit.mum));
     }
 
     /**
@@ -94,5 +103,20 @@ public class CanalWater {
      */
     public static double fitInside(double timesAsWide) {
         return timesAsWide * timesAsWide * timesAsWide;
+    }
+
+    /** Extra: how long it takes until the drop is full, if the bacteria double every 20 minutes. */
+    static Duration timeUntilFull(double bacteria, double places) {
+        Duration time = Duration.ZERO;
+        while (bacteria < places) {
+            bacteria = bacteria * 2;
+            time = time.add(new Duration(20, Duration.Unit.min));
+        }
+        return time;
+    }
+
+    /** Extra: a grain of sand is 12 x 4 x 10 times as wide as the smallest animal. */
+    static Length smallestAnimal(Length grainOfSand) {
+        return grainOfSand.scaleBy(1.0 / (12 * 4 * 10));
     }
 }

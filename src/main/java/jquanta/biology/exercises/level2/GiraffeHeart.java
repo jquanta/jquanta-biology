@@ -10,6 +10,7 @@ public class GiraffeHeart {
 
     static final Density BLOOD = new Density(1060, Density.Unit.kg_m3);
     static final Acceleration GRAVITY = new Acceleration(9.81, Acceleration.Unit.m_s2);
+    static final Acceleration MOON = new Acceleration(1.62, Acceleration.Unit.m_s2);
 
     private static final Pressure YOUR_HEART = mmHg(93);
     private static final Pressure GIRAFFE_BRAIN = mmHg(100);
@@ -38,14 +39,28 @@ public class GiraffeHeart {
         chart.show();
         System.out.println("A dinosaur with 700 mmHg: " + highest(mmHg(700).subtract(GIRAFFE_BRAIN)).format(Length.Unit.m));
 
-        // Extra challenge: lying in bed, and on the Moon
-        System.out.println("Standing on your feet: " + show(YOUR_HEART.add(pressureOfBlood(meters(1.2)))));
+        // Extra challenge: your feet
+        System.out.println("In your feet when you stand: " + show(YOUR_HEART.add(pressureOfBlood(meters(1.2)))));
+
+        // Extra challenge: on the Moon
+        System.out.println("On the Moon, your heart can lift blood " + highest(YOUR_HEART, MOON).format(Length.Unit.m));
+        for (double height : new double[] {1.5, 3}) {
+            Pressure left = YOUR_HEART.subtract(pressureOfBlood(meters(height), MOON));
+            System.out.println("A giraffe of " + height + " m there, with your heart: " + show(left) + " in its brain");
+        }
+
+        // Extra challenge: how tall can an animal be?
+        System.out.println("With 400 mmHg: " + highest(mmHg(400).subtract(GIRAFFE_BRAIN)).format(Length.Unit.m));
     }
 
     /** The pressure at the bottom of a column of blood this high. */
     static Pressure pressureOfBlood(Length height) {
+        return pressureOfBlood(height, GRAVITY);
+    }
+
+    static Pressure pressureOfBlood(Length height, Acceleration gravity) {
         // DJUnits does not know the steps in between, so as(..) checks the unit when the program runs
-        return BLOOD.multiply(GRAVITY).multiply(height).as(Pressure.Unit.Pa);
+        return BLOOD.multiply(gravity).multiply(height).as(Pressure.Unit.Pa);
     }
 
     /** What the heart must give, so that 100 mmHg is left at the brain. */
@@ -55,7 +70,11 @@ public class GiraffeHeart {
 
     /** How high this pressure can lift blood, until nothing is left. */
     static Length highest(Pressure pressure) {
-        return meters(1).scaleBy(pressure.divide(pressureOfBlood(meters(1))).si);
+        return highest(pressure, GRAVITY);
+    }
+
+    static Length highest(Pressure pressure, Acceleration gravity) {
+        return meters(1).scaleBy(pressure.divide(pressureOfBlood(meters(1), gravity)).si);
     }
 
     static Length meters(double value) {

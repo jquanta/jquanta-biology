@@ -1,6 +1,6 @@
 # How many blood cells do you make every second?
 
-**Your blood looks the same every day. But while you read this sentence, your body makes millions of new blood cells. How many?**
+**Your blood looks the same every day. But your blood cells wear out, and your body makes new ones all day and all night. How many every second?**
 
 ![Red blood cells in a blood vessel](blood_cells.svg)
 
@@ -8,8 +8,6 @@
 - **Biology:** red blood cells, and how your body replaces them
 - **Java:** variables, methods and `return`
 - **You get:** a program that is almost finished. Only the calculations are missing.
-
-Guess first, and write it down: how many new red blood cells do you make every second? Ten? A thousand? A million?
 
 ## The biology: cells that wear out
 
@@ -41,6 +39,8 @@ Is Java not on your computer yet? Then do [Getting started](https://jquanta.dev/
 You see `null` five times. `null` means "nothing": the methods don't calculate anything yet. That is your job.
 
 There is also a file with tests: `src/test/java/jquanta/biology/exercises/level1/BloodCellsTest.java`. A test checks whether your method gives the right answer. The tests are still switched off.
+
+**Guess first:** how many new red blood cells do you make every second: about **a thousand**, **two million** or **a billion**?
 
 ## Step 1: count your cells
 
@@ -179,18 +179,59 @@ It refuses: a mass times a density is not a volume. In normal Java, you would ha
 
 ## How sure is this?
 
-The numbers are rounded, and no two people are the same. Many women have a bit less than 5 million cells per cubic millimeter, and many men a bit more. A red blood cell lives for 100 to 120 days. So is it exactly 2,411,265 per second? No. "Between 2 and 3 million" is an honest answer.
+- **Exact:** the calculation.
+- **From real sources:** all the numbers about blood. But they are rounded, and no two people are the same. Many women have a bit less than 5 million cells per cubic millimeter, and many men a bit more. A red blood cell lives for 100 to 120 days.
+- **Our choice:** a person of 50 kg in step 5.
+
+**Left out:**
+
+- Your body doesn't make the same number every second. If you lose blood, or live high in the mountains, it makes more.
+
+So is it exactly 2,411,265 per second? No. "Between 2 and 3 million" is an honest answer.
 
 ## Extra challenges
 
-- **While you sleep.** How many red blood cells do you make in a night of 8 hours?
-- **A football field.** One red blood cell has a surface of 136 square micrometers (`Area.Unit.mum2`). How big is the surface of all your cells together? A football field is about 7000 m². Why would a red blood cell need so much surface?
-- **Van Leeuwenhoek.** In 1674, he wrote that a red blood cell is 25,000 times smaller than a fine grain of sand. Suppose that he meant the volume, and that both are round balls. How wide was his grain of sand? Was it a fine one?
+**While you sleep.** How many red blood cells do you make in a night of 8 hours?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+About **69 billion**. That is more than 8 times as many as there are people on Earth.
+
+</details>
+
+**A football field.** One red blood cell has a surface of 136 square micrometers (`Area.Unit.mum2`). How big is the surface of all your cells together? A football field is about 7000 m². Why would a red blood cell need so much surface?
+
+<details>
+<summary>The answer</summary>
+
+3400 m², about **half a football field**. All oxygen has to go in and out through the surface of a cell. With more surface, that goes faster.
+
+</details>
+
+**Van Leeuwenhoek.** In 1674, he wrote that a red blood cell is 25,000 times smaller than a fine grain of sand. Suppose that he meant the volume, and that both are round balls. How wide was his grain of sand? Was it a fine one?
+
+<details>
+<summary>Hint</summary>
+
+A ball that is twice as wide has 2 × 2 × 2 = 8 times the volume. Now you know the volume, and want the width. `Math.cbrt(8)` gives you 2.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+0.2 millimeters. `Math.cbrt(25_000)` is about 29, so the grain was 29 times as wide as a cell of 7 micrometers. Fine sand is between 0.125 and 0.25 millimeters wide. So he was right!
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **Red blood cells:** how many there are, how long they live and how big they are, and what Van Leeuwenhoek wrote, come from [Red blood cell](https://en.wikipedia.org/wiki/Red_blood_cell) on Wikipedia. It also says that adults make about 2.4 million per second, the same as your program.
 - **Blood:** the 5 liters, the 7% and the density come from [Blood](https://en.wikipedia.org/wiki/Blood) on Wikipedia.
+- **Fine sand:** [Sand](https://en.wikipedia.org/wiki/Sand) on Wikipedia.
 - **Giving blood:** the 36 days come from [Blood donation](https://en.wikipedia.org/wiki/Blood_donation) on Wikipedia.
 
 **Next:** [A billion bacteria](a_billion_bacteria.md)

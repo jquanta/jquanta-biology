@@ -64,17 +64,41 @@ public class ShrewToWhaleTest {
         for (int i = 0; i < expected.length; i++) {
             Assertions.assertEquals(expected[i], ANIMALS.get(i).heartbeats() / 1e9, 0.006, ANIMALS.get(i).name());
         }
+        Assertions.assertEquals(2.9, 70 * YEAR.scaleBy(80).getInUnit(Duration.Unit.min) / 1e9, 0.05);
         Assertions.assertEquals(0.87, WHALE_BEATS_PER_MINUTE * WHALE_LIFE.getInUnit(Duration.Unit.min) / 1e9, 0.005);
-    }
-
-    @Test
-    public void testExtraChallengeSugar() {
-        Assertions.assertEquals(23, sugarPercent(SHREW), 0.5);
-        Assertions.assertEquals(0.7, sugarPercent(HUMAN), 0.05);
-        Assertions.assertEquals(0.4, sugarPercent(ELEPHANT), 0.05);
     }
 
     private static double watts(Power power) {
         return power.getInUnit(Power.Unit.W);
+    }
+
+    @Test
+    public void testExtraChallengeSugar() {
+        double[] grams = {1.9, 1.5, 7.8, 41, 458, 1699, 12_941};
+        double[] percent = {23, 8.3, 3.8, 1.9, 0.65, 0.49, 0.35};
+        for (int i = 0; i < grams.length; i++) {
+            Animal animal = ANIMALS.get(i);
+            Assertions.assertEquals(grams[i], sugar(animal).getInUnit(Mass.Unit.g), 0.01 * grams[i] + 0.05, animal.name());
+            Assertions.assertEquals(percent[i], sugarPercent(animal), 0.02 * percent[i], animal.name());
+        }
+    }
+
+    @Test
+    public void testExtraChallengeGiantMouse() {
+        Assertions.assertEquals(11.5, skin(ELEPHANT.mass()).getInUnit(Area.Unit.m2), 0.05);
+        double giant = perSquareMeter(scaleUp(MOUSE, ELEPHANT.mass(), 1), ELEPHANT.mass());
+        double elephant = perSquareMeter(ELEPHANT.atRest(), ELEPHANT.mass());
+        Assertions.assertEquals(4800, giant, 50);
+        Assertions.assertEquals(203, elephant, 1);
+        Assertions.assertEquals(82, perSquareMeter(MOUSE.atRest(), MOUSE.mass()), 0.5);
+        Assertions.assertEquals(24, giant / elephant, 0.5);
+    }
+
+    @Test
+    public void testExtraChallengeLeaveOneOut() {
+        for (Animal left : List.of(MOUSE, RAT, RABBIT, HUMAN, COW)) {
+            double slope = fit(without(left), animal -> watts(animal.atRest())).slope();
+            Assertions.assertTrue(slope > 0.685 && slope < 0.705, left.name() + ": " + slope);
+        }
     }
 }

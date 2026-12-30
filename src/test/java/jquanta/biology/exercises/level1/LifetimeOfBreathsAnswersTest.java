@@ -48,8 +48,14 @@ public class LifetimeOfBreathsAnswersTest {
     /** The extra challenge: a closed classroom of 150 cubic meters with 30 students, for one hour. */
     @Test
     public void testExtraChallengeClassroom() {
-        Volume used = airIn(QUIET, new Duration(1, Duration.Unit.h)).scaleBy(30 * (OXYGEN_IN - OXYGEN_OUT));
+        Volume used = oxygenUsed(QUIET, 30, new Duration(1, Duration.Unit.h));
         Assertions.assertEquals(630, used.getInUnit(Volume.Unit.L), 0.5);
         Assertions.assertEquals(0.42, 100 * used.divide(new Volume(150, Volume.Unit.m3)).si, 0.005);
+    }
+
+    /** The extra challenge: 2 hours of sport every week, for 80 years. */
+    @Test
+    public void testExtraChallengeSport() {
+        Assertions.assertEquals(6.6, extraPools(new FlowVolume(40, FlowVolume.Unit.L_min), QUIET), 0.05);
     }
 }

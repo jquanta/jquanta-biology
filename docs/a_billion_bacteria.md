@@ -11,13 +11,13 @@
 
 Do [How many blood cells do you make every second?](blood_cells.md) first, if you have never used DJUnits.
 
-Guess first, and write it down: how long does it take until one bacterium has become a billion? A day? A month? A year?
-
 ## The biology: two by two
 
 Bacteria don't lay eggs or have babies. One bacterium grows, and splits into two that are the same. If it's warm and there is plenty of food, some kinds do that every 20 minutes. One of them is *E. coli*, which lives in your gut. Most kinds of it are harmless.
 
 Antonie van Leeuwenhoek was the first person who saw bacteria. In 1683, he wrote about the ones that he found between his own teeth.
+
+**Guess first:** suppose that the bacteria never stop doubling. When are they together as heavy as the whole Earth: after **two days**, **two months** or **two years**?
 
 ## Step 1: a billion
 
@@ -67,14 +67,12 @@ Change your program, so that it doubles a `Mass` instead of a number. Make a met
 2. When are they as heavy as you?
 3. When are they as heavy as the Earth? It has a mass of 5.97 × 10²⁴ kg, which you write as `5.97e24`.
 
-Guess the last one before you run it.
-
 <details>
 <summary>The answer</summary>
 
-1. Only 1 milligram, much less than a grain of rice.
+1. Only 1 milligram.
 2. After less than 19 hours.
-3. After a bit more than **44 hours**. That is less than two days!
+3. After a bit more than **44 hours**. That is less than **two days**! How close was your guess?
 
 From one to a billion takes 10 hours, and from you to the whole Earth takes only 26 hours more. Every doubling adds as much as everything before it. This is called *exponential growth*.
 
@@ -166,21 +164,55 @@ A fridge doesn't kill bacteria. It only slows them down. Heating the chicken wel
 
 ## How sure is this?
 
-20 minutes is about the fastest that *E. coli* can do, in a laboratory with the best food. In nature, it's nearly always slower. The formula for the food is a simple model: real bacteria also need some time to get started, and many die when the food is gone. The 10 hours for the fridge are only an example, because it depends on the kind of bacterium.
+- **Exact:** 30 doublings make a billion, and 30 times 20 minutes is 10 hours.
+- **From real sources:** the 20 minutes, the mass of one bacterium, a billion in a milliliter, and the mass of the Earth. But 20 minutes is about the fastest that *E. coli* can do, in a laboratory with the best food. In nature, it's nearly always slower.
+- **Our choice:** 1000 bacteria on the chicken, and 10 hours to double in the fridge. It depends on the kind of bacterium.
 
-But the most important answer doesn't depend on any of that: something that keeps doubling always runs into a limit.
+**Left out:**
+
+- Real bacteria need some time before they start to grow.
+- Many of them die when the food is gone.
+
+So your times can be hours or even days off. But the most important answer doesn't depend on any of that: something that keeps doubling always runs into a limit.
 
 ## Extra challenges
 
-- **An antibiotic** kills 999 of every 1000 bacteria in a patient. How long does it take until there are as many as before? So why is one pill not enough?
-- **Twice as much food.** Use a tube of 20 milliliters instead of 10. How much longer can the bacteria grow? Guess first!
-- **The last day.** A pond is covered by duckweed that doubles every day. After 30 days, the pond is full. When was it half full?
+**An antibiotic** kills 999 of every 1000 bacteria in a patient. How long does it take until there are as many as before? So why is one pill not enough?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+After 10 doublings, so **3 hours and 20 minutes**. The last few bacteria are enough to start all over again. With the next pills, you kill the ones that are left before they can do that.
+
+</details>
+
+**Twice as much food.** Use a tube of 20 milliliters instead of 10. How much longer can the bacteria grow? What do you think?
+
+<details>
+<summary>The answer</summary>
+
+Only **20 minutes** longer. The small tube is half full after 11 hours, and the large one after 11 hours and 20 minutes. Twice as much food is just one more doubling.
+
+</details>
+
+**The last day.** A pond is covered by duckweed that doubles every day. After 30 days, the pond is full. When was it half full?
+
+<details>
+<summary>The answer</summary>
+
+On **day 29**. Go back one day, and you halve it. On day 25, only 3% was covered. Would you have been worried on that day?
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **20 minutes:** [Escherichia coli](https://en.wikipedia.org/wiki/Escherichia_coli) on Wikipedia.
 - **The mass of one bacterium:** [BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101789), a rule of thumb.
-- **A billion in a milliliter:** [SnapShot: key numbers in biology](https://alum.mit.edu/www/nslavov/Slavov-Lab-Publications/Protocols/KeyNumbers.pdf), by Uri Moran, Rob Phillips and Ron Milo.
+- **A billion in a milliliter:** [BioNumbers](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108441), measured in a full tube of another bacterium, *Bacillus subtilis*.
+- **How they start slowly, and die at the end:** [Bacterial growth](https://en.wikipedia.org/wiki/Bacterial_growth) on Wikipedia.
+- **The bacteria between his teeth:** [Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek) on Wikipedia.
 - **The mass of the Earth:** [Earth mass](https://en.wikipedia.org/wiki/Earth_mass) on Wikipedia.
 
 ## Go on in JQuanta Health

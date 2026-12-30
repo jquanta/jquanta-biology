@@ -11,6 +11,11 @@ Our first exercise with real data: 344 penguins from Antarctica.
 ### The exercises
 
 - New in level 2: Which penguin is this? Your program learns to tell three species apart, from the length of a beak and a wing. Some numbers are missing, so you also find out if you can trust the others. With tests that you switch on yourself.
+- We read all 16 exercises again, and checked every number and every source. They all have a guess at the start now, a part that tells you how sure the answer is, answers to the extra challenges, and a line that tells you where to find the solution.
+- Caffeine at night: a cup of coffee has 60 mg of caffeine now, and no longer 85. The Dutch nutrition center changed its number, and its advice for children and teenagers. So all answers about coffee are new.
+- The wolves: with three separate herds, you find out that the red deer are in trouble first.
+- The hummingbird: does a short nap save fat? The answer is in a table now.
+- From shrew to blue whale: how often does your own heart beat in 80 years?
 - On two exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
 
 ## 0.2.0 (29 December 2026)

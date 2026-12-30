@@ -113,4 +113,17 @@ public class BrainPowerTest {
         }
         return best;
     }
+
+    @Test
+    public void testExtraChallengeBreakfast() {
+        Power brain = powerOf(energyIn(BRAIN_GLUCOSE));
+        Assertions.assertEquals(14.5, howLong(new Energy(200, Energy.Unit.kcal), brain).getInUnit(Duration.Unit.h), 0.05);
+    }
+
+    @Test
+    public void testStep5TheBrainOfAGirl() {
+        Assertions.assertEquals(22, powerOf(energyIn(GIRLS_GLUCOSE[13])).getInUnit(Power.Unit.W), 0.5);
+        Assertions.assertEquals(41, brainShare(BOYS_GLUCOSE[1], BOYS_RESTING[1]), 0.5);
+        Assertions.assertEquals(43, brainShare(GIRLS_GLUCOSE[1], GIRLS_RESTING[1]), 0.5);
+    }
 }

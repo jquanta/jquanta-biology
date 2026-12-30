@@ -61,7 +61,8 @@ public class ShrewToWhale {
 
         // Step 2
         for (double exponent : new double[] {1, 2.0 / 3, 3.0 / 4}) {
-            System.out.printf("Elephant, with exponent %.2f: %s%n", exponent, scaleUp(MOUSE, ELEPHANT.mass(), exponent).format(Power.Unit.W));
+            System.out.printf("Elephant, with exponent %.2f: %s%n", 
+                    exponent, scaleUp(MOUSE, ELEPHANT.mass(), exponent).format(Power.Unit.W));
         }
 
         // Step 3
@@ -83,7 +84,8 @@ public class ShrewToWhale {
         Power whale = predict(power, BLUE_WHALE);
         System.out.println("Blue whale: " + whale.format(Power.Unit.kW));
         System.out.printf("With exponent 2/3: %s, with 3/4: %s%n",
-                scaleUp(ELEPHANT, BLUE_WHALE, 2.0 / 3).format(Power.Unit.kW), scaleUp(ELEPHANT, BLUE_WHALE, 0.75).format(Power.Unit.kW));
+                scaleUp(ELEPHANT, BLUE_WHALE, 2.0 / 3).format(Power.Unit.kW),
+                scaleUp(ELEPHANT, BLUE_WHALE, 0.75).format(Power.Unit.kW));
 
         // Step 4
         Line heart = fit(ANIMALS, Animal::beatsPerMinute);
@@ -105,9 +107,42 @@ public class ShrewToWhale {
         beats.show();
 
         // Extra challenge: how much sugar a day, as a part of your mass
-        for (Animal animal : List.of(SHREW, HUMAN, ELEPHANT)) {
-            System.out.printf("%s: %.1f%% of its mass in sugar a day%n", animal.name(), sugarPercent(animal));
+        for (Animal animal : ANIMALS) {
+            System.out.printf("%s: %.1f g of sugar a day, %.2f%% of its mass%n",
+                    animal.name(), sugar(animal).getInUnit(Mass.Unit.g), sugarPercent(animal));
         }
+
+        // Extra challenge: a giant mouse
+        Power giant = scaleUp(MOUSE, ELEPHANT.mass(), 1);
+        System.out.printf("A giant mouse: %s on %s, so %.0f W for each square meter%n", giant.format(Power.Unit.kW),
+                skin(ELEPHANT.mass()).format(Area.Unit.m2), perSquareMeter(giant, ELEPHANT.mass()));
+        for (Animal animal : List.of(ELEPHANT, MOUSE)) {
+            System.out.printf("A real %s: %.0f W for each square meter%n",
+                    animal.name().toLowerCase(), perSquareMeter(animal.atRest(), animal.mass()));
+        }
+
+        // Extra challenge: how sure is your slope?
+        for (Animal left : ANIMALS) {
+            Line others = fit(without(left), animal -> animal.atRest().getInUnit(Power.Unit.W));
+            System.out.printf("Without the %s: %.2f%n", left.name().toLowerCase(), others.slope());
+        }
+    }
+
+    /** The skin of an animal with this mass, as if it were a ball with the density of water. */
+    static Area skin(Mass mass) {
+        double cubicMeters = mass.getInUnit(Mass.Unit.kg) / 1000;
+        double radius = Math.cbrt(3 * cubicMeters / (4 * Math.PI));
+        return new Area(4 * Math.PI * radius * radius, Area.Unit.m2);
+    }
+
+    static double perSquareMeter(Power power, Mass mass) {
+        return power.getInUnit(Power.Unit.W) / skin(mass).getInUnit(Area.Unit.m2);
+    }
+
+    /** How much sugar the animal burns at rest in one day. */
+    static Mass sugar(Animal animal) {
+        Energy day = animal.atRest().multiply(new Duration(1, Duration.Unit.day));
+        return new Mass(day.divide(ENERGY_PER_GRAM_OF_SUGAR).si, Mass.Unit.g);
     }
 
     /** The power that an animal of another mass would have, if power grows with mass to this exponent. */
@@ -147,8 +182,6 @@ public class ShrewToWhale {
 
     /** How much sugar the animal burns at rest in one day, as a percentage of its own mass. */
     static double sugarPercent(Animal animal) {
-        Energy day = animal.atRest().multiply(new Duration(1, Duration.Unit.day));
-        Mass sugar = new Mass(day.divide(ENERGY_PER_GRAM_OF_SUGAR).si, Mass.Unit.g);
-        return 100 * sugar.divide(animal.mass()).si;
+        return 100 * sugar(animal).divide(animal.mass()).si;
     }
 }

@@ -11,8 +11,6 @@
 
 It helps if you have made a simulation before, such as [The big drop](https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics.
 
-Guess first, and write it down: how long would oxygen need from your lungs to your toes if your blood stood still? A minute? An hour? A day?
-
 ## The biology: a molecule without a plan
 
 Every cell in your body needs oxygen. You breathe it in, and it has to get from your lungs to your toes, about 1 meter away.
@@ -20,6 +18,8 @@ Every cell in your body needs oxygen. You breathe it in, and it has to get from 
 In water, every molecule is bumped by its neighbors, all the time and from all sides. So an oxygen molecule moves, but without a plan: a bit to the left, a bit to the right, a bit back again. This wandering is called *diffusion*. You are mostly water, so it happens in you as well.
 
 You can see it at home. Let a glass of water stand until it doesn't move anymore, and carefully put in one drop of ink or food coloring. Leave it alone, and look again after an hour. Then do the same with a second glass, and stir.
+
+**Guess first:** how long would oxygen need from your lungs to your toes if your blood stood still: about **a day**, **a month** or **10 years**?
 
 ## Step 1: let it wander
 
@@ -138,7 +138,7 @@ For 30 beats in 26 seconds:
 
 1. 4.8 liters per minute.
 2. About 1 minute. A volume divided by a flow is a duration.
-3. About 7000 liters, or 45 full bathtubs.
+3. About 7000 liters. So all your blood goes around about 1400 times a day.
 
 Your own heart is smaller, but you also have less blood. So for you it's about a minute as well.
 
@@ -182,24 +182,75 @@ So your body uses both: **your heart for the long way, and wandering for the las
 
 </details>
 
-August Krogh, a scientist in Copenhagen, wanted to know how your muscles get more oxygen when you move. He discovered that most capillaries in a muscle are closed while you rest, and open when you start to work. Then there is always one close by. In 1920, he received the Nobel Prize for it.
+August Krogh, a scientist in Copenhagen, wanted to know how your muscles get more oxygen when you move. His answer: most capillaries in a muscle are closed while you rest, and they open when you start to work. In 1920, he received the Nobel Prize for it.
+
+Today, scientists can look much better. They see that blood flows through most of the capillaries all the time, even when you rest. So a part of his answer was wrong, and later scientists found out. That is how science works, even with a Nobel Prize.
 
 ## How sure is this?
 
-The numbers are rounded, and no two people are the same. Oxygen wanders faster in one part of your body than in another, so it could also be 7 years. But whether it's 7 or 10 doesn't matter here: you can't wait for it. In biology, an answer that is roughly right often tells you enough.
+- **By chance:** your molecules toss a coin, so every run gives a slightly different distance.
+- **From real sources:** how fast oxygen wanders, how much a heart pumps, how thick a flatworm is, and how far your cells are from a capillary.
+- **Our choice:** 1 meter from your lungs to your toes, and round numbers for the steps.
+
+**Left out:**
+
+- Oxygen wanders faster in one part of your body than in another.
+- The cells along the way use up the oxygen before it arrives.
+
+So 10 years could also be 7 years. But that doesn't matter here: you can't wait for it. In biology, an answer that is roughly right often tells you enough.
 
 ## Extra challenges
 
-- **The elephant and the mouse.** The heart of an elephant beats about 30 times a minute, and that of a mouse about 600 times. Look up how old they get. How many times does each heart beat in a whole life? And yours?
-- **Three directions.** Your molecule only goes left and right. Let it go up, down, forward and backward as well. Does "four times as long is twice as far" still hold?
-- **A race.** How far must two places be apart before it's faster to go with the blood than to wander? Blood flows through a capillary at about 1 millimeter per second.
+**The elephant and the mouse.** The heart of an elephant beats about 30 times a minute, and that of a mouse about 600 times. Look up how old they get. How many times does each heart beat in a whole life? And yours?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+| | Beats in a minute | Years | Beats in a life |
+|---|---|---|---|
+| Mouse | 600 | 2.5 | 0.8 billion |
+| Elephant | 30 | 65 | 1.0 billion |
+| You | 70 | 80 | **2.9 billion** |
+
+The mouse and the elephant get almost the same number! You get about three times as many. In [From shrew to blue whale](from_shrew_to_whale.md) you find out more about this.
+
+</details>
+
+**Three directions.** Your molecule only goes left and right. Let it go up, down, forward and backward as well. Does "four times as long is twice as far" still hold?
+
+<details>
+<summary>Hint: how far is that, with three directions?</summary>
+
+Keep three numbers: left or right, forward or backward, and up or down. Then the distance is `Math.sqrt(x * x + y * y + z * z)`.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+**Yes.** After 100 steps, a molecule is about 9.2 micrometers from the start, and after 400 steps about 18.4. The distances are a bit different, but the rule is the same.
+
+</details>
+
+**A race.** How far must two places be apart before it's faster to go with the blood than to wander? Blood flows through a capillary at about 0.3 millimeters per second.
+
+<details>
+<summary>The answer</summary>
+
+About **11 micrometers**, about as wide as one cell. For anything shorter, wandering wins. For anything longer, the blood wins, and the longer the way, the more it wins.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **How fast oxygen wanders:** 2.6 billionths of a square meter per second in [water of 37 °C](https://pmc.ncbi.nlm.nih.gov/articles/PMC6187926/), and 3.6 in the [liver of a rat](https://bionumbers.hms.harvard.edu/bionumber.aspx?id=115125). The steps in this exercise fit 2.5.
 - **The heart:** [Human Physiology](https://iu.pressbooks.pub/humanphys/chapter/cardiac-output/), Indiana University.
 - **The flatworm:** it has [no heart and no blood](https://en.wikipedia.org/wiki/Flatworm), and its thickness comes from a [lecture](https://www.math.fsu.edu/~mesterto/Courses/MAC2311/Notes/Lecture15.pdf) at Florida State University.
 - **The distance to a capillary:** [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26848/).
-- **August Krogh:** [The Nobel Prize](https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/).
+- **August Krogh:** [The Nobel Prize](https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/). What scientists think today comes from [an overview by David Poole](https://pmc.ncbi.nlm.nih.gov/articles/PMC6850982/) (2019).
+- **How fast blood flows in a capillary:** [Hemodynamics](https://en.wikipedia.org/wiki/Hemodynamics) on Wikipedia.
+- **The animals:** [Heart rate](https://en.wikipedia.org/wiki/Heart_rate), [House mouse](https://en.wikipedia.org/wiki/House_mouse) and [Elephant](https://en.wikipedia.org/wiki/Elephant) on Wikipedia.
 
 **Next:** [When do you feel your toe?](the_stubbed_toe.md)

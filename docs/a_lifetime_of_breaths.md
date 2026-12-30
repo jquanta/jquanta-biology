@@ -11,8 +11,6 @@
 
 Do [How many blood cells do you make every second?](blood_cells.md) first, if you have never used DJUnits.
 
-Guess first, and write it down: how many swimming pools can you fill with the air of your whole life? 1? 10? 100? Think of a big Olympic pool, of 2,500 cubic meters.
-
 ## The biology: in and out
 
 Your body needs oxygen to get energy out of your food. That oxygen comes from the air. When you breathe in, about 21% of the air is oxygen. When you breathe out, about 16% is left. So your body takes only a small part of it.
@@ -39,6 +37,8 @@ Trees do the opposite. In the light, their leaves make sugar out of carbon dioxi
 | `volume.multiply(density)` | a `Mass` |
 | `volume.divide(volume)` or `mass.divide(mass)` | a `Dimensionless`: a plain number. `.si` gives you the `double` |
 | `volume.format(Volume.Unit.L)` | a text with the volume in liters |
+
+**Guess first:** how many swimming pools can you fill with the air of your whole life: **1**, **10** or **more than 100**? Think of a big Olympic pool, of 2,500 cubic meters.
 
 ## Step 1: one minute
 
@@ -88,7 +88,7 @@ return flow.multiply(time);
 
 - **A day:** 10,080 liters.
 - **A lifetime:** about 294,000 cubic meters.
-- **Swimming pools:** 118.
+- **Swimming pools:** 118, so **more than 100**.
 - **Breaths:** 589 million.
 
 That is if you sit still for 80 years. You don't, so the real number is higher.
@@ -181,22 +181,51 @@ So trees are important for other reasons. They store carbon, they give shade, th
 
 ## How sure is this?
 
-- **Measured:** the size of a quiet breath, and the oxygen in the air that goes in and out. The numbers for running come from a hard exercise test of 148 children and teenagers, who were 14 years old on average. Doctors tested them because they were often short of breath, so a trained runner can breathe much more.
+- **From real sources:** the size of a quiet breath, the oxygen in the air that goes in and out, and the oxygen of the trees. The numbers for running come from a hard exercise test of 148 children and teenagers, who were 14 years old on average. Doctors tested them because they were often short of breath, so a trained runner can breathe much more.
 - **Our choice:** 14 breaths in a minute (12 to 20 is normal), 80 years, and 16% oxygen in the air that comes out (it can be less, down to 13.6%).
-- **Left out:** a baby takes smaller and faster breaths, and you move, play sports and sleep. The trees are from cities in the United States. A tree in a dark forest grows more slowly.
+
+**Left out:**
+
+- A baby takes smaller and faster breaths.
+- You move, play sports and sleep.
+- The trees are from cities in the United States. A tree in a dark forest grows more slowly.
+
+So your real number of pools is not exactly 118. It's probably higher, but "more than 100" is safe.
 
 ## Extra challenges
 
-- **Your own breath.** Sit still, and count your breaths for a minute. Change `QUIET_BREATHS_PER_MINUTE`. How many swimming pools is it now? Counting changes how you breathe, so ask somebody else to count too.
-- **A closed classroom.** A classroom of 150 cubic meters has 30 students in it, and all windows are closed. How many liters of oxygen do they use in one hour? Which part of the air is that? Does the oxygen run out? So why should you open a window?
-- **Two hours of sport.** Suppose that you play sports for 2 hours a week, with 40 liters a minute. How many more swimming pools is that in your life?
+**Your own breath.** Sit still, and count your breaths for a minute. Change `QUIET_BREATHS_PER_MINUTE`. How many swimming pools is it now? Counting changes how you breathe, so ask somebody else to count too.
 
-## Where the numbers come from
+**A closed classroom.** A classroom of 150 cubic meters has 30 students in it, and all windows are closed. How many liters of oxygen do they use in one hour? Which part of the air is that? Does the oxygen run out? So why should you open a window?
+
+<details>
+<summary>The answer</summary>
+
+They use **630 liters**, and that is only 0.4% of the air. The oxygen goes from 21% to 20.6%, so it doesn't run out.
+
+But almost as much carbon dioxide comes in its place. Outside, only 0.04% of the air is carbon dioxide. After one hour, your classroom has about **ten times** as much. That is why you should open a window!
+
+</details>
+
+**Two hours of sport.** Suppose that you play sports for 2 hours a week, with 40 liters a minute. How many more swimming pools is that in your life?
+
+<details>
+<summary>The answer</summary>
+
+**Between 6 and 7** more. You sit still for so many hours that sport doesn't change the total much. But your heart and your muscles do notice it.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **One breath:** [Tidal volume](https://en.wikipedia.org/wiki/Tidal_volume) on Wikipedia.
 - **Breaths in a minute:** [What your respiratory rate says about your health](https://www.lung.org/blog/respiratory-rate-vital-signs), American Lung Association.
 - **Running very hard:** [Ventilatory limitation of exercise in pediatric subjects evaluated for exertional dyspnea](https://pmc.ncbi.nlm.nih.gov/articles/PMC6361738) (2019), table 2.
 - **The oxygen in the air, in and out:** [Breathing](https://en.wikipedia.org/wiki/Breathing) on Wikipedia.
+- **Carbon dioxide:** [Breathing](https://en.wikipedia.org/wiki/Breathing) for the air that comes out, and [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) for the air outside, both on Wikipedia.
+- **The elephant:** [Asian elephant](https://en.wikipedia.org/wiki/Asian_elephant) on Wikipedia: about 4 metric tons for a male.
 - **The trees, the 0.84 kg a day, and why it doesn't matter:** [Oxygen production by urban trees in the United States](https://auf.isa-arbor.com/content/isa/33/3/220.full.pdf) by David Nowak, Robert Hoehn and Daniel Crane (2007). They give the trunks in inches.
 
 **Next:** [What lives in a drop of canal water?](a_drop_of_canal_water.md)

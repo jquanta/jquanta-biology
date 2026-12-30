@@ -47,9 +47,23 @@ public class StubbedToe {
         System.out.printf("That is %.0f%%%n", 100 * inNerves.divide(perPerson).si);
 
         // Extra challenge: a hot pan
-        Duration toSpine = travelTime(meters(0.8), Nerve.SHARP_PAIN);
-        Duration toMuscle = travelTime(meters(0.6), Nerve.TOUCH);
-        System.out.println("Reflex: " + toSpine.add(toMuscle).format(Duration.Unit.ms));
+        System.out.println("Reflex: " + reflex().format(Duration.Unit.ms));
+
+        // Extra challenge: no myelin
+        for (Nerve nerve : new Nerve[] {Nerve.TOUCH, Nerve.DULL_PAIN}) {
+            System.out.println("A ball flies on, with the nerves for " + nerve + ": "
+                    + ballFlies(meters(0.8), nerve).format(Length.Unit.m));
+        }
+    }
+
+    /** Extra: the message goes from your hand to your back, and from there to your muscles. */
+    static Duration reflex() {
+        return travelTime(meters(0.8), Nerve.SHARP_PAIN).add(travelTime(meters(0.6), Nerve.TOUCH));
+    }
+
+    /** Extra: how far a ball of 10 m/s flies, while the message goes from your hand to your brain. */
+    static Length ballFlies(Length handToBrain, Nerve nerve) {
+        return new Speed(10, Speed.Unit.m_s).multiply(travelTime(handToBrain, nerve));
     }
 
     static Duration travelTime(Length distance, Nerve nerve) {

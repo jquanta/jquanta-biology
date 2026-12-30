@@ -24,6 +24,10 @@ public class LeavesOrPanels {
 
     static final double PANEL = 0.22;
 
+    /** The land of the Netherlands, and all the energy that the country used in 2025. */
+    static final Area LAND = new Area(34_000, Area.Unit.km2);
+    static final Energy USED_IN_A_YEAR = new Energy(2600, Energy.Unit.PJ);
+
     /** Which part of the energy is left after each step in a leaf. */
     static final double[] STEPS_IN_A_LEAF = {0.53, 0.70, 0.76, 0.32, 0.60};
 
@@ -37,7 +41,8 @@ public class LeavesOrPanels {
         Mass corn = perSquareMeter(CORN_PER_HECTARE, HECTARE);
         System.out.println("Corn on 1 m2: " + corn.format(Mass.Unit.kg) + ", with " + energyIn(corn).format(Energy.Unit.MJ));
         System.out.printf("Corn stores %.2f%% of the sunlight%n", percent(energyIn(corn), sun));
-        System.out.printf("Forest: %s, %.2f%%%n", energyIn(FOREST_PER_M2).format(Energy.Unit.MJ), percent(energyIn(FOREST_PER_M2), sun));
+        System.out.printf("Forest: %s, %.2f%%%n",
+                energyIn(FOREST_PER_M2).format(Energy.Unit.MJ), percent(energyIn(FOREST_PER_M2), sun));
 
         // Step 3
         Energy panel = sun.scaleBy(PANEL);
@@ -67,6 +72,25 @@ public class LeavesOrPanels {
         Energy food = new Energy(2000, Energy.Unit.kcal).scaleBy(365);
         System.out.println("Your food in a year: " + food.format(Energy.Unit.MJ));
         System.out.println("Corn field for one person: " + areaFor(food, energyIn(corn)).format(Area.Unit.m2));
+
+        // Extra challenge: drive or eat
+        double electric = kilometers(panel, 0.2);
+        double alcohol = kilometers(energyIn(corn).scaleBy(0.5), 0.6);
+        System.out.printf("On 1 m2 of panel: %.0f km. On 1 m2 of corn: %.1f km, %.0f times less%n",
+                electric, alcohol, electric / alcohol);
+
+        // Extra challenge: half and half
+        Energy fromPanels = panel.divideBy(3);
+        Energy fromCorn = energyIn(corn).scaleBy(0.8);
+        System.out.println("Panels above corn: " + fromPanels.format(Energy.Unit.MJ) + " and " + fromCorn.format(Energy.Unit.MJ)
+                + ", together " + fromPanels.add(fromCorn).format(Energy.Unit.MJ));
+
+        // Extra challenge: the whole country
+        Energy country = sun.scaleBy(LAND.divide(ONE_M2).si);
+        System.out.println("Sunlight on the Netherlands: " + country.format(Energy.Unit.TWh)
+                + ", or " + country.format(Energy.Unit.PJ));
+        System.out.printf("Panels on %.1f%% of the land make as much as the country uses%n",
+                percent(USED_IN_A_YEAR, country.scaleBy(PANEL)));
     }
 
     /** The sunlight on one square meter, from the first month to the last. January is 0. */
@@ -104,5 +128,10 @@ public class LeavesOrPanels {
     /** How much land you need for this much energy. */
     static Area areaFor(Energy energy, Energy perSquareMeter) {
         return ONE_M2.scaleBy(energy.divide(perSquareMeter).si);
+    }
+
+    /** How far a car drives on this energy, if it needs this many kWh for one kilometer. */
+    static double kilometers(Energy energy, double kWhPerKilometer) {
+        return energy.getInUnit(Energy.Unit.kWh) / kWhPerKilometer;
     }
 }

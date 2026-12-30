@@ -11,8 +11,6 @@
 
 It helps if you have made a simulation with small steps before, such as [The big drop](https://jquanta.dev/physics/exercises/docs/level-1/3_the_big_drop/the_big_drop.html) in JQuanta Physics.
 
-Guess first: how many hours can your bird stay warm on a quarter of a gram of fat?
-
 ## Your hummingbird
 
 | | |
@@ -34,6 +32,8 @@ The bigger the difference in temperature, the more heat leaks away:
 **heat lost per second = leak × (body temperature − air temperature)**
 
 Small animals have a problem. They have a lot of skin for such a little body, and only little fat to burn. And your hummingbird weighs about as much as a 2 cent euro coin.
+
+**Guess first:** the air is 10 °C, and your bird has a quarter of a gram of fat. How long can it stay warm: about **1 hour**, **4 hours** or **8 hours**?
 
 ## Step 1: how fast does the heat leak?
 
@@ -79,7 +79,7 @@ Your bird stays warm all night, and has 250 mg of fat. Does it survive a night o
 <summary>The answer</summary>
 
 - **20 °C:** yes, with 56 mg left.
-- **10 °C:** no. After 8.1 hours the fat is gone, almost two hours before sunrise.
+- **10 °C:** no. After **8.1 hours**, the fat is gone, almost two hours before sunrise.
 
 But real hummingbirds do survive such nights. Some live high in the mountains, where it's even colder.
 
@@ -211,19 +211,61 @@ Before they fly south in autumn, the rule changes. Then they use torpor to *save
 
 ## How sure is this?
 
-- **Measured:** the 194 mg, the 5% of the heat in torpor, the limit of 5% of the body mass, and the energy in fat.
+- **Exact:** the calculation, if you make the steps small enough. Try steps of 1 second, and look if your answer changes.
+- **From real sources:** the 194 mg, the 5% of the heat in torpor, the limit of 5% of the body mass, and the energy in fat.
 - **Our choice:** a bird of exactly 3 grams with 250 mg of fat, a night of 10 hours, 0.5 W at most, and 3.5 J for each gram and degree. Your own choices are just as good. Try what changes!
-- **Left out:** the air is equally cold all night, there is no wind, and the heat leaks equally fast in torpor. If its body gets close to freezing, a real bird turns its heater up a bit. Yours doesn't, so don't use this program below 5 °C.
+
+**Left out:**
+
+- The air is equally cold all night, and there is no wind.
+- The heat leaks equally fast in torpor.
+- If its body gets close to freezing, a real bird turns its heater up a bit. Yours doesn't, so don't use this program below 5 °C.
+
+You checked your model twice. It said 31 mg per hour, and scientists measured about 34. It said 11.4 °C, and they measured about 13. So your numbers can be about 10% off, but the trick clearly works.
 
 ## Extra challenges
 
-- **Short naps.** Warming up costs fat. How long must a bird stay in torpor, before it saves anything?
-- **A real night.** Let the air cool down slowly, from 15 °C at sunset to 5 °C at sunrise. What is the best rule now?
-- **You.** Suppose you weigh 60 kg and cool down to 10 °C. How much fat does it take to warm you up again? And how long, with 1000 W? Why is this a trick for small animals?
+**Short naps.** Warming up costs fat. Does the bird save anything if it goes into torpor for only 5 minutes? And for an hour? Count the warming up as well, in air of 10 °C.
+
+<details>
+<summary>The answer</summary>
+
+| In torpor | Fat burned | If it had stayed warm |
+|---|---|---|
+| 5 minutes | 4.8 mg | 5.5 mg |
+| 15 minutes | 9 mg | 13 mg |
+| 1 hour | 13 mg | 38 mg |
+| 2 hours | 15 mg | 69 mg |
+
+In our model, **every nap saves fat**, but a short one saves almost nothing. Most of the fat goes to the warming up, and that costs about the same after one hour as after two.
+
+</details>
+
+**A real night.** Let the air cool down slowly, from 15 °C at sunset to 5 °C at sunrise. Does that change which rule is best?
+
+<details>
+<summary>The answer</summary>
+
+No. Going into torpor **at sunset** still saves the most: 196 mg is left. With the 5% rule, it is 101 mg. A bird that stays warm lives for 8.4 hours. On average, this night is just as cold as the one of 10 °C, so all numbers stay close to the old ones.
+
+</details>
+
+**You.** Suppose you weigh 60 kg and cool down to 10 °C. How much fat does it take to warm you up again? And how long, with 1000 W? Why is this a trick for small animals?
+
+<details>
+<summary>The answer</summary>
+
+**153 grams** of fat, and **1.6 hours**, even if no heat leaks away. The bird needs less than 8 mg.
+
+You are 20,000 times as heavy as the bird, but 1000 W is only 2,000 times as much as its 0.5 W. So warming up takes you 10 times as long. And a large body cools down slowly as well, so you would save much less in one night.
+
+</details>
 
 Never try to get cold yourself. Humans can't do this: a body temperature below 35 °C is already dangerous.
 
-## Where the numbers come from
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The fat in a warm night, the energy in fat, and the 5% limit:** [Reversal of the adipostat control of torpor during migration in hummingbirds](https://doi.org/10.7554/eLife.70062) (2021).
 - **The body temperature and the energy in torpor:** [The mitochondrial physiology of torpor in ruby-throated hummingbirds](https://doi.org/10.1242/jeb.248027) (2024).

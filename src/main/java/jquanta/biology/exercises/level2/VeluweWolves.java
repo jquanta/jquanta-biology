@@ -83,16 +83,67 @@ public class VeluweWolves {
 
         // Step 6
         double eaten = kills(REAL_PACKS * PACK);
-        System.out.printf("%d packs eat %s animals, %.0f%% of the new ones%n", REAL_PACKS, count(eaten), 100 * eaten / newAnimals);
+        System.out.printf("%d packs eat %s animals, %.0f%% of the new ones%n",
+                REAL_PACKS, count(eaten), 100 * eaten / newAnimals);
         ArealObjectDensity wolves = density(REAL_PACKS * PACK, VELUWE);
         System.out.println("Wolves: " + wolves.format(PER_KM2) + ", prey per wolf: " + count(prey.divide(wolves).si));
 
-        // Extra challenges
-        System.out.printf("No acorns: %.1f packs. Many acorns: %.1f packs%n",
-                packsFed(newAnimals(RED_DEER_GROWTH, 0, ROE_DEER_GROWTH), PACK),
-                packsFed(newAnimals(RED_DEER_GROWTH, 200, ROE_DEER_GROWTH), PACK));
+        // Extra challenges: a year without acorns, a year with many of them, and big packs
+        double noAcorns = newAnimals(RED_DEER_GROWTH, 0, ROE_DEER_GROWTH);
+        System.out.printf("No acorns: %s new animals, %.1f packs. The real packs eat %.0f%% of them%n",
+                count(noAcorns), packsFed(noAcorns, PACK), 100 * eaten / noAcorns);
+        System.out.printf("Many acorns: %.1f packs%n", packsFed(newAnimals(RED_DEER_GROWTH, 200, ROE_DEER_GROWTH), PACK));
         System.out.printf("Packs of 13: %.1f packs, and 7 of them eat %.0f%% of the new animals%n",
                 packsFed(newAnimals, 13), 100 * kills(REAL_PACKS * 13) / newAnimals);
+
+        // Extra challenge: three herds
+        for (Herd herd : HERDS) {
+            System.out.println(herd.name + " with 25 packs: "
+                    + herd.overYears(25, 8).stream().map(VeluweWolves::count).toList());
+            System.out.printf("The %s can feed %.1f packs%n", herd.name, herd.packsFed());
+        }
+
+        // Extra challenge: more than a hundred wolves
+        System.out.printf("100 wolves eat %s animals, %.0f%% of the new ones%n", count(kills(100)), 100 * kills(100) / newAnimals);
+
+        // Extra challenge: the real wolves in a chart
+        SimpleChart real = new SimpleChart("Wolves in the Netherlands");
+        real.setXAxis("Year");
+        real.setYAxis("Number in that year");
+        for (int i = 0; i < WOLVES.length; i++) {
+            real.addPoint("Wolves found by DNA", 2015 + i, WOLVES[i]);
+            real.addPoint("Attacks on farm animals", 2015 + i, ATTACKS[i]);
+        }
+        real.show();
+        System.out.printf("From 2021 to 2025, the wolves grew by %.0f%% a year, and the attacks by %.0f%%%n",
+                growthPerYear(WOLVES[6], WOLVES[10], 4), growthPerYear(ATTACKS[6], ATTACKS[10], 4));
+    }
+
+    /** One kind of prey, with its own growth, and its share of what the wolves eat. Both in percent. */
+    record Herd(String name, double animals, double growth, double share) {
+
+        List<Double> overYears(int packs, int years) {
+            return preyOverYears(animals, growth, kills(packs * PACK) * share / 100, years);
+        }
+
+        /** How many packs can take their share, without eating the herd itself. */
+        double packsFed() {
+            return increase(animals, growth) / (kills(PACK) * share / 100);
+        }
+    }
+
+    static final List<Herd> HERDS = List.of(
+            new Herd("wild boar", WILD_BOAR, WILD_BOAR_GROWTH, 60),
+            new Herd("red deer", RED_DEER, RED_DEER_GROWTH, 18),
+            new Herd("roe deer", animals(ROE_DEER, VELUWE), ROE_DEER_GROWTH, 16));
+
+    // The table of BIJ12, from 2015 to 2025
+    static final int[] WOLVES = {1, 1, 3, 9, 8, 13, 23, 45, 73, 101, 131};
+    static final int[] ATTACKS = {4, 0, 9, 44, 25, 96, 117, 312, 427, 804, 1114};
+
+    /** By how many percent it grew every year, if that was the same percentage each year. */
+    static double growthPerYear(double first, double last, int years) {
+        return 100 * (Math.pow(last / first, 1.0 / years) - 1);
     }
 
     /** How many animals live on one square kilometer, if this many live on this area. */
@@ -139,11 +190,15 @@ public class VeluweWolves {
 
     /** The number of prey animals at the start of every year: new animals are born, and the wolves eat. */
     static List<Double> preyOverYears(double start, double growthPercent, int packs, int packSize, int years) {
+        return preyOverYears(start, growthPercent, kills(packs * packSize), years);
+    }
+
+    static List<Double> preyOverYears(double start, double growthPercent, double eatenPerYear, int years) {
         List<Double> prey = new ArrayList<>();
         prey.add(start);
         double now = start;
         for (int year = 1; year <= years && now > 0; year++) {
-            now = Math.max(0, now + increase(now, growthPercent) - kills(packs * packSize));
+            now = Math.max(0, now + increase(now, growthPercent) - eatenPerYear);
             prey.add(now);
         }
         return prey;

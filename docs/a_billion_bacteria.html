@@ -174,8 +174,6 @@ and a chart</li>
 </ul>
 <p>Do <a href="blood_cells.html">How many blood cells do you make every
 second?</a> first, if you have never used DJUnits.</p>
-<p>Guess first, and write it down: how long does it take until one
-bacterium has become a billion? A day? A month? A year?</p>
 <h2 id="the-biology-two-by-two">The biology: two by two</h2>
 <p>Bacteria don&#39;t lay eggs or have babies. One bacterium grows, and
 splits into two that are the same. If it&#39;s warm and there is plenty of
@@ -183,6 +181,10 @@ food, some kinds do that every 20 minutes. One of them is <em>E.
 coli</em>, which lives in your gut. Most kinds of it are harmless.</p>
 <p>Antonie van Leeuwenhoek was the first person who saw bacteria. In
 1683, he wrote about the ones that he found between his own teeth.</p>
+<p><strong>Guess first:</strong> suppose that the bacteria never stop
+doubling. When are they together as heavy as the whole Earth: after
+<strong>two days</strong>, <strong>two months</strong> or <strong>two
+years</strong>?</p>
 <h2 id="step-1-a-billion">Step 1: a billion</h2>
 <p>Write a program that starts with 1 bacterium, and doubles it every 20
 minutes. How long does it take until there are a billion
@@ -233,15 +235,14 @@ as something else. You can compare two masses with
 <li>When are they as heavy as the Earth? It has a mass of 5.97 × 10²⁴
 kg, which you write as <code>5.97e24</code>.</li>
 </ol>
-<p>Guess the last one before you run it.</p>
 <details>
 <summary>The answer</summary>
 
 <ol type="1">
-<li>Only 1 milligram, much less than a grain of rice.</li>
+<li>Only 1 milligram.</li>
 <li>After less than 19 hours.</li>
 <li>After a bit more than <strong>44 hours</strong>. That is less than
-two days!</li>
+<strong>two days</strong>! How close was your guess?</li>
 </ol>
 <p>From one to a billion takes 10 hours, and from you to the whole Earth
 takes only 26 hours more. Every doubling adds as much as everything
@@ -333,34 +334,73 @@ chicken well does kill them.</p>
 </details>
 
 <h2 id="how-sure-is-this">How sure is this?</h2>
-<p>20 minutes is about the fastest that <em>E. coli</em> can do, in a
-laboratory with the best food. In nature, it&#39;s nearly always slower. The
-formula for the food is a simple model: real bacteria also need some
-time to get started, and many die when the food is gone. The 10 hours
-for the fridge are only an example, because it depends on the kind of
-bacterium.</p>
-<p>But the most important answer doesn&#39;t depend on any of that:
-something that keeps doubling always runs into a limit.</p>
-<h2 id="extra-challenges">Extra challenges</h2>
 <ul>
-<li><strong>An antibiotic</strong> kills 999 of every 1000 bacteria in a
-patient. How long does it take until there are as many as before? So why
-is one pill not enough?</li>
-<li><strong>Twice as much food.</strong> Use a tube of 20 milliliters
-instead of 10. How much longer can the bacteria grow? Guess first!</li>
-<li><strong>The last day.</strong> A pond is covered by duckweed that
-doubles every day. After 30 days, the pond is full. When was it half
-full?</li>
+<li><strong>Exact:</strong> 30 doublings make a billion, and 30 times 20
+minutes is 10 hours.</li>
+<li><strong>From real sources:</strong> the 20 minutes, the mass of one
+bacterium, a billion in a milliliter, and the mass of the Earth. But 20
+minutes is about the fastest that <em>E. coli</em> can do, in a
+laboratory with the best food. In nature, it&#39;s nearly always
+slower.</li>
+<li><strong>Our choice:</strong> 1000 bacteria on the chicken, and 10
+hours to double in the fridge. It depends on the kind of bacterium.</li>
 </ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>Real bacteria need some time before they start to grow.</li>
+<li>Many of them die when the food is gone.</li>
+</ul>
+<p>So your times can be hours or even days off. But the most important
+answer doesn&#39;t depend on any of that: something that keeps doubling
+always runs into a limit.</p>
+<h2 id="extra-challenges">Extra challenges</h2>
+<p><strong>An antibiotic</strong> kills 999 of every 1000 bacteria in a
+patient. How long does it take until there are as many as before? So why
+is one pill not enough?</p>
+<details>
+<summary>The answer</summary>
+
+<p>After 10 doublings, so <strong>3 hours and 20 minutes</strong>. The
+last few bacteria are enough to start all over again. With the next
+pills, you kill the ones that are left before they can do that.</p>
+</details>
+
+<p><strong>Twice as much food.</strong> Use a tube of 20 milliliters
+instead of 10. How much longer can the bacteria grow? What do you
+think?</p>
+<details>
+<summary>The answer</summary>
+
+<p>Only <strong>20 minutes</strong> longer. The small tube is half full
+after 11 hours, and the large one after 11 hours and 20 minutes. Twice
+as much food is just one more doubling.</p>
+</details>
+
+<p><strong>The last day.</strong> A pond is covered by duckweed that
+doubles every day. After 30 days, the pond is full. When was it half
+full?</p>
+<details>
+<summary>The answer</summary>
+
+<p>On <strong>day 29</strong>. Go back one day, and you halve it. On day
+25, only 3% was covered. Would you have been worried on that day?</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>20 minutes:</strong> <a href="https://en.wikipedia.org/wiki/Escherichia_coli">Escherichia
 coli</a> on Wikipedia.</li>
 <li><strong>The mass of one bacterium:</strong> <a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101789">BioNumbers</a>,
 a rule of thumb.</li>
-<li><strong>A billion in a milliliter:</strong> <a href="https://alum.mit.edu/www/nslavov/Slavov-Lab-Publications/Protocols/KeyNumbers.pdf">SnapShot:
-key numbers in biology</a>, by Uri Moran, Rob Phillips and Ron
-Milo.</li>
+<li><strong>A billion in a milliliter:</strong> <a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108441">BioNumbers</a>,
+measured in a full tube of another bacterium, <em>Bacillus
+subtilis</em>.</li>
+<li><strong>How they start slowly, and die at the end:</strong> <a href="https://en.wikipedia.org/wiki/Bacterial_growth">Bacterial
+growth</a> on Wikipedia.</li>
+<li><strong>The bacteria between his teeth:</strong> <a href="https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek">Antonie van
+Leeuwenhoek</a> on Wikipedia.</li>
 <li><strong>The mass of the Earth:</strong> <a href="https://en.wikipedia.org/wiki/Earth_mass">Earth mass</a> on
 Wikipedia.</li>
 </ul>

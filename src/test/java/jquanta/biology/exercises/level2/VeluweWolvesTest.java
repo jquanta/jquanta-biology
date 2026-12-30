@@ -108,4 +108,34 @@ public class VeluweWolvesTest {
         Assertions.assertEquals(8.3, packsFed(newAnimals, 13), 0.05);
         Assertions.assertEquals(85, 100 * kills(REAL_PACKS * 13) / newAnimals, 0.5);
     }
+
+    @Test
+    public void testAnswersOfTheExtraChallenges() {
+        double noAcorns = newAnimals(RED_DEER_GROWTH, 0, ROE_DEER_GROWTH);
+        Assertions.assertEquals(1409, noAcorns, 0.5);
+        Assertions.assertEquals(105, 100 * kills(REAL_PACKS * PACK) / noAcorns, 0.5);
+
+        double newAnimals = newAnimals(RED_DEER_GROWTH, WILD_BOAR_GROWTH, ROE_DEER_GROWTH);
+        Assertions.assertEquals(4234, kills(100), 0.5);
+        Assertions.assertEquals(93, 100 * kills(100) / newAnimals, 0.5);
+
+        Assertions.assertEquals(54, growthPerYear(WOLVES[6], WOLVES[10], 4), 0.5);
+        Assertions.assertEquals(76, growthPerYear(ATTACKS[6], ATTACKS[10], 4), 0.5);
+    }
+
+    /** With 25 packs, the red deer are gone after 4 years, the wild boar after 6, and the roe deer stay. */
+    @Test
+    public void testThreeHerds() {
+        List<Double> boar = HERDS.get(0).overYears(25, 8);
+        List<Double> redDeer = HERDS.get(1).overYears(25, 8);
+        List<Double> roeDeer = HERDS.get(2).overYears(25, 8);
+        Assertions.assertEquals(5, redDeer.size());
+        Assertions.assertEquals(0, redDeer.get(4), 1e-9);
+        Assertions.assertEquals(7, boar.size());
+        Assertions.assertEquals(0, boar.get(6), 1e-9);
+        Assertions.assertTrue(roeDeer.get(8) > roeDeer.get(0));
+        Assertions.assertEquals(14.3, HERDS.get(1).packsFed(), 0.05);
+        Assertions.assertEquals(24.7, HERDS.get(0).packsFed(), 0.05);
+        Assertions.assertEquals(25.5, HERDS.get(2).packsFed(), 0.05);
+    }
 }

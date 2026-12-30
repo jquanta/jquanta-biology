@@ -77,6 +77,10 @@ public class BrainPower {
         Energy extra = brain.scaleBy(0.05).multiply(new Duration(1, Duration.Unit.h));
         System.out.printf("A hard test: %s, or %.2f g of glucose%n", extra.format(Energy.Unit.kcal),
                 extra.divide(ENERGY_PER_GRAM).si());
+
+        // Extra challenge: a breakfast of 200 kcal
+        System.out.println("A breakfast of 200 kcal lasts "
+                + howLong(new Energy(200, Energy.Unit.kcal), brain).format(Duration.Unit.h));
     }
 
     /**

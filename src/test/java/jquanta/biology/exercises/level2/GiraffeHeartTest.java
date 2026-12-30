@@ -25,4 +25,29 @@ public class GiraffeHeartTest {
     public void testAgreesWithRealGiraffes() {
         Assertions.assertEquals(200, atHeart(meters(1.5)).getInUnit(Pressure.Unit.mmHg), 25);
     }
+
+    @Test
+    public void testAnswersOfTheSteps() {
+        Assertions.assertEquals(23, inMmHg(pressureOfBlood(meters(0.3))), 0.5);
+        Assertions.assertEquals(70, 93 - inMmHg(pressureOfBlood(meters(0.3))), 0.5);
+        Assertions.assertEquals(217, inMmHg(atHeart(meters(1.5))), 0.5);
+        Assertions.assertEquals(334, inMmHg(atHeart(meters(3))), 0.5);
+        Assertions.assertEquals(1.2, highest(mmHg(93)).si, 0.05);
+        Assertions.assertEquals(334, inMmHg(atHeart(meters(1.5)).add(pressureOfBlood(meters(1.5)))), 0.5);
+        Assertions.assertEquals(880, inMmHg(atHeart(meters(10))), 0.5);
+        Assertions.assertEquals(7.7, highest(mmHg(600)).si, 0.05);
+    }
+
+    @Test
+    public void testAnswersOfTheExtraChallenges() {
+        Assertions.assertEquals(187, 93 + inMmHg(pressureOfBlood(meters(1.2))), 0.5);
+        Assertions.assertEquals(7.2, highest(mmHg(93), GiraffeHeart.MOON).si, 0.05);
+        Assertions.assertEquals(74, 93 - inMmHg(pressureOfBlood(meters(1.5), GiraffeHeart.MOON)), 0.5);
+        Assertions.assertEquals(54, 93 - inMmHg(pressureOfBlood(meters(3), GiraffeHeart.MOON)), 0.5);
+        Assertions.assertEquals(3.85, highest(mmHg(300)).si, 0.01);
+    }
+
+    private static double inMmHg(Pressure pressure) {
+        return pressure.getInUnit(Pressure.Unit.mmHg);
+    }
 }

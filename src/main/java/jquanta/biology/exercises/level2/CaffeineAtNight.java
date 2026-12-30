@@ -1,6 +1,8 @@
 package jquanta.biology.exercises.level2;
 
 import jquanta.common.charts.SimpleChart;
+import java.util.ArrayList;
+import java.util.List;
 import org.djunits.quantity.*;
 import org.djunits.unit.system.UnitSystem;
 
@@ -13,7 +15,7 @@ public class CaffeineAtNight {
     static final Density.Unit MG_PER_L = (Density.Unit) Density.Unit.kg_m3
             .deriveUnit("mg/L", "milligram per liter", 1e-3, UnitSystem.SI_DERIVED);
 
-    static final Mass COFFEE = mg(85);
+    static final Mass COFFEE = mg(60);
     static final Mass ENERGY_DRINK = mg(80);
     static final Mass COLA = mg(33);
 
@@ -27,7 +29,8 @@ public class CaffeineAtNight {
         // Step 1
         for (int halfLives = 0; halfLives <= 5; halfLives++) {
             Duration time = HALF_LIFE.scaleBy(halfLives);
-            System.out.println("After " + time.format(Duration.Unit.h) + ": " + left(COFFEE, time, HALF_LIFE).format(Mass.Unit.mg));
+            System.out.println("After " + time.format(Duration.Unit.h) + ": "
+                    + left(COFFEE, time, HALF_LIFE).format(Mass.Unit.mg));
         }
 
         // Step 2
@@ -59,13 +62,40 @@ public class CaffeineAtNight {
         }
 
         // Step 5
-        Duration wait = timeUntil(COFFEE, mg(10), HALF_LIFE);
-        System.out.println("Until 10 mg is left: " + wait.format(Duration.Unit.h) + ", so drink it before " + clock(23 - wait.getInUnit(Duration.Unit.h)));
-        wait = timeUntil(COLA, mg(10), HALF_LIFE);
-        System.out.println("For cola: " + wait.format(Duration.Unit.h) + ", so before " + clock(23 - wait.getInUnit(Duration.Unit.h)));
+        printLastDrink("Coffee", COFFEE);
+        printLastDrink("Cola", COLA);
+        printLastDrink("Energy drink", ENERGY_DRINK);
 
-        // Extra challenges
-        System.out.println("Coffee at 8:00, 12:00 and 16:00: " + threeCoffees().format(Mass.Unit.mg) + " at 23:00");
+        // Extra challenge: three coffees
+        System.out.println("Coffee at 8:00, 12:00 and 16:00: " + threeCoffees(16).format(Mass.Unit.mg) + " at 16:00, and "
+                + threeCoffees(23).format(Mass.Unit.mg) + " at 23:00");
+        SimpleChart day = new SimpleChart("Three coffees on one day");
+        day.setXAxis("Time of the day (hours)");
+        day.setYAxis("Caffeine in your body (mg)");
+        for (int minute = 8 * 60; minute <= 24 * 60; minute += 5) {
+            double hour = minute / 60.0;
+            day.addPoint("Caffeine", hour, threeCoffees(hour).getInUnit(Mass.Unit.mg));
+        }
+        day.show();
+
+        // Extra challenge: every day the same
+        for (int halfLife : new int[] {4, 15}) {
+            List<Mass> tops = everyDay(hours(halfLife), 14);
+            System.out.println("Every day, with a half-life of " + halfLife + " hours: "
+                    + tops.stream().map(top -> top.format(Mass.Unit.mg)).toList());
+            System.out.println("The last day at 23:00: "
+                    + left(tops.getLast(), FROM_16_TO_23, hours(halfLife)).format(Mass.Unit.mg));
+        }
+
+        // Extra challenge: the first 45 minutes
+        List<Mass> slowly = slowly(COFFEE, 45, 7 * 60);
+        System.out.println("The top: " + slowly.stream().max(Mass::compareTo).orElseThrow().format(Mass.Unit.mg)
+                + ", and at 23:00: " + slowly.getLast().format(Mass.Unit.mg));
+    }
+
+    private static void printLastDrink(String name, Mass caffeine) {
+        double wait = timeUntil(caffeine, mg(10), HALF_LIFE).getInUnit(Duration.Unit.h);
+        System.out.printf("%s: %.1f hours, so drink it before %s%n", name, wait, clock(23 - wait));
     }
 
     /** What is left of the caffeine after this time. Every half-life, half of it disappears. */
@@ -94,11 +124,43 @@ public class CaffeineAtNight {
         return halfLife.scaleBy(halvings);
     }
 
-    static Mass threeCoffees() {
-        return left(COFFEE, hours(15), HALF_LIFE).add(left(COFFEE, hours(11), HALF_LIFE)).add(left(COFFEE, hours(7), HALF_LIFE));
+    /** The caffeine in your body at this hour, after a coffee at 8:00, at 12:00 and at 16:00. */
+    static Mass threeCoffees(double hour) {
+        Mass total = mg(0);
+        for (int coffee : new int[] {8, 12, 16}) {
+            if (hour >= coffee) {
+                total = total.add(left(COFFEE, hours(hour - coffee), HALF_LIFE));
+            }
+        }
+        return total;
     }
 
-    /** Writes 10.65 hours as 10:39. */
+    /** One coffee every day at 16:00: what is in your body right after each coffee. */
+    static List<Mass> everyDay(Duration halfLife, int days) {
+        List<Mass> tops = new ArrayList<>();
+        Mass now = mg(0);
+        for (int day = 0; day < days; day++) {
+            now = left(now, hours(24), halfLife).add(COFFEE);
+            tops.add(now);
+        }
+        return tops;
+    }
+
+    /** What is in your body after every minute, if the caffeine comes in evenly during the first minutes. */
+    static List<Mass> slowly(Mass caffeine, int minutesToComeIn, int minutes) {
+        List<Mass> amounts = new ArrayList<>();
+        Mass now = mg(0);
+        for (int minute = 1; minute <= minutes; minute++) {
+            now = left(now, hours(1 / 60.0), HALF_LIFE);
+            if (minute <= minutesToComeIn) {
+                now = now.add(caffeine.divideBy(minutesToComeIn));
+            }
+            amounts.add(now);
+        }
+        return amounts;
+    }
+
+    /** Writes 12.66 hours as 12:40. */
     static String clock(double hours) {
         long minutes = Math.round(hours * 60);
         return String.format("%d:%02d", minutes / 60, minutes % 60);

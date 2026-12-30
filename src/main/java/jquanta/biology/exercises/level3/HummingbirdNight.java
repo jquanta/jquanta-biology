@@ -1,6 +1,7 @@
 package jquanta.biology.exercises.level3;
 
 import jquanta.common.charts.SimpleChart;
+import java.util.function.Function;
 import java.util.function.Predicate;
 import org.djunits.quantity.*;
 
@@ -70,13 +71,59 @@ public class HummingbirdNight {
         Mass lowest = lowestLimit(celsius(10));
         System.out.println("Lowest limit: " + lowest.format(Mass.Unit.mg));
         for (int degrees : new int[] {20, 10, 5}) {
-            print(degrees + " degrees, the rule of real birds", night(celsius(degrees), belowLimit(BIRD.scaleBy(0.05)), hours(1), null));
+            print(degrees + " degrees, the rule of real birds",
+                    night(celsius(degrees), belowLimit(BIRD.scaleBy(0.05)), hours(1), null));
         }
 
+        // Extra challenge: short naps
+        for (int minutes : new int[] {5, 15, 60, 120}) {
+            Nap nap = nap(new Duration(minutes, Duration.Unit.min), celsius(10));
+            System.out.println("A nap of " + minutes + " minutes takes " + nap.burned().format(Mass.Unit.mg)
+                    + ", and staying warm " + nap.ifWarm().format(Mass.Unit.mg));
+        }
+
+        // Extra challenge: a real night
+        print("Cooling down, always warm", night(HummingbirdNight::coolingDown, never, hours(1), null, STEP));
+        print("Cooling down, torpor at sunset", night(HummingbirdNight::coolingDown, atSunset, hours(1), null, STEP));
+        print("Cooling down, the rule of real birds",
+                night(HummingbirdNight::coolingDown, belowLimit(BIRD.scaleBy(0.05)), hours(1), null, STEP));
+        System.out.println("Cooling down, the lowest limit: "
+                + lowestLimit(HummingbirdNight::coolingDown).format(Mass.Unit.mg));
+
         // Extra challenge: you
-        Energy you = new Energy(3.5 * 60_000 * 27, Energy.Unit.J);
+        Energy you = toWarmUp(new Mass(60, Mass.Unit.kg), 27);
         System.out.println("Warming you up: " + fatFor(you).format(Mass.Unit.g) + " of fat, at 1000 W "
                 + you.divide(new Power(1000, Power.Unit.W)).format(Duration.Unit.h));
+        System.out.println("Warming up the bird: " + fatFor(toWarmUp(BIRD, 27)).format(Mass.Unit.mg) + " of fat");
+    }
+
+    /** The energy that makes this body so many degrees warmer. */
+    static Energy toWarmUp(Mass body, double degrees) {
+        return new Energy(3.5 * body.getInUnit(Mass.Unit.g) * degrees, Energy.Unit.J);
+    }
+
+    /** The air of a night that begins at 15 degrees, and ends at 5. */
+    static Temperature coolingDown(Duration time) {
+        return celsius(15 - 10 * time.divide(NIGHT).si);
+    }
+
+    /** The fat that a nap in torpor takes, with the warming up, and what the bird needs to stay warm in that time. */
+    record Nap(Mass burned, Mass ifWarm) { }
+
+    static Nap nap(Duration inTorpor, Temperature air) {
+        Duration second = new Duration(1, Duration.Unit.s);
+        Bird bird = new Bird(State.TORPOR, WARM, FAT_AT_SUNSET);
+        Duration time = Duration.ZERO;
+        while (time.lt(inTorpor)) {
+            bird = live(bird, air, second);
+            time = time.add(second);
+        }
+        bird = new Bird(State.WARMING_UP, bird.body(), bird.fat());
+        while (bird.body().lt(WARM)) {
+            bird = live(bird, air, second);
+            time = time.add(second);
+        }
+        return new Nap(FAT_AT_SUNSET.subtract(bird.fat()), fatFor(heatLost(WARM, air).multiply(time)));
     }
 
     /** The heat that leaks away. Twice as much difference in temperature is twice as much heat. */
@@ -114,14 +161,20 @@ public class HummingbirdNight {
         return night(air, switchOff, alarm, chart, STEP);
     }
 
+    static Morning night(Temperature air, Predicate<Mass> switchOff, Duration alarm, SimpleChart chart, Duration step) {
+        return night(time -> air, switchOff, alarm, chart, step);
+    }
+
     /**
      * Simulates a night, until sunrise or until the fat is gone.
      *
+     * @param air       tells how warm the air is at this time after sunset
      * @param switchOff looks at the fat that is left, and decides if the bird goes into torpor
      * @param alarm     how long before sunrise the bird starts to warm up
      * @param chart     draws the temperature here, or null
      */
-    static Morning night(Temperature air, Predicate<Mass> switchOff, Duration alarm, SimpleChart chart, Duration step) {
+    static Morning night(Function<Duration, Temperature> air, Predicate<Mass> switchOff, Duration alarm,
+                         SimpleChart chart, Duration step) {
         Bird bird = new Bird(State.WARM, WARM, FAT_AT_SUNSET);
         Temperature coldest = WARM;
         Duration inTorpor = Duration.ZERO;
@@ -137,7 +190,7 @@ public class HummingbirdNight {
             if (bird.state() == State.TORPOR) {
                 inTorpor = inTorpor.add(step);
             }
-            bird = live(bird, air, step);
+            bird = live(bird, air.apply(time), step);
             coldest = bird.body().lt(coldest) ? bird.body() : coldest;
         }
         if (bird.state() == State.WARMING_UP && bird.body().ge(WARM)) {
@@ -169,15 +222,20 @@ public class HummingbirdNight {
 
     /** The lowest limit with which the bird survives, in whole milligrams. */
     static Mass lowestLimit(Temperature air) {
+        return lowestLimit((Duration time) -> air);
+    }
+
+    static Mass lowestLimit(Function<Duration, Temperature> air) {
         Mass limit = grams(0);
-        while (!night(air, belowLimit(limit), hours(1), null).survived()) {
+        while (!night(air, belowLimit(limit), hours(1), null, STEP).survived()) {
             limit = limit.add(new Mass(1, Mass.Unit.mg));
         }
         return limit;
     }
 
     private static void print(String name, Morning morning) {
-        String end = morning.survived() ? morning.bird().fat().format(Mass.Unit.mg) + " of fat left" : "dies after " + morning.end().format(Duration.Unit.h);
+        String end = morning.survived() ? morning.bird().fat().format(Mass.Unit.mg) + " of fat left"
+                : "dies after " + morning.end().format(Duration.Unit.h);
         System.out.printf("%s: %s, %s in torpor, coldest %.1f degrees%n", name, end, morning.inTorpor().format(Duration.Unit.h),
                 morning.coldest().getInUnit(Temperature.Unit.degC));
     }

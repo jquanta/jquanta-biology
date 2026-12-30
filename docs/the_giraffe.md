@@ -1,6 +1,6 @@
 # How does a giraffe get blood to its head?
 
-**The brain of a giraffe is meters above its heart. How hard must that heart pump? And could your own heart do it?**
+**The brain of a giraffe is meters above its heart. How hard must that heart pump, and could your own heart do it?**
 
 ![A giraffe. Its brain is 1.5 to 3 meters above its heart](giraffe.svg)
 
@@ -22,6 +22,8 @@ But blood is heavy. To get it up to your head, your heart has to lift it. The hi
 **pressure lost = density of blood × gravity × height**
 
 Blood has a density of 1060 kg/m³, and gravity on Earth is 9.81 m/s².
+
+**Guess first:** your own heart gives an average of 93 mmHg. How high could it lift your blood, until no pressure is left: **30 centimeters**, **1.2 meters** or **5 meters**?
 
 ## Step 1: your own head
 
@@ -82,7 +84,7 @@ You know how much pressure you lose in 1 meter. How many times does that fit int
 <details>
 <summary>The answer</summary>
 
-Only 1.2 meters. The blood would not even reach its brain, and the giraffe would faint right away.
+Only **1.2 meters**. The blood would not even reach its brain, and the giraffe would faint right away.
 
 So a long neck alone is not enough. The heart, the blood vessels and the neck had to change **together**, in small steps, over millions of years.
 
@@ -145,17 +147,49 @@ Nobody can measure the blood pressure of a dinosaur. But with a short program, y
 
 ## How sure is this?
 
-This program only looks at lifting the blood. In real life, the heart also needs pressure to push it through the narrow vessels. Some scientists think that the blood going down in the neck helps to pull up the blood on the other side, like water in a siphon. Others measured that it doesn't.
+- **Exact:** how much pressure you lose for every meter. That is only the weight of the blood.
+- **From real sources:** the blood pressure of people and giraffes, the density of blood, and the 700 mmHg of the dinosaur. But nobody ever measured a dinosaur. That number was calculated as well.
+- **Our choice:** 30 centimeters for your own head. We also used 1.5 meters for the drinking giraffe. Every giraffe is different.
 
-Every giraffe is different as well. A program that gives 217 where scientists measure about 200 does a good job.
+**Left out:**
+
+- The heart also needs pressure to push the blood through narrow vessels.
+- Some scientists think that the blood that goes down in the neck helps to pull up the blood on the other side, like water in a siphon. Others measured that it doesn't.
+
+Your program says 217, and scientists measured about 200. For a calculation with one formula, that is very close.
 
 ## Extra challenges
 
-- **Your feet.** Your feet are about 1.2 meters below your heart. What is the pressure there when you stand? And when you lie down? Why do your feet feel better on a chair after a long day?
-- **On the Moon**, gravity is only 1.62 m/s². How high could your heart lift blood there? Could a giraffe with your heart live there?
-- **How tall can an animal be?** Suppose that no heart can give more than 400 mmHg. What is the greatest height of a brain above a heart?
+**Your feet.** Your feet are about 1.2 meters below your heart. What is the pressure there when you stand? And when you lie down? Why do your feet feel better on a chair after a long day?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+When you stand, it is **187 mmHg**: 93 from your heart, and 94 from the blood above your feet. When you lie down, it is only the 93. With your feet on a chair, most of that extra pressure is gone as well.
+
+</details>
+
+**On the Moon,** gravity is only 1.62 m/s². How high could your heart lift blood there? Could a giraffe with your heart live there?
+
+<details>
+<summary>The answer</summary>
+
+**7.2 meters**, 6 times as high as on Earth. A giraffe with a neck of 1.5 meters would have 74 mmHg left in its brain, and a very tall one 54. That is less than the 100 it is used to, but the blood gets there. Your own brain gets 70 on Earth. Now it only needs air to breathe.
+
+</details>
+
+**How tall can an animal be?** Suppose that no heart can give more than 400 mmHg, and that the brain needs 100. What is the greatest height of a brain above a heart?
+
+<details>
+<summary>The answer</summary>
+
+**3.8 meters**. A very tall giraffe, with 3 meters, is already close to that.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The blood pressure of giraffes:** [The Remarkable Cardiovascular System of Giraffes](https://doi.org/10.1146/annurev-physiol-031620-094629) (2021), and [Hemodynamics and Drinking in the Giraffe](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012874/) (2025).
 - **The siphon:** [A Preliminary Study on the Siphon Mechanism in Giraffe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9740075/) (2022).

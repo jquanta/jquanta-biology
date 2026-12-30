@@ -177,8 +177,6 @@ rest of <code>main</code>.</li>
 </ul>
 <p>Do <a href="blood_cells.html">How many blood cells do you make every
 second?</a> first, if you have never used DJUnits.</p>
-<p>Guess first, and write it down: how many watts does your brain use?
-2? 20? 200?</p>
 <h2 id="the-biology-an-expensive-organ">The biology: an expensive
 organ</h2>
 <p>Your brain never stops. Even when you sleep, its cells send signals
@@ -269,6 +267,10 @@ gives you the <code>double</code></td>
 </table>
 <p>A watt is one joule per second. A lamp of 60 watts uses 60 joules
 every second.</p>
+<p><strong>Guess first:</strong> when does your brain take the largest
+part of all the energy that your body uses at rest: when you are
+<strong>a baby</strong>, <strong>4 years old</strong>, or <strong>an
+adult</strong>?</p>
 <h2 id="step-1-your-body-at-rest">Step 1: your body at rest</h2>
 <p>Open
 <code>src/main/java/jquanta/biology/exercises/level1/BrainPower.java</code>,
@@ -420,9 +422,12 @@ number.</p>
 <summary>The answer</summary>
 
 <div class="sourceCode" id="cb6"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> energy<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>power<span class="op">);</span></span></code></pre></div>
-<div class="sourceCode" id="cb7"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;One sugar cube lasts &quot;</span> <span class="op">+</span> <span class="fu">howLong</span><span class="op">(</span><span class="fu">energyIn</span><span class="op">(</span>SUGAR_CUBE<span class="op">),</span> brain<span class="op">).</span><span class="fu">format</span><span class="op">(</span><span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">min</span><span class="op">));</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">printf</span><span class="op">(</span><span class="st">&quot;Sugar cubes in a day: </span><span class="sc">%.1f%n</span><span class="st">&quot;</span><span class="op">,</span> BRAIN_GLUCOSE<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>SUGAR_CUBE<span class="op">).</span><span class="fu">si</span><span class="op">());</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">printf</span><span class="op">(</span><span class="st">&quot;LED lamps: </span><span class="sc">%.1f%n</span><span class="st">&quot;</span><span class="op">,</span> brain<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>LED_LAMP<span class="op">).</span><span class="fu">si</span><span class="op">());</span></span></code></pre></div>
+<div class="sourceCode" id="cb7"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="bu">Duration</span> one <span class="op">=</span> <span class="fu">howLong</span><span class="op">(</span><span class="fu">energyIn</span><span class="op">(</span>SUGAR_CUBE<span class="op">),</span> brain<span class="op">);</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span><span class="st">&quot;One sugar cube lasts &quot;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>        <span class="op">+</span> one<span class="op">.</span><span class="fu">format</span><span class="op">(</span><span class="bu">Duration</span><span class="op">.</span><span class="fu">Unit</span><span class="op">.</span><span class="fu">min</span><span class="op">));</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">printf</span><span class="op">(</span><span class="st">&quot;Sugar cubes in a day: </span><span class="sc">%.1f%n</span><span class="st">&quot;</span><span class="op">,</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>        BRAIN_GLUCOSE<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>SUGAR_CUBE<span class="op">).</span><span class="fu">si</span><span class="op">());</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">printf</span><span class="op">(</span><span class="st">&quot;LED lamps: </span><span class="sc">%.1f%n</span><span class="st">&quot;</span><span class="op">,</span> brain<span class="op">.</span><span class="fu">divide</span><span class="op">(</span>LED_LAMP<span class="op">).</span><span class="fu">si</span><span class="op">());</span></span></code></pre></div>
 <ol type="1">
 <li>65 minutes: a bit more than an hour.</li>
 <li>22 sugar cubes a day, only for the brain.</li>
@@ -447,20 +452,23 @@ for boys and for girls.</li>
 <details>
 <summary>Hint: a loop and a chart</summary>
 
-<div class="sourceCode" id="cb8"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>SimpleChart chart <span class="op">=</span> <span class="kw">new</span> <span class="fu">SimpleChart</span><span class="op">(</span><span class="st">&quot;How much of your resting energy goes to your brain?&quot;</span><span class="op">);</span></span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Age (years)&quot;</span><span class="op">);</span></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Brain (% of the resting energy)&quot;</span><span class="op">);</span></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> age <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> age <span class="op">&lt;</span> BOYS_GLUCOSE<span class="op">.</span><span class="fu">length</span><span class="op">;</span> age<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    chart<span class="op">.</span><span class="fu">addPoint</span><span class="op">(</span><span class="st">&quot;Boys&quot;</span><span class="op">,</span> age<span class="op">,</span> <span class="fu">brainShare</span><span class="op">(</span>BOYS_GLUCOSE<span class="op">[</span>age<span class="op">],</span> BOYS_RESTING<span class="op">[</span>age<span class="op">]));</span></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">show</span><span class="op">();</span></span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>SimpleChart chart <span class="op">=</span> <span class="kw">new</span> <span class="fu">SimpleChart</span><span class="op">(</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;How much of your resting energy goes to your brain?&quot;</span><span class="op">);</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setXAxis</span><span class="op">(</span><span class="st">&quot;Age (years)&quot;</span><span class="op">);</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">setYAxis</span><span class="op">(</span><span class="st">&quot;Brain (% of the resting energy)&quot;</span><span class="op">);</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> age <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> age <span class="op">&lt;</span> BOYS_GLUCOSE<span class="op">.</span><span class="fu">length</span><span class="op">;</span> age<span class="op">++)</span> <span class="op">{</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    chart<span class="op">.</span><span class="fu">addPoint</span><span class="op">(</span><span class="st">&quot;Boys&quot;</span><span class="op">,</span> age<span class="op">,</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>            <span class="fu">brainShare</span><span class="op">(</span>BOYS_GLUCOSE<span class="op">[</span>age<span class="op">],</span> BOYS_RESTING<span class="op">[</span>age<span class="op">]));</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>chart<span class="op">.</span><span class="fu">show</span><span class="op">();</span></span></code></pre></div>
 <p>Add the girls in the same loop.</p>
 </details>
 
 <details>
 <summary>The answer</summary>
 
-<div class="sourceCode" id="cb9"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> <span class="fu">percent</span><span class="op">(</span><span class="fu">powerOf</span><span class="op">(</span><span class="fu">energyIn</span><span class="op">(</span>glucosePerDay<span class="op">)),</span> <span class="fu">powerOf</span><span class="op">(</span>restingPerDay<span class="op">));</span></span></code></pre></div>
+<div class="sourceCode" id="cb9"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="cf">return</span> <span class="fu">percent</span><span class="op">(</span><span class="fu">powerOf</span><span class="op">(</span><span class="fu">energyIn</span><span class="op">(</span>glucosePerDay<span class="op">)),</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>        <span class="fu">powerOf</span><span class="op">(</span>restingPerDay<span class="op">));</span></span></code></pre></div>
 <table>
 <thead>
 <tr>
@@ -492,13 +500,17 @@ for boys and for girls.</li>
 </tr>
 </tbody>
 </table>
-<p>An adult man uses 19% (step 2). A child of 4 uses <strong>two
-thirds</strong> of their resting energy for their brain! Its brain is
-not much bigger than yours, but it is busy building: it makes many more
-connections between its cells than it will need later. While you grow
-up, it removes the ones you don&#39;t use.</p>
+<p>An adult man uses 19% (step 2). A child of <strong>4 years
+old</strong> uses <strong>two thirds</strong> of their resting energy
+for their brain! Their brain is not much bigger than yours, but it is
+busy building: it makes many more connections between its cells than it
+will need later. While you grow up, it removes the ones you don&#39;t
+use.</p>
 <p>At 1 year old, the line goes down. In that year, a baby&#39;s body grows
 very fast, so the rest of the body needs more of the energy.</p>
+<p>The scientists saw something else as well. Children grow slowest at
+just the age when their brain needs the most energy. It looks as if the
+body has to wait for the brain.</p>
 </details>
 
 <details>
@@ -519,45 +531,75 @@ girl. So your brain probably runs on <em>more</em> than 20 watts!</p>
 </details>
 
 <h2 id="how-sure-is-this">How sure is this?</h2>
-<p>The scientists measured the glucose with brain scans, in children and
+<ul>
+<li><strong>From real sources:</strong> the glucose and the energy at
+rest. Scientists measured the glucose with brain scans, in children and
 adults of different ages. They drew a smooth line through those
 measurements, and the numbers in your program come from that line. The
-resting energy was not measured in the same children: it comes from
-formulas that use age and mass.</p>
-<p>Not all the glucose is burned for energy. The brain also builds with
-some of it. So the real watts are a bit lower than your program
-says.</p>
-<p>We chose a few numbers ourselves: a sugar cube of 4 grams (they are 3
-to 5 grams), and an LED lamp of 8.5 watts. And a sugar cube is not pure
-glucose, but another sugar. Your body splits it into glucose and
-<em>fructose</em>.</p>
+energy at rest was not measured in the same children: it comes from
+formulas that use age and mass.</li>
+<li><strong>Our choice:</strong> a sugar cube of 4 grams (they are 3 to
+5 grams), and an LED lamp of 8.5 watts.</li>
+</ul>
+<p><strong>Left out:</strong></p>
+<ul>
+<li>The brain doesn&#39;t burn all of its glucose. It also builds with some
+of it. So the real watts are a bit lower than your program says.</li>
+<li>A sugar cube is not pure glucose, but another sugar. Your body
+splits it into glucose and <em>fructose</em>.</li>
+</ul>
 <p>So is it exactly 15.99682667 watts? No. &quot;About 16 watts for an adult,
 more for a child&quot; is an honest answer. And no two people are the
 same.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
-<ul>
-<li><strong>A woman.</strong> An adult woman in the same study has a
-body of 51.1 kg, a brain of 1310 g, a resting energy of 1243.4 kcal a
-day, and her brain takes up 80.2 g of glucose a day. Calculate the watts
-and the two percentages. Why is her percentage higher?</li>
-<li><strong>A hard test.</strong> When you think hard, the blood flow in
+<p><strong>A woman.</strong> An adult woman in the same study has a body
+of 51.1 kg, a brain of 1310 g, a resting energy of 1243.4 kcal a day,
+and her brain takes up 80.2 g of glucose a day. Calculate the watts and
+the two percentages. Why is her percentage higher?</p>
+<details>
+<summary>The answer</summary>
+
+<p>Her brain uses <strong>14.4 watts</strong>. That is 24.0% of her
+power at rest, and her brain is 2.6% of her mass. Her brain is a bit
+smaller than his, but the rest of her body is <em>much</em> smaller. So
+her brain is a larger part of the whole.</p>
+</details>
+
+<p><strong>A hard test.</strong> When you think hard, the blood flow in
 a part of your brain changes by 5% or less. Suppose that your whole
 brain used 5% more during a test of one hour. How many kcal is that
 extra, and how many grams of glucose? Use
 <code>power.multiply(duration)</code>. Does thinking hard make you
-hungry?</li>
-<li><strong>Your breakfast.</strong> Look at the label of something you
+hungry?</p>
+<details>
+<summary>The answer</summary>
+
+<p>0.69 kcal extra, or <strong>0.19 grams</strong> of glucose. That is
+about a twentieth of a sugar cube. So if you are hungry after a test, it
+isn&#39;t because of the energy that your brain used.</p>
+</details>
+
+<p><strong>Your breakfast.</strong> Look at the label of something you
 eat for breakfast, and find the kcal of one serving. How many hours
-could that keep your brain going?</li>
-</ul>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+could that keep your brain going?</p>
+<details>
+<summary>The answer</summary>
+
+<p>Your brain needs almost 14 kcal in an hour. So a breakfast of 200
+kcal would last for <strong>14.5 hours</strong>. But the rest of your
+body wants to eat as well!</p>
+</details>
+
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>The glucose and the resting energy:</strong> tables S1 and
 S2 of <a href="https://doi.org/10.1073/pnas.1323099111">Metabolic costs
 and evolutionary implications of human brain development</a> by
-Christopher Kuzawa and others (2014), also for the 3.72 kcal per gram
-and the extra connections. It also says that the brain of an adult man
-uses 19.1%, the same as your program.</li>
+Christopher Kuzawa and others (2014), also for the 3.72 kcal per gram,
+the extra connections, and how slowly children grow. It also says that
+the brain of an adult man uses 19.1%, the same as your program.</li>
 <li><strong>The brain:</strong> <a href="https://en.wikipedia.org/wiki/Human_brain">Human brain</a> on
 Wikipedia: 2% of your mass, up to 20% of your energy, the 60% of your
 blood glucose and the small store.</li>

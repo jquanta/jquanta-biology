@@ -50,4 +50,12 @@ public class CanalWaterAnswersTest {
         Assertions.assertEquals(20, 1e6 / numberIn(BACTERIA_IN_WATER, DROP), 1e-6);
         Assertions.assertEquals(55, 2_730_000 / numberIn(BACTERIA_IN_WATER, DROP), 0.5);
     }
+
+    @Test
+    public void testExtraChallenges() {
+        Assertions.assertEquals(380, timeUntilFull(50_000, 25e9).getInUnit(Duration.Unit.min), 1e-6);
+        Assertions.assertEquals(1.5e15, numberIn(BACTERIA_IN_WATER, CANAL), 1e6);
+        Assertions.assertEquals(187_500, numberIn(BACTERIA_IN_WATER, CANAL) / 8e9, 1e-3);
+        Assertions.assertEquals(1.04, smallestAnimal(new Length(0.5, Length.Unit.mm)).getInUnit(Length.Unit.mum), 0.005);
+    }
 }

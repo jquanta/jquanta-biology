@@ -34,6 +34,13 @@ public class BloodCells {
         // Step 5: change this to your own mass!
         Mass you = new Mass(50, Mass.Unit.kg);
         System.out.println("Your own blood: " + bloodOf(you));
+        System.out.println("Your own new cells per second: "
+                + newCells(numberOfCells(cellsInBlood, bloodOf(you)), lifeOfACell));
+
+        // Extra challenges
+        System.out.printf("New cells in a night: %,.0f%n", newCellsIn(speed, new Duration(8, Duration.Unit.h)));
+        System.out.println("The surface of all cells: " + surfaceOf(cells, new Area(136, Area.Unit.mum2)));
+        System.out.println("His grain of sand: " + widthOfTheGrain(widthOfACell, 25_000).format(Length.Unit.mm));
     }
 
     /**
@@ -70,5 +77,20 @@ public class BloodCells {
     public static Volume bloodOf(Mass person) {
         Mass blood = person.scaleBy(0.07);
         return blood.divide(BLOOD);
+    }
+
+    /** Extra: how many new cells you make in this time. */
+    static double newCellsIn(Frequency speed, Duration time) {
+        return speed.multiply(time).si;
+    }
+
+    /** Extra: the surface of all cells together. */
+    static Area surfaceOf(Dimensionless cells, Area oneCell) {
+        return oneCell.scaleBy(cells.si);
+    }
+
+    /** Extra: how wide a ball is, if its volume is this many times as large as that of a cell. */
+    static Length widthOfTheGrain(Length widthOfACell, double timesTheVolume) {
+        return widthOfACell.scaleBy(Math.cbrt(timesTheVolume));
     }
 }
